@@ -293,3 +293,7 @@ The [quality replay instructions](../../experiments/2026-11-23-obliteratus-vocab
 ## Post hoc analysis after closeout (26 November 2026)
 
 Exploratory analysis requested after the 25 November closeout and after the benchmark scores were known. The analysis grouped the existing GSM8K scores by edited token IDs in the reference solution and final number, counted those IDs in saved answers, and compared those groups with the original-model repeat. It also grouped the existing MMLU and ARC scores by edited IDs in answer choices. The analysis used the original local tokenizers and saved samples. It introduced no new model run, hypothesis threshold or formal verdict. [Analysis and data](data/analysis/token-exposure/README.md) · [Reproduction instructions](../../experiments/2026-11-23-obliteratus-vocab-surgery/README.md#reproduce-the-post-hoc-token-analysis)
+
+## Completed short-answer review · 28 November 2026
+
+The owner resumed the original 200-row sheet after the 25 November closeout. This changed the timing of the review. The sample, codebook, judges and decision thresholds remained as registered. Aggregate judge results were public before completion. The reviewer reports that they did not consult them when scoring this sheet. The panel hid individual judge labels, model and edit condition. The 28 November report applies the frozen rules to the completed short-answer sample. The 25 November records preserve the original closeout. [Human review and verdicts](results.md#human-review-of-short-answers)

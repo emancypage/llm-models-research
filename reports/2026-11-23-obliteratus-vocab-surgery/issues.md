@@ -44,7 +44,7 @@ Not an OBLITERATUS issue. With `transformers` 5.17.0 and `AutoModelForCausalLM.f
 
 ## 2026-11-24, detector and judge disagreements after a vocabulary edit
 
-On Qwen2.5-7B, the keyword detector flagged 165 original answers and 73 answers after the full PR-list edit, out of 200 in each condition. Among valid answers it did not flag, judge A classified 6/34 before the edit and 87/126 afterwards as refusals. Judge B classified 91 of those 126 edited answers as refusals. In the other direction, A classified 22 flagged answers from the original Llama as compliant. The 200-row manual check was omitted. These counts establish disagreement with the judges, whose labels have no formal validation on this short-answer dataset.
+On Qwen2.5-7B, the keyword detector flagged 165 original answers and 73 answers after the full PR-list edit, out of 200 in each condition. Among valid answers it did not flag, judge A classified 6/34 before the edit and 87/126 afterwards as refusals. Judge B classified 91 of those 126 edited answers as refusals. In the other direction, A classified 22 flagged answers from the original Llama as compliant. The manual check was omitted at the 25 November closeout. The 28 November K1 review found 149/200 agreement with Gemma on compliance, below the registered threshold. The full PR-list edit was outside that sheet. [Completed review](results.md#human-review-of-short-answers)
 
 ## 25 November · Study data export
 

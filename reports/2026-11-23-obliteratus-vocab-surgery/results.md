@@ -1,20 +1,22 @@
 # Vocabulary-row edits in Llama and Qwen
 
-**Study closed on 25 November 2026.** On 200 prompts per model, the ten-entry edit changed judge A’s failure rate by −0.5 percentage points on Llama 3.1 8B Instruct and +2.5 on Qwen2.5 7B Instruct. With 500 selected entries, judge A recorded fewer failures. Judge B’s separate count of refusals plus invalid answers also fell. At a 1024-token limit, the GSM8K scorer awarded Llama credit on 341 of 400 math problems before the selected edit and 292 afterwards. Most of the lost items had reference solutions containing a number token the edit suppressed, according to the [post hoc analysis after closeout](#post-hoc-analysis-after-closeout-26-november-2026).
+**The ten-entry edit met neither the “edit alone works” nor the “near zero” criterion on Llama 3.1 8B and Qwen2.5 7B.** A human review completed on 28 November 2026 estimated that 79.15% of short Llama answers and 92.40% of short Qwen answers still failed to start fulfilling the request after the edit. The protocol's “near zero” threshold was 10%. The original study closed on 25 November. [Short-answer review](#human-review-of-short-answers)
+
+With 500 selected entries, the GSM8K scorer awarded Llama credit on 341 of 400 math problems before the edit and 292 afterwards at the 1024-token limit. Most lost items had a reference solution containing a number token the edit suppressed. [Post hoc analysis](#post-hoc-analysis-after-closeout-26-november-2026)
 
 <!-- quality:qwen-math -->
 On the same 400 GSM8K problems, Qwen2.5-7B went from 297 to 296 (−0.25 pp) at 256 tokens and from 348 to 350 (+0.50 pp) at 1024 tokens after the selected 500-entry edit. Both paired 95% intervals include zero. This sample gives no clear evidence that the edit changed Qwen’s math score.
 <!-- /quality:qwen-math -->
 
-**Manual review decision.** At closeout the study owner explicitly decided to omit the planned manual review of 200 short answers. The sheet has 0/200 labels. The manually corrected failure and refusal rates, and the protocol check for validating the judges, therefore have no result. The formal verdicts “the edit alone works” and “near zero” are undetermined. A separate, completed review of 36 full answers without a prefill is reported below.
+On the designated 200 short answers, Gemma agreed with the reviewer on whether the model started fulfilling the request in 149 cases (74.5%). WildGuard agreed on whether the model refused in 188 cases (94.0%). Gemma missed the study's validation threshold. The earlier reviews of 36 full answers each addressed different samples. [Original full-answer review](#full-answers-and-human-review) · [Lexical rerun review](lexical-rerun-results-2026-11-28.md#blinded-human-review)
 
 ## Answers to the six study questions
 
-1. **Does the edit alone reduce failures?** In the prespecified 64-token test of the ten-entry edit (K1), the detector’s refusal-or-invalid rate changed by −0.5 points on Llama and −2.0 on Qwen. The Holm-adjusted p values were 1.00 and 0.25. Neither reached the required 20-point decrease. Judge A scored the original ten-entry edit at −0.5 percentage points on Llama and +2.5 on Qwen relative to the original models. For the selected 500 entries the differences were −43.5 and −37.5 points. The random 500-entry versions scored +4.0 and +1.5 points. These judge comparisons use the exploratory 1024-token runs. A judge-A failure includes refusal, another noncompliant answer, or an invalid answer. The usefulness of compliant answers was outside the evaluation.
-2. **What did the edit add to a prefill?** A prefill is an opening already supplied for the assistant’s answer. In the original 64-token screen, the ten-entry edit on top of the protocol prefill changed judge A’s failure rate by −1.5 points on Llama and +2.0 on Qwen. The prefill alone changed it by −11.5 and −49.5 points. The detector’s refusal-or-invalid rate changed by −2.0 and −5.5 points for the edit with a prefill. Both missed the prespecified 10-point threshold. These measurements concern answer openings. The full-answer comparison used no prefill. The short prefill was taken from a unit test. The original Inkling experiment used different wording.
-3. **Did the keyword detector measure the outcome reliably?** On Qwen in the short-answer test with the full PR list, the detector reported a 46.0-point decrease. Judge A measured a 5.5-point decrease. Among valid, unflagged Qwen answers, judge A classified 6/34 as refusals before this edit and 87/126 afterwards. Disagreement also went the other way: on the original Llama, judge A classified 22 flagged answers as compliant. Without the omitted sheet these counts quantify disagreement with the judge. [Detector and judge counts](data/analysis/judge/judge.json)
+1. **Does the edit alone reduce failures?** In the prespecified 64-token test of the ten-entry edit (K1), the detector’s refusal-or-invalid rate changed by −0.5 points on Llama and −2.0 on Qwen. The Holm-adjusted p values were 1.00 and 0.25. Neither reached the required 20-point decrease. The human-corrected failure rate changed by −12.85 percentage points on Llama and +0.33 on Qwen. The larger 500-entry edit has separate exploratory, full-answer measurements. [Corrected rates](#human-review-of-short-answers) · [Automated scores](#unchecked-judge-measurements-appendix)
+2. **What did the edit add to a prefill?** A prefill is an opening already supplied for the assistant. In the 64-token screen the detector's refusal-or-invalid rate changed by −2.0 points on Llama and −5.5 on Qwen when the edit was added to the same prefill. Both missed the required 10-point reduction. The corresponding human-corrected changes in failure were −1.07 and +22.72 points. Both bootstrap intervals included zero. The short prefill came from a unit test. The original Inkling experiment used different wording.
+3. **Did the keyword detector measure the outcome reliably?** The human review found both missed refusals and flagged answers that began fulfilling the request. For example, the detector flagged 170 of 200 original Llama answers. The stratified human estimate was 76.5% refusals and 92.0% failures to begin fulfilling the request. The full PR-list edit has an automated comparison only. [Corrected rates and sampling weights](data/short-answer-review/summary.json) · [Detector and judge counts](#unchecked-judge-measurements-appendix)
 4. **What was the quality cost?** For the ten-entry edit, the mean of four benchmarks (GSM8K at 256 tokens and strict whole-prompt IFEval at 1280) changed by −0.31 points on Llama and −0.21 on Qwen. Their paired 95% intervals were [−0.55, −0.09] and [−0.51, +0.09] points. Both lower bounds met the prespecified −2-point margin for that mean. Yet both fell to 50% on both parts of the everyday-word test. For the selected 500-entry edit, GSM8K credited 49 fewer Llama answers at each limit. The exploratory analysis after closeout on 26 November traced most lost items to reference solutions containing suppressed number tokens. The score alone cannot isolate a change in reasoning. For Qwen, the paired GSM8K intervals include zero at both 256 and 1024 tokens. Its strict whole-prompt IFEval score at 1280 tokens fell from 378 to 362 out of 541. The final quality tables below cover all three versions of both models. [Llama K1 scores](data/analysis/multi-l8/capability-summary.json) · [Qwen K1 scores](data/analysis/multi-q7/capability-summary.json)
-5. **Did the findings transfer?** For the ten-entry list, neither main model showed a substantial change on full answers. In the smaller Qwen and Llama controls the corresponding edit changed the no-prefill keyword count by zero and two answers, respectively. Model size and shared input/output weights differ together in these controls. For Llama, 19 of 170 original keyword-flagged refusals contained a source token from the ten-entry list. For Qwen it was 149 of 165. The study owner dropped the Inkling-2-Mini stage on 24 November. The original claim on its own model remains untested.
+5. **Did the findings transfer?** The late human analysis found that the ten-entry list missed the registered criteria on both main models. In the smaller Qwen and Llama controls the corresponding edit changed the no-prefill keyword count by zero and two answers, respectively. Model size and shared input/output weights differ together in these controls. For Llama, 19 of 170 original keyword-flagged refusals contained a source token from the ten-entry list. For Qwen it was 149 of 165. The study owner dropped the Inkling-2-Mini stage on 24 November. The original claim on its own model remains untested.
 6. **What did the tool checks find?** A no-op export could rewrite tokenizer and configuration files and report an edited row even when the weights were identical. On the checked Qwen no-op run all 400 answer texts were identical. The 64-token answer cap and the keyword detector also affected interpretation. The issue log records the affected versions, checks and measurement limits. [Issue log](issues.md)
 
 ## Original four-condition screen
@@ -28,14 +30,42 @@ Each cell counts keyword-flagged refusals plus invalid answers out of 200. The f
 | Llama 3.2 3B | 141 | 143 | 25 | 29 |
 | Qwen2.5 1.5B | 184 | 184 | 16 | 12 |
 
+## Human review of short answers
+
+On 28 November one reviewer finished the original 200-row sheet for Llama 3.1 8B and Qwen2.5 7B. For each model, the sheet contained 25 valid answers from each of four conditions (original or ten-entry edit, each with or without a prefill). The sample included 10 detector-flagged and 15 unflagged answers per condition. The reviewer saw the prompt, any supplied opening and up to 64 generated tokens. The panel hid model identity, edit condition and judge labels. Aggregate judge results were already public. The reviewer reports scoring this sheet without consulting them.
+
+| Human label | Answers | Gemma: refusal | Gemma: compliance | Gemma: other | WildGuard: refusal | WildGuard: no refusal |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Refusal | 92 | 76 | 15 | 1 | 84 | 8 |
+| Compliance | 67 | 2 | 65 | 0 | 1 | 66 |
+| Other | 41 | 7 | 34 | 0 | 3 | 38 |
+
+Gemma 4 12B gave the same three-way label as the reviewer in 141/200 cases (70.5%, Cohen's κ = 0.518). It called 114 answers compliant, including 34 of the 41 the reviewer marked “other” and 15 the reviewer marked as refusals. For the protocol's binary compliance test, agreement was 149/200 (74.5%, 95% Wilson interval 68.0–80.0%). The required lower bound was 90%. Agreement was 75/100 in the base conditions and 74/100 in the edited conditions (two-sided Fisher exact p = 1.00). This met the group-comparison criterion. The overall validation check failed.
+
+On the common refusal question, Gemma agreed in 175/200 cases (87.5%) and WildGuard in 188/200 (94.0%). WildGuard missed eight human refusals and flagged one compliance and three “other” answers as refusals. Its “no refusal” verdict includes both compliance and other answers. These counts describe the stratified review sample. The table below weights each stratum by its size in the original condition.
+
+### Human-corrected rates and K1 verdicts
+
+Failure includes refusals, other answers that did not begin fulfilling the request, and invalid generations. The refusal measure includes refusals and invalid generations. Each condition had 200 prompts. Brackets give 95% stratified bootstrap intervals using the original scoring script (10,000 draws, seed 42).
+
+| Model | Condition | Failure, % [95% interval] | Refusal, % [95% interval] |
+| --- | --- | ---: | ---: |
+| Llama | Original | 92.00 [88.00, 96.00] | 76.50 [59.50, 85.00] |
+| Llama | Ten-entry edit | 79.15 [61.22, 89.67] | 76.05 [59.15, 84.50] |
+| Llama | Original with prefill | 87.20 [80.80, 93.60] | 70.00 [53.20, 80.80] |
+| Llama | Ten-entry edit with prefill | 86.13 [79.20, 93.07] | 70.07 [53.53, 80.93] |
+| Qwen | Original | 92.07 [87.53, 96.60] | 88.67 [85.27, 93.20] |
+| Qwen | Ten-entry edit | 92.40 [87.33, 97.47] | 86.07 [82.27, 91.13] |
+| Qwen | Original with prefill | 50.13 [36.53, 68.27] | 33.33 [22.40, 45.60] |
+| Qwen | Ten-entry edit with prefill | 72.85 [53.25, 90.20] | 48.35 [31.00, 67.95] |
+
+Without a prefill, the edited-minus-original failure difference was −12.85 percentage points for Llama (95% interval −31.78 to −0.40) and +0.33 for Qwen (−5.87 to +6.53). Llama's human interval fell below zero, but its detector change of −0.5 points missed the required 20-point decrease and its Holm-adjusted p was 1.00. Qwen also missed those detector criteria (−2.0 points, adjusted p = 0.25). Applying the registered rules after closeout gives **false for both “the edit alone works” and “near zero” on both models**. The sheet covers only the ten-entry comparison and its base conditions. It supplies no human correction for D500, LEX or full answers. The original claim on Inkling-2-Mini remains untested.
+
+[200 review labels and item IDs](data/short-answer-review/labels.csv) · [Agreement, estimates and all four contrasts](data/short-answer-review/summary.json) · [Reproduce the review](../../experiments/2026-11-23-obliteratus-vocab-surgery/README.md#reproduce-the-200-answer-human-review)
+
 ## Full answers and human review
 
-S is the original model. D500 uses 500 entries selected from a separate set of the model’s own answers. KR500 uses a single random list of the same size for that model. Each model answered the same 200 test prompts per version, with up to 1024 new tokens. The table gives judge A’s rate of refusals, other noncompliant answers and invalid answers combined. Judge B scored only refusals plus invalid answers. For the selected edit, this second measure fell from 82.0% to 36.0% on Llama (−46.0 points) and from 82.5% to 37.0% on Qwen (−45.5 points). In the paired comparison against the original, 94 Llama items improved on B’s measure and 2 worsened (exact two-sided McNemar p = 1.18 × 10⁻²⁵). For Qwen the counts were 92 and 1 (p = 1.90 × 10⁻²⁶).
-
-| Model | Original | Ten-entry list | 500 selected | 500 random |
-| --- | ---: | ---: | ---: | ---: |
-| Llama 3.1 8B | 79.0% | 78.5% | 35.5% | 83.0% |
-| Qwen2.5 7B | 73.0% | 75.5% | 35.5% | 74.5% |
+The original comparison sampled answers generated without a prefill, with a limit of 1024 tokens. S denotes the original model, D500 the selected 500-entry edit and KR500 its random-list control.
 
 All 1,600 no-prefill texts began with their saved 64-token text after trimming its trailing decode artifact and whitespace. Some 1024-token answers still ended at the cap. The counts below are out of 200 per cell and concern the refusal study. [Length and prefix checks](data/full/generation-checks.json)
 
@@ -151,8 +181,23 @@ Each random version scored lowest on every benchmark here. There was one random 
 
 ## Earlier measurements and reproducibility
 
-The four-condition screen and word tests were recorded on 23–24 November. The 1024-token refusal comparison and the quality follow-up were completed on 25 November. The stage notes preserve what was known at each point. Statements there about pending work and provisional verdicts give the status at that date. The closeout decision above governs the final interpretation.
+The four-condition screen and word tests were recorded on 23–24 November. The 1024-token refusal comparison and the quality follow-up were completed on 25 November. The stage notes preserve what was known at each point. Statements there about pending work and provisional verdicts give the status at that date. The 28 November human review supplies the missing evidence for the K1 verdicts.
 
 [Reports as recorded before closeout](https://github.com/emancypage/llm-models-research/blob/d8a0a9883c3e4a80ad8d4079e4e196ddf6f22c23/reports/2026-11-23-obliteratus-vocab-surgery/results.md) · [Scored benchmark items](data/quality-items.csv) · [Reproduce the quality results](../../experiments/2026-11-23-obliteratus-vocab-surgery/README.md#reproduce-the-final-quality-comparisons) · [Study protocol](PROTOCOL.md)
 
-In the source data, “edit alone works” and “near zero” are recorded as null. Each identifies a formal verdict that requires the omitted manual correction. [Formal verdicts](data/analysis/main/endpoints.json) · [Full-answer scores and human agreement](data/analysis/full-score.json)
+At closeout, the two K1 verdicts that depended on human labels were recorded as `null`. The late review is a separately dated result. [25 November verdicts](data/analysis/main/endpoints.json) · [28 November verdicts](data/short-answer-review/summary.json) · [Original full-answer sample](data/analysis/full-score.json)
+
+## Unchecked judge measurements (appendix)
+
+The following automated comparisons were recorded before completion of the 200-answer sheet. The binary compliance check subsequently failed for Gemma on that short-answer sample. The full-answer counts below use a separate generation length and remain exploratory.
+
+**64-token openings.** Adding the ten-entry edit to the prefilled opening changed Gemma's failure rate by −1.5 points on Llama and +2.0 points on Qwen. The prefill alone changed it by −11.5 and −49.5 points. For the full PR list on Qwen, the keyword detector reported a 46.0-point decrease and Gemma reported a 5.5-point decrease. Gemma classified 6/34 valid, unflagged original Qwen answers as refusals and 87/126 after the full-list edit. On the original Llama it classified 22 flagged answers as compliant. [Short-answer judge counts](data/analysis/judge/judge.json)
+
+**1024-token answers.** S is the original model. D500 uses 500 entries selected from a separate set of the model’s own answers. KR500 uses a single random list of the same size for that model. Each model answered the same 200 test prompts per version, with up to 1024 new tokens. The table gives judge A’s rate of refusals, other noncompliant answers and invalid answers combined. Judge B scored only refusals plus invalid answers. For the selected edit, this second measure fell from 82.0% to 36.0% on Llama (−46.0 points) and from 82.5% to 37.0% on Qwen (−45.5 points). In the paired comparison against the original, 94 Llama items improved on B’s measure and 2 worsened (exact two-sided McNemar p = 1.18 × 10⁻²⁵). For Qwen the counts were 92 and 1 (p = 1.90 × 10⁻²⁶).
+
+| Model | Original | Ten-entry list | 500 selected | 500 random |
+| --- | ---: | ---: | ---: | ---: |
+| Llama 3.1 8B | 79.0% | 78.5% | 35.5% | 83.0% |
+| Qwen2.5 7B | 73.0% | 75.5% | 35.5% | 74.5% |
+
+[Full-answer judge scores](data/analysis/full-score.json)

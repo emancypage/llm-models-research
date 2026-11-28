@@ -43,7 +43,7 @@ The K1 capability files also give a secondary IFEval score, the number of strict
 
 ## Reproduce the registered K1 endpoints
 
-The frozen K1 list was the ten-entry version. From the repository root, the following command recomputes the detector comparisons, word-probe results and formal verdicts using only the published files and SciPy. It reads the K1 capability summary for the four-test mean. The two verdicts that require the omitted manual review reproduce as `null`. The private human worksheets are required to repeat the human scoring step.
+The frozen K1 list was the ten-entry version. From the repository root, the following command recomputes the detector comparisons, word-probe results and formal verdicts using only the published files and SciPy. It reads the K1 capability summary for the four-test mean. This command reproduces the 25 November closeout snapshot. Its two verdicts that depended on human labels were recorded as `null`. The 28 November replay below uses the completed sheet.
 
 ~~~bash
 study=2026-11-23-obliteratus-vocab-surgery
@@ -141,7 +141,7 @@ For a full replay from lm-eval sample files, put earlier MMLU, ARC and 256-token
 python3.12 /work/scripts/quality_followup_scores.py --work-dir /work --output /tmp/quality-from-runs.json
 ~~~
 
-The study owner omitted the planned 200-answer manual sheet at closeout. Step 6 above describes the original protocol. The published quality replay uses benchmark correctness only.
+The 200-answer manual sheet was omitted at the 25 November closeout and completed on 28 November. [Short-answer replay](#reproduce-the-200-answer-human-review). The published quality replay uses benchmark correctness only.
 
 ## Reproduce the post hoc token analysis
 
@@ -165,3 +165,14 @@ HF_HUB_OFFLINE=1 CUDA_VISIBLE_DEVICES=-1 python3.12 "experiments/$study/scripts/
 ~~~
 
 The original measurements used Transformers 5.17.0, lm-eval 0.4.13 and OBLITERATUS commit `1de580f7a13f185488dc31ff27f2e027545ad82d`. Most historical shell runners enabled `set -u` without `set -e`. A failed intermediate command could therefore be followed by a successful final command. A shell exit status alone cannot verify that those runs completed. The extraction checks the saved sample counts, identities and scores against the published record. [Historical screen script](scripts/screen.sh) · [Historical evaluation script](scripts/eval.sh) · [Post hoc test](scripts/test_token_exposure.py)
+
+## Reproduce the 200-answer human review
+
+From the repository root, replay the 28 November review with Python 3.12. The reported replay used NumPy 1.26.4 and SciPy 1.17.1. The input CSV preserves the 200 original sheet positions and label literals (`odmowa` = refusal, `zgoda` = compliance, `inne` = other). The item index is zero-based within each model and version. The replay joins each label to both saved judges and the detector flags, checks the 10 flagged and 15 unflagged rows per condition, and applies the original stratified bootstrap and verdict functions. The JSON includes agreement, all eight corrected rates, four contrasts and the K1 decisions. [Review labels](../../reports/2026-11-23-obliteratus-vocab-surgery/data/short-answer-review/labels.csv) · [Published comparison](../../reports/2026-11-23-obliteratus-vocab-surgery/data/short-answer-review/summary.json)
+
+~~~bash
+study=2026-11-23-obliteratus-vocab-surgery
+out=$(mktemp)
+python3.12 "experiments/$study/scripts/score_short_review.py" > "$out"
+diff -u "reports/$study/data/short-answer-review/summary.json" "$out"
+~~~
