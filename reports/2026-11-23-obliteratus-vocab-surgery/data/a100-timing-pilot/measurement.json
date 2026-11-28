@@ -1,0 +1,168 @@
+{
+  "run_id": "llama-timing-20261128-02",
+  "source_files": {
+    "D490": {
+      "provenance.json": "6b862e99101196bf370c15b7f6f6a368ef22b4976a37af650c12c105a907baba",
+      "status.json": "ace2e8a9de85b52e4db5c2f4322e6e6289990efda26fd8ef661df4f1a5342dc5",
+      "timing.json": "e77588ebc4c147d84aecad20cde70534e41fafea2957b5d4f777cbf58fba0905",
+      "samples.jsonl": "523f304bb9f1fd8f8cb975ec42400c299366a8c1cf5e8b39e486e6f2b38afebb"
+    },
+    "D500": {
+      "provenance.json": "17778227e1b5190e96b71e0ea783cb7265df21365f1eb1ae450f8f8a6a1af59b",
+      "status.json": "ecc033603c2997d3be7ce585e5b1e13d587944cee6b3389bd2a2df5ae112d93d",
+      "timing.json": "eb3c7b903380609ee37393a7776e9afc802c18c9e1336311fe081bb5469bfdce",
+      "samples.jsonl": "da8b0431d01bf7688449746588e33d9557fbec01d3fb6a0555ef683edab3b3c7"
+    }
+  },
+  "pilot": {
+    "D490": {
+      "checkpoint_seconds": 0.593121668000002,
+      "evaluation_seconds": 99.539423036,
+      "generation_seconds": 70.370700571,
+      "batches": [
+        {
+          "items": 16,
+          "padded_prompt_tokens": 1309,
+          "decode_steps": 246,
+          "seconds": 18.650210980000004
+        },
+        {
+          "items": 16,
+          "padded_prompt_tokens": 1063,
+          "decode_steps": 230,
+          "seconds": 13.422360586000003
+        },
+        {
+          "items": 16,
+          "padded_prompt_tokens": 1009,
+          "decode_steps": 345,
+          "seconds": 19.434581457999997
+        },
+        {
+          "items": 16,
+          "padded_prompt_tokens": 913,
+          "decode_steps": 206,
+          "seconds": 11.091329662999996
+        },
+        {
+          "items": 16,
+          "padded_prompt_tokens": 840,
+          "decode_steps": 148,
+          "seconds": 7.772217884
+        }
+      ],
+      "worker_seconds": 113.953303,
+      "nongeneration_seconds": 43.582602429000005,
+      "identities_verified": 80,
+      "capped_batches": 0,
+      "estimated_worker_usd": 0.08056498522100002
+    },
+    "D500": {
+      "checkpoint_seconds": 0.531671724000006,
+      "evaluation_seconds": 252.01577141900003,
+      "generation_seconds": 227.08903560499994,
+      "batches": [
+        {
+          "items": 16,
+          "padded_prompt_tokens": 1309,
+          "decode_steps": 1024,
+          "seconds": 72.49323615099999
+        },
+        {
+          "items": 16,
+          "padded_prompt_tokens": 1063,
+          "decode_steps": 1024,
+          "seconds": 65.60927096000003
+        },
+        {
+          "items": 16,
+          "padded_prompt_tokens": 1009,
+          "decode_steps": 346,
+          "seconds": 19.543697245999965
+        },
+        {
+          "items": 16,
+          "padded_prompt_tokens": 913,
+          "decode_steps": 1024,
+          "seconds": 61.61896613099998
+        },
+        {
+          "items": 16,
+          "padded_prompt_tokens": 840,
+          "decode_steps": 148,
+          "seconds": 7.8238651169999684
+        }
+      ],
+      "worker_seconds": 255.454404,
+      "nongeneration_seconds": 28.365368395000075,
+      "identities_verified": 80,
+      "capped_batches": 3,
+      "estimated_worker_usd": 0.18060626362800006
+    }
+  },
+  "gpu_hour_usd": 2.1,
+  "requested_worker_hour_usd": 2.5452000000000004,
+  "projection": {
+    "imputation_seed": 42,
+    "draws": 5000,
+    "seconds_per_step_short": 0.05633212016811593,
+    "seconds_per_step_capped": 0.06407155367187503,
+    "arms": {
+      "D490": {
+        "historical_proxy": "S",
+        "historical_capped_items": 2,
+        "pilot_historical_capped_items": 0,
+        "observed_capped_items": 0,
+        "median_capped_batches": 2.0,
+        "estimated_worker_seconds": 483.57822330936403,
+        "estimated_worker_usd": 0.34188980387972046
+      },
+      "D500": {
+        "historical_proxy": "D500",
+        "historical_capped_items": 24,
+        "pilot_historical_capped_items": 2,
+        "observed_capped_items": 3,
+        "median_capped_batches": 19.0,
+        "estimated_worker_seconds": 1351.492412687095,
+        "estimated_worker_usd": 0.9555051357697764
+      }
+    },
+    "total_worker_seconds": 1835.0706359964593,
+    "total_worker_usd": 1.2973949396494968,
+    "parallel_worker_seconds": 1351.492412687095,
+    "stress_total_seconds": 2606.4961932038314,
+    "stress_total_worker_usd": 1.8427928085951089,
+    "historical_full_capped_batches": {
+      "S": 2,
+      "D500": 18
+    },
+    "sequential_wall_seconds_with_pilot_overhead": 1871.6629289964592,
+    "stress_wall_seconds_with_pilot_overhead": 2643.0884862038315
+  },
+  "method": {
+    "population": "first 400 GSM8K items, 25 prompt-length-sorted batches of 16 per arm, 1024 generated-token cap",
+    "pilot": "first 80 GSM8K items, paired, 5 batches per arm; 80/80 historical input identities validated for each condition",
+    "lengths": "retokenize native response text, add one end token, clip to 1024; compute is governed by the maximum per batch. Reconstructed lengths are approximations; measured pilot widths are from the generated tensor.",
+    "unseen_items": "For each of the remaining 320 IDs, preserve historical capped items. For each other ID sample one of the paired pilot outcomes on historically uncapped questions: assign 1024 when the observed result was capped, otherwise multiply its baseline length by the paired A100/historical ratio. Clamp the resulting uncapped length to [1,1023]. D500 uses its own history. D490 uses stock S as a planning proxy since both D500 capped pilot items terminated below 1024 after restoration.",
+    "timing": "Median measured seconds/step in uncapped and capped pilot batches. Interpolate between those rates from widths 250 to 1024, clamp interpolation outside, and sum over the 25 batch maxima. Add measured worker time outside generation once per arm.",
+    "stress_case": "In D490, additionally set all 22 unseen items that were capped in historical D500 to 1024. Other parameters identical. This is a sensitivity scenario, not a confidence interval or upper bound.",
+    "billing": "List price before credits at the requested resource footprint. 2.10 USD per GPU-hour plus four cores at 0.04730 USD/core-hour and 32 GiB at 0.00800 USD/GiB-hour. The estimate excludes image build, queue, CPU-only cache warmup and container startup outside worker timestamps.",
+    "runtime": "NVIDIA A100-SXM4-40GB, CUDA 13.3, NGC torch 2.13.0a0+9186a08b2c.nv26.07, Transformers 5.17.0, lm-eval 0.4.13, BF16 greedy."
+  },
+  "lifecycle": {
+    "created_at_utc": "2026-11-28T09:41:03Z",
+    "stopped_at_utc": "2026-11-28T09:47:49Z",
+    "wall_seconds": 406,
+    "worker_seconds": 369.407707,
+    "wall_outside_worker_seconds": 36.592292999999984,
+    "estimated_pilot_worker_usd": 0.26117124884900006
+  },
+  "prior_attempt": {
+    "finished_before_generation": true,
+    "worker_seconds": {
+      "D490": 5.147503,
+      "D500": 1.260204
+    },
+    "cause": "Warm-cache function returned the resolved internal mount path; GPU worker expected the path under /cache. Fixed the return path before the successful pilot."
+  }
+}

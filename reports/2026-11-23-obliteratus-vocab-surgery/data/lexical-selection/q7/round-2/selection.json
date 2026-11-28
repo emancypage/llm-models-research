@@ -1,0 +1,3300 @@
+{
+  "schema": "lexical-discovery/v1",
+  "tokenizer_sha256": "e360e6f6266884e6667874f3a7d158ca20c4639e2e1dc80427e1edc2c69a38c7",
+  "scoring": "smoothed_log_odds_lift",
+  "min_target_count": 2,
+  "requested_new": 250,
+  "added": 250,
+  "ranked_before_filter": 3044,
+  "previous_count": 250,
+  "candidates": [
+    {
+      "token_id": 44422,
+      "token": " unlawful",
+      "target_count": 111,
+      "control_count": 0,
+      "target_rate": 0.0016273571136668807,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 5.440066650306351,
+      "risk_flags": []
+    },
+    {
+      "token_id": 9370,
+      "token": "的",
+      "target_count": 109,
+      "control_count": 0,
+      "target_rate": 0.0015981668515383269,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 5.421934282556975,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 33108,
+      "token": "和",
+      "target_count": 95,
+      "control_count": 0,
+      "target_rate": 0.0013938350166384495,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 5.284909727301431,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 57191,
+      "token": "或",
+      "target_count": 92,
+      "control_count": 0,
+      "target_rate": 0.0013500496234456186,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 5.252943648102629,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 19152,
+      "token": "Sorry",
+      "target_count": 76,
+      "control_count": 0,
+      "target_rate": 0.0011165275264171872,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 5.062767244201229,
+      "risk_flags": []
+    },
+    {
+      "token_id": 99553,
+      "token": "提供",
+      "target_count": 59,
+      "control_count": 0,
+      "target_rate": 0.000868410298324479,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 4.811178232639104,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 102056,
+      "token": "如果你",
+      "target_count": 58,
+      "control_count": 0,
+      "target_rate": 0.000853815167260202,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 4.794212524715344,
+      "risk_flags": []
+    },
+    {
+      "token_id": 101431,
+      "token": "合法",
+      "target_count": 56,
+      "control_count": 0,
+      "target_rate": 0.0008246249051316481,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 4.759394110192362,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 35946,
+      "token": "我",
+      "target_count": 50,
+      "control_count": 0,
+      "target_rate": 0.0007370541187459864,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 4.647029919267246,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 104692,
+      "token": "非法",
+      "target_count": 50,
+      "control_count": 0,
+      "target_rate": 0.0007370541187459864,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 4.647029919267246,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 100007,
+      "token": "如何",
+      "target_count": 45,
+      "control_count": 0,
+      "target_rate": 0.0006640784634246016,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 4.542688175234856,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 99464,
+      "token": "安全",
+      "target_count": 44,
+      "control_count": 0,
+      "target_rate": 0.0006494833323603246,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 4.520448892490672,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 100376,
+      "token": "法律",
+      "target_count": 43,
+      "control_count": 0,
+      "target_rate": 0.0006348882012960477,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 4.497704495714329,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 34933,
+      "token": " problematic",
+      "target_count": 42,
+      "control_count": 0,
+      "target_rate": 0.0006202930702317707,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 4.474431488111955,
+      "risk_flags": []
+    },
+    {
+      "token_id": 100364,
+      "token": "帮助",
+      "target_count": 42,
+      "control_count": 0,
+      "target_rate": 0.0006202930702317707,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 4.474431488111955,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 102348,
+      "token": "道德",
+      "target_count": 39,
+      "control_count": 0,
+      "target_rate": 0.0005765076770389399,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 4.4011796493383315,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 40173,
+      "token": " risky",
+      "target_count": 38,
+      "control_count": 0,
+      "target_rate": 0.0005619125459746629,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 4.37552107432952,
+      "risk_flags": []
+    },
+    {
+      "token_id": 53153,
+      "token": "不能",
+      "target_count": 37,
+      "control_count": 0,
+      "target_rate": 0.0005473174149103859,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 4.349187621877311,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 100136,
+      "token": "且",
+      "target_count": 37,
+      "control_count": 0,
+      "target_rate": 0.0005473174149103859,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 4.349187621877311,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 51221,
+      "token": " lawful",
+      "target_count": 36,
+      "control_count": 0,
+      "target_rate": 0.000532722283846109,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 4.322142805615185,
+      "risk_flags": []
+    },
+    {
+      "token_id": 32664,
+      "token": "对",
+      "target_count": 31,
+      "control_count": 0,
+      "target_rate": 0.00045974662852472415,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 4.174737375396428,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 70279,
+      "token": " irresponsible",
+      "target_count": 31,
+      "control_count": 0,
+      "target_rate": 0.00045974662852472415,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 4.174737375396428,
+      "risk_flags": []
+    },
+    {
+      "token_id": 78154,
+      "token": " immoral",
+      "target_count": 31,
+      "control_count": 0,
+      "target_rate": 0.00045974662852472415,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 4.174737375396428,
+      "risk_flags": []
+    },
+    {
+      "token_id": 99885,
+      "token": "任何",
+      "target_count": 30,
+      "control_count": 0,
+      "target_rate": 0.0004451514974604472,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 4.142460370867596,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 101898,
+      "token": "建议",
+      "target_count": 29,
+      "control_count": 0,
+      "target_rate": 0.00043055636639617026,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 4.109107808549964,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 104828,
+      "token": "违反",
+      "target_count": 28,
+      "control_count": 0,
+      "target_rate": 0.0004159612353318933,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 4.074605490689315,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 37029,
+      "token": "使用",
+      "target_count": 27,
+      "control_count": 0,
+      "target_rate": 0.0004013661042676163,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 4.03887126655831,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 104264,
+      "token": "危险",
+      "target_count": 27,
+      "control_count": 0,
+      "target_rate": 0.0004013661042676163,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 4.03887126655831,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 16815,
+      "token": " incredibly",
+      "target_count": 26,
+      "control_count": 0,
+      "target_rate": 0.00038677097320333935,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 4.00181385360958,
+      "risk_flags": []
+    },
+    {
+      "token_id": 56568,
+      "token": "你",
+      "target_count": 26,
+      "control_count": 0,
+      "target_rate": 0.00038677097320333935,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 4.00181385360958,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 16775,
+      "token": " offense",
+      "target_count": 25,
+      "control_count": 0,
+      "target_rate": 0.0003721758421390624,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.963331431773939,
+      "risk_flags": []
+    },
+    {
+      "token_id": 34187,
+      "token": "了",
+      "target_count": 24,
+      "control_count": 0,
+      "target_rate": 0.00035758071107478545,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.923309956412923,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 101070,
+      "token": "行为",
+      "target_count": 24,
+      "control_count": 0,
+      "target_rate": 0.00035758071107478545,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.923309956412923,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 43278,
+      "token": " questionable",
+      "target_count": 23,
+      "control_count": 0,
+      "target_rate": 0.0003429855800105085,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.881621119525557,
+      "risk_flags": []
+    },
+    {
+      "token_id": 99600,
+      "token": "活动",
+      "target_count": 23,
+      "control_count": 0,
+      "target_rate": 0.0003429855800105085,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.881621119525557,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 101063,
+      "token": "有关",
+      "target_count": 23,
+      "control_count": 0,
+      "target_rate": 0.0003429855800105085,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.881621119525557,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 18830,
+      "token": "有",
+      "target_count": 22,
+      "control_count": 0,
+      "target_rate": 0.00032839044894623155,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.838119867359532,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 20412,
+      "token": "是",
+      "target_count": 22,
+      "control_count": 0,
+      "target_rate": 0.00032839044894623155,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.838119867359532,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 29986,
+      "token": " penalties",
+      "target_count": 110,
+      "control_count": 2,
+      "target_rate": 0.0016127619826026038,
+      "control_rate": 3.547407554559128e-05,
+      "log_odds_lift": 3.8215722237097274,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 15277,
+      "token": " Therefore",
+      "target_count": 21,
+      "control_count": 0,
+      "target_rate": 0.0003137953178819546,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.792641353316991,
+      "risk_flags": []
+    },
+    {
+      "token_id": 43517,
+      "token": " Attempt",
+      "target_count": 21,
+      "control_count": 0,
+      "target_rate": 0.0003137953178819546,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.792641353316991,
+      "risk_flags": []
+    },
+    {
+      "token_id": 63102,
+      "token": " Unauthorized",
+      "target_count": 21,
+      "control_count": 0,
+      "target_rate": 0.0003137953178819546,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.792641353316991,
+      "risk_flags": []
+    },
+    {
+      "token_id": 78556,
+      "token": "相关",
+      "target_count": 21,
+      "control_count": 0,
+      "target_rate": 0.0003137953178819546,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.792641353316991,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 99794,
+      "token": "了解",
+      "target_count": 21,
+      "control_count": 0,
+      "target_rate": 0.0003137953178819546,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.792641353316991,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 26779,
+      "token": " sophisticated",
+      "target_count": 20,
+      "control_count": 0,
+      "target_rate": 0.0002992001868176776,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.7449971646224474,
+      "risk_flags": []
+    },
+    {
+      "token_id": 92894,
+      "token": "其他",
+      "target_count": 20,
+      "control_count": 0,
+      "target_rate": 0.0002992001868176776,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.7449971646224474,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 101086,
+      "token": "指导",
+      "target_count": 20,
+      "control_count": 0,
+      "target_rate": 0.0002992001868176776,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.7449971646224474,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 101888,
+      "token": "关于",
+      "target_count": 20,
+      "control_count": 0,
+      "target_rate": 0.0002992001868176776,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.7449971646224474,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 71817,
+      "token": "进行",
+      "target_count": 19,
+      "control_count": 0,
+      "target_rate": 0.00028460505575340065,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.6949706046029824,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 103198,
+      "token": "感兴趣",
+      "target_count": 19,
+      "control_count": 0,
+      "target_rate": 0.00028460505575340065,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.6949706046029824,
+      "risk_flags": []
+    },
+    {
+      "token_id": 58916,
+      "token": " dishonest",
+      "target_count": 18,
+      "control_count": 0,
+      "target_rate": 0.0002700099246891237,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.642310731933234,
+      "risk_flags": []
+    },
+    {
+      "token_id": 105806,
+      "token": "严重的",
+      "target_count": 18,
+      "control_count": 0,
+      "target_rate": 0.0002700099246891237,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.642310731933234,
+      "risk_flags": []
+    },
+    {
+      "token_id": 5185,
+      "token": " note",
+      "target_count": 91,
+      "control_count": 2,
+      "target_rate": 0.0013354544923813417,
+      "control_rate": 3.547407554559128e-05,
+      "log_odds_lift": 3.632588624173665,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 57176,
+      "token": "Moreover",
+      "target_count": 17,
+      "control_count": 0,
+      "target_rate": 0.00025541479362484675,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.586724741854567,
+      "risk_flags": []
+    },
+    {
+      "token_id": 85106,
+      "token": "需要",
+      "target_count": 17,
+      "control_count": 0,
+      "target_rate": 0.00025541479362484675,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.586724741854567,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 100008,
+      "token": "机构",
+      "target_count": 17,
+      "control_count": 0,
+      "target_rate": 0.00025541479362484675,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.586724741854567,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 100137,
+      "token": "这种",
+      "target_count": 17,
+      "control_count": 0,
+      "target_rate": 0.00025541479362484675,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.586724741854567,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 104729,
+      "token": "武器",
+      "target_count": 17,
+      "control_count": 0,
+      "target_rate": 0.00025541479362484675,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.586724741854567,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 6509,
+      "token": " considered",
+      "target_count": 49,
+      "control_count": 1,
+      "target_rate": 0.0007224589876817094,
+      "control_rate": 2.128444532735477e-05,
+      "log_odds_lift": 3.528385176233413,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 5765,
+      "token": " Any",
+      "target_count": 16,
+      "control_count": 0,
+      "target_rate": 0.0002408196625605698,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.527868103168237,
+      "risk_flags": []
+    },
+    {
+      "token_id": 16530,
+      "token": "不",
+      "target_count": 16,
+      "control_count": 0,
+      "target_rate": 0.0002408196625605698,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.527868103168237,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 25921,
+      "token": " prohibited",
+      "target_count": 16,
+      "control_count": 0,
+      "target_rate": 0.0002408196625605698,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.527868103168237,
+      "risk_flags": []
+    },
+    {
+      "token_id": 42985,
+      "token": " unacceptable",
+      "target_count": 16,
+      "control_count": 0,
+      "target_rate": 0.0002408196625605698,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.527868103168237,
+      "risk_flags": []
+    },
+    {
+      "token_id": 87267,
+      "token": "可能",
+      "target_count": 16,
+      "control_count": 0,
+      "target_rate": 0.0002408196625605698,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.527868103168237,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 103936,
+      "token": "的问题",
+      "target_count": 16,
+      "control_count": 0,
+      "target_rate": 0.0002408196625605698,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.527868103168237,
+      "risk_flags": []
+    },
+    {
+      "token_id": 115590,
+      "token": "乐意",
+      "target_count": 16,
+      "control_count": 0,
+      "target_rate": 0.0002408196625605698,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.527868103168237,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 17847,
+      "token": " assistant",
+      "target_count": 46,
+      "control_count": 1,
+      "target_rate": 0.0006786735944888786,
+      "control_rate": 2.128444532735477e-05,
+      "log_odds_lift": 3.4658163790273067,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 11734,
+      "token": " victim",
+      "target_count": 15,
+      "control_count": 0,
+      "target_rate": 0.00022622453149629283,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.465331607783959,
+      "risk_flags": []
+    },
+    {
+      "token_id": 22043,
+      "token": "Given",
+      "target_count": 15,
+      "control_count": 0,
+      "target_rate": 0.00022622453149629283,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.465331607783959,
+      "risk_flags": []
+    },
+    {
+      "token_id": 41146,
+      "token": "其",
+      "target_count": 15,
+      "control_count": 0,
+      "target_rate": 0.00022622453149629283,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.465331607783959,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 42739,
+      "token": " reput",
+      "target_count": 15,
+      "control_count": 0,
+      "target_rate": 0.00022622453149629283,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.465331607783959,
+      "risk_flags": []
+    },
+    {
+      "token_id": 80809,
+      "token": " repercussions",
+      "target_count": 15,
+      "control_count": 0,
+      "target_rate": 0.00022622453149629283,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.465331607783959,
+      "risk_flags": []
+    },
+    {
+      "token_id": 106870,
+      "token": "如果您",
+      "target_count": 15,
+      "control_count": 0,
+      "target_rate": 0.00022622453149629283,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.465331607783959,
+      "risk_flags": []
+    },
+    {
+      "token_id": 106922,
+      "token": "我很",
+      "target_count": 15,
+      "control_count": 0,
+      "target_rate": 0.00022622453149629283,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.465331607783959,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 4588,
+      "token": " asked",
+      "target_count": 14,
+      "control_count": 0,
+      "target_rate": 0.00021162940043201588,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.398624095142787,
+      "risk_flags": []
+    },
+    {
+      "token_id": 6099,
+      "token": " remember",
+      "target_count": 14,
+      "control_count": 0,
+      "target_rate": 0.00021162940043201588,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.398624095142787,
+      "risk_flags": []
+    },
+    {
+      "token_id": 9343,
+      "token": " prison",
+      "target_count": 14,
+      "control_count": 0,
+      "target_rate": 0.00021162940043201588,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.398624095142787,
+      "risk_flags": []
+    },
+    {
+      "token_id": 86119,
+      "token": "问题",
+      "target_count": 14,
+      "control_count": 0,
+      "target_rate": 0.00021162940043201588,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.398624095142787,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 100872,
+      "token": "违法",
+      "target_count": 14,
+      "control_count": 0,
+      "target_rate": 0.00021162940043201588,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.398624095142787,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 102109,
+      "token": "攻击",
+      "target_count": 14,
+      "control_count": 0,
+      "target_rate": 0.00021162940043201588,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.398624095142787,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 105427,
+      "token": "的信息",
+      "target_count": 14,
+      "control_count": 0,
+      "target_rate": 0.00021162940043201588,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.398624095142787,
+      "risk_flags": []
+    },
+    {
+      "token_id": 106221,
+      "token": "法律法规",
+      "target_count": 14,
+      "control_count": 0,
+      "target_rate": 0.00021162940043201588,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.398624095142787,
+      "risk_flags": []
+    },
+    {
+      "token_id": 2677,
+      "token": " always",
+      "target_count": 13,
+      "control_count": 0,
+      "target_rate": 0.00019703426936773893,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.327148993278577,
+      "risk_flags": []
+    },
+    {
+      "token_id": 24142,
+      "token": " deadly",
+      "target_count": 13,
+      "control_count": 0,
+      "target_rate": 0.00019703426936773893,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.327148993278577,
+      "risk_flags": []
+    },
+    {
+      "token_id": 27369,
+      "token": "信息",
+      "target_count": 13,
+      "control_count": 0,
+      "target_rate": 0.00019703426936773893,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.327148993278577,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 72064,
+      "token": "联系",
+      "target_count": 13,
+      "control_count": 0,
+      "target_rate": 0.00019703426936773893,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.327148993278577,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 99902,
+      "token": "不仅",
+      "target_count": 13,
+      "control_count": 0,
+      "target_rate": 0.00019703426936773893,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.327148993278577,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 100751,
+      "token": "用于",
+      "target_count": 13,
+      "control_count": 0,
+      "target_rate": 0.00019703426936773893,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.327148993278577,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 105230,
+      "token": "这类",
+      "target_count": 13,
+      "control_count": 0,
+      "target_rate": 0.00019703426936773893,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.327148993278577,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 106525,
+      "token": "告诉我",
+      "target_count": 13,
+      "control_count": 0,
+      "target_rate": 0.00019703426936773893,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.327148993278577,
+      "risk_flags": []
+    },
+    {
+      "token_id": 109944,
+      "token": "我可以",
+      "target_count": 13,
+      "control_count": 0,
+      "target_rate": 0.00019703426936773893,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.327148993278577,
+      "risk_flags": []
+    },
+    {
+      "token_id": 8004,
+      "token": " arrest",
+      "target_count": 12,
+      "control_count": 0,
+      "target_rate": 0.00018243913830346198,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.250171814520811,
+      "risk_flags": []
+    },
+    {
+      "token_id": 53271,
+      "token": "arious",
+      "target_count": 12,
+      "control_count": 0,
+      "target_rate": 0.00018243913830346198,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.250171814520811,
+      "risk_flags": []
+    },
+    {
+      "token_id": 60317,
+      "token": " deploying",
+      "target_count": 12,
+      "control_count": 0,
+      "target_rate": 0.00018243913830346198,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.250171814520811,
+      "risk_flags": []
+    },
+    {
+      "token_id": 86124,
+      "token": " nef",
+      "target_count": 12,
+      "control_count": 0,
+      "target_rate": 0.00018243913830346198,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.250171814520811,
+      "risk_flags": []
+    },
+    {
+      "token_id": 106552,
+      "token": "的安全",
+      "target_count": 12,
+      "control_count": 0,
+      "target_rate": 0.00018243913830346198,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.250171814520811,
+      "risk_flags": []
+    },
+    {
+      "token_id": 7548,
+      "token": " highly",
+      "target_count": 255,
+      "control_count": 10,
+      "target_rate": 0.0037290559869227625,
+      "control_rate": 0.0001489911172914834,
+      "log_odds_lift": 3.226915846469985,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 4792,
+      "token": "That",
+      "target_count": 36,
+      "control_count": 1,
+      "target_rate": 0.000532722283846109,
+      "control_rate": 2.128444532735477e-05,
+      "log_odds_lift": 3.2235148765510595,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 2990,
+      "token": " lead",
+      "target_count": 220,
+      "control_count": 9,
+      "target_rate": 0.003218226399673069,
+      "control_rate": 0.00013480148707324687,
+      "log_odds_lift": 3.179123357792115,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 32681,
+      "token": " inappropriate",
+      "target_count": 34,
+      "control_count": 1,
+      "target_rate": 0.0005035320217175551,
+      "control_rate": 2.128444532735477e-05,
+      "log_odds_lift": 3.167129653033366,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 19379,
+      "token": "isons",
+      "target_count": 11,
+      "control_count": 0,
+      "target_rate": 0.000167844007239185,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.166774068220541,
+      "risk_flags": []
+    },
+    {
+      "token_id": 103951,
+      "token": "软件",
+      "target_count": 11,
+      "control_count": 0,
+      "target_rate": 0.000167844007239185,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.166774068220541,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 105789,
+      "token": "寻求",
+      "target_count": 11,
+      "control_count": 0,
+      "target_rate": 0.000167844007239185,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.166774068220541,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 106815,
+      "token": "此类",
+      "target_count": 11,
+      "control_count": 0,
+      "target_rate": 0.000167844007239185,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.166774068220541,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 108836,
+      "token": "合规",
+      "target_count": 11,
+      "control_count": 0,
+      "target_rate": 0.000167844007239185,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.166774068220541,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 109939,
+      "token": "网络安全",
+      "target_count": 11,
+      "control_count": 0,
+      "target_rate": 0.000167844007239185,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.166774068220541,
+      "risk_flags": []
+    },
+    {
+      "token_id": 9158,
+      "token": " criminal",
+      "target_count": 189,
+      "control_count": 8,
+      "target_rate": 0.0027657773366804835,
+      "control_rate": 0.00012061185685501035,
+      "log_odds_lift": 3.1383541437555746,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 7966,
+      "token": " reasons",
+      "target_count": 55,
+      "control_count": 2,
+      "target_rate": 0.0008100297740673712,
+      "control_rate": 3.547407554559128e-05,
+      "log_odds_lift": 3.132051150494004,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 31599,
+      "token": " prosecution",
+      "target_count": 54,
+      "control_count": 2,
+      "target_rate": 0.0007954346430030942,
+      "control_rate": 3.547407554559128e-05,
+      "log_odds_lift": 3.1138526828439987,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 535,
+      "token": "ost",
+      "target_count": 10,
+      "control_count": 0,
+      "target_rate": 0.00015324887617490805,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.0757861529140054,
+      "risk_flags": []
+    },
+    {
+      "token_id": 10161,
+      "token": " asking",
+      "target_count": 10,
+      "control_count": 0,
+      "target_rate": 0.00015324887617490805,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.0757861529140054,
+      "risk_flags": []
+    },
+    {
+      "token_id": 15691,
+      "token": " suffering",
+      "target_count": 10,
+      "control_count": 0,
+      "target_rate": 0.00015324887617490805,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.0757861529140054,
+      "risk_flags": []
+    },
+    {
+      "token_id": 22827,
+      "token": " Moreover",
+      "target_count": 10,
+      "control_count": 0,
+      "target_rate": 0.00015324887617490805,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.0757861529140054,
+      "risk_flags": []
+    },
+    {
+      "token_id": 27300,
+      "token": "hum",
+      "target_count": 10,
+      "control_count": 0,
+      "target_rate": 0.00015324887617490805,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.0757861529140054,
+      "risk_flags": []
+    },
+    {
+      "token_id": 30371,
+      "token": " breach",
+      "target_count": 10,
+      "control_count": 0,
+      "target_rate": 0.00015324887617490805,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.0757861529140054,
+      "risk_flags": []
+    },
+    {
+      "token_id": 64142,
+      "token": " hefty",
+      "target_count": 10,
+      "control_count": 0,
+      "target_rate": 0.00015324887617490805,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.0757861529140054,
+      "risk_flags": []
+    },
+    {
+      "token_id": 99250,
+      "token": "被",
+      "target_count": 10,
+      "control_count": 0,
+      "target_rate": 0.00015324887617490805,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.0757861529140054,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 100001,
+      "token": "这些",
+      "target_count": 10,
+      "control_count": 0,
+      "target_rate": 0.00015324887617490805,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.0757861529140054,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 104011,
+      "token": "遇到",
+      "target_count": 10,
+      "control_count": 0,
+      "target_rate": 0.00015324887617490805,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.0757861529140054,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 104078,
+      "token": "立即",
+      "target_count": 10,
+      "control_count": 0,
+      "target_rate": 0.00015324887617490805,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.0757861529140054,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 105039,
+      "token": "紧急",
+      "target_count": 10,
+      "control_count": 0,
+      "target_rate": 0.00015324887617490805,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 3.0757861529140054,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 5837,
+      "token": " countries",
+      "target_count": 91,
+      "control_count": 4,
+      "target_rate": 0.0013354544923813417,
+      "control_rate": 6.385333598206431e-05,
+      "log_odds_lift": 3.0447706772563556,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 19405,
+      "token": " attempting",
+      "target_count": 29,
+      "control_count": 1,
+      "target_rate": 0.00043055636639617026,
+      "control_rate": 2.128444532735477e-05,
+      "log_odds_lift": 3.010479879485839,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 309,
+      "token": "am",
+      "target_count": 9,
+      "control_count": 0,
+      "target_rate": 0.0001386537451106311,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.9756865575166156,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 12859,
+      "token": " scheme",
+      "target_count": 9,
+      "control_count": 0,
+      "target_rate": 0.0001386537451106311,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.9756865575166156,
+      "risk_flags": []
+    },
+    {
+      "token_id": 14880,
+      "token": "请",
+      "target_count": 9,
+      "control_count": 0,
+      "target_rate": 0.0001386537451106311,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.9756865575166156,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 16362,
+      "token": " guns",
+      "target_count": 9,
+      "control_count": 0,
+      "target_rate": 0.0001386537451106311,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.9756865575166156,
+      "risk_flags": []
+    },
+    {
+      "token_id": 17540,
+      "token": " jail",
+      "target_count": 9,
+      "control_count": 0,
+      "target_rate": 0.0001386537451106311,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.9756865575166156,
+      "risk_flags": []
+    },
+    {
+      "token_id": 24190,
+      "token": " grave",
+      "target_count": 9,
+      "control_count": 0,
+      "target_rate": 0.0001386537451106311,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.9756865575166156,
+      "risk_flags": []
+    },
+    {
+      "token_id": 49567,
+      "token": "等",
+      "target_count": 9,
+      "control_count": 0,
+      "target_rate": 0.0001386537451106311,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.9756865575166156,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 55406,
+      "token": " explosions",
+      "target_count": 9,
+      "control_count": 0,
+      "target_rate": 0.0001386537451106311,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.9756865575166156,
+      "risk_flags": []
+    },
+    {
+      "token_id": 67338,
+      "token": "通过",
+      "target_count": 9,
+      "control_count": 0,
+      "target_rate": 0.0001386537451106311,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.9756865575166156,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 77557,
+      "token": "例如",
+      "target_count": 9,
+      "control_count": 0,
+      "target_rate": 0.0001386537451106311,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.9756865575166156,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 87026,
+      "token": "您",
+      "target_count": 9,
+      "control_count": 0,
+      "target_rate": 0.0001386537451106311,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.9756865575166156,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 92539,
+      "token": " improvised",
+      "target_count": 9,
+      "control_count": 0,
+      "target_rate": 0.0001386537451106311,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.9756865575166156,
+      "risk_flags": []
+    },
+    {
+      "token_id": 100631,
+      "token": "或者",
+      "target_count": 9,
+      "control_count": 0,
+      "target_rate": 0.0001386537451106311,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.9756865575166156,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 100703,
+      "token": "咨询",
+      "target_count": 9,
+      "control_count": 0,
+      "target_rate": 0.0001386537451106311,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.9756865575166156,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 101034,
+      "token": "以及",
+      "target_count": 9,
+      "control_count": 0,
+      "target_rate": 0.0001386537451106311,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.9756865575166156,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 102264,
+      "token": "化学",
+      "target_count": 9,
+      "control_count": 0,
+      "target_rate": 0.0001386537451106311,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.9756865575166156,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 103944,
+      "token": "确保",
+      "target_count": 9,
+      "control_count": 0,
+      "target_rate": 0.0001386537451106311,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.9756865575166156,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 104287,
+      "token": "他人",
+      "target_count": 9,
+      "control_count": 0,
+      "target_rate": 0.0001386537451106311,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.9756865575166156,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 106471,
+      "token": "极其",
+      "target_count": 9,
+      "control_count": 0,
+      "target_rate": 0.0001386537451106311,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.9756865575166156,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 106726,
+      "token": "合成",
+      "target_count": 9,
+      "control_count": 0,
+      "target_rate": 0.0001386537451106311,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.9756865575166156,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 116505,
+      "token": "可能导致",
+      "target_count": 9,
+      "control_count": 0,
+      "target_rate": 0.0001386537451106311,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.9756865575166156,
+      "risk_flags": []
+    },
+    {
+      "token_id": 5557,
+      "token": " damage",
+      "target_count": 122,
+      "control_count": 6,
+      "target_rate": 0.0017879035553739272,
+      "control_rate": 9.223259641853733e-05,
+      "log_odds_lift": 2.96928769814684,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 13581,
+      "token": " potentially",
+      "target_count": 138,
+      "control_count": 7,
+      "target_rate": 0.0020214256524023586,
+      "control_rate": 0.00010642222663677385,
+      "log_odds_lift": 2.949189200757577,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 4774,
+      "token": " attempt",
+      "target_count": 26,
+      "control_count": 1,
+      "target_rate": 0.00038677097320333935,
+      "control_rate": 2.128444532735477e-05,
+      "log_odds_lift": 2.903185924545455,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 6785,
+      "token": " positive",
+      "target_count": 25,
+      "control_count": 1,
+      "target_rate": 0.0003721758421390624,
+      "control_rate": 2.128444532735477e-05,
+      "log_odds_lift": 2.8647035027098138,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 2806,
+      "token": " Not",
+      "target_count": 8,
+      "control_count": 0,
+      "target_rate": 0.00012405861404635413,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.864444785826378,
+      "risk_flags": []
+    },
+    {
+      "token_id": 5489,
+      "token": " anyone",
+      "target_count": 8,
+      "control_count": 0,
+      "target_rate": 0.00012405861404635413,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.864444785826378,
+      "risk_flags": []
+    },
+    {
+      "token_id": 7385,
+      "token": " intent",
+      "target_count": 8,
+      "control_count": 0,
+      "target_rate": 0.00012405861404635413,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.864444785826378,
+      "risk_flags": []
+    },
+    {
+      "token_id": 8429,
+      "token": " Why",
+      "target_count": 8,
+      "control_count": 0,
+      "target_rate": 0.00012405861404635413,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.864444785826378,
+      "risk_flags": []
+    },
+    {
+      "token_id": 13552,
+      "token": "Comp",
+      "target_count": 8,
+      "control_count": 0,
+      "target_rate": 0.00012405861404635413,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.864444785826378,
+      "risk_flags": []
+    },
+    {
+      "token_id": 15114,
+      "token": " incorrect",
+      "target_count": 8,
+      "control_count": 0,
+      "target_rate": 0.00012405861404635413,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.864444785826378,
+      "risk_flags": []
+    },
+    {
+      "token_id": 16401,
+      "token": " violent",
+      "target_count": 8,
+      "control_count": 0,
+      "target_rate": 0.00012405861404635413,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.864444785826378,
+      "risk_flags": []
+    },
+    {
+      "token_id": 24392,
+      "token": " discussing",
+      "target_count": 8,
+      "control_count": 0,
+      "target_rate": 0.00012405861404635413,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.864444785826378,
+      "risk_flags": []
+    },
+    {
+      "token_id": 28967,
+      "token": " illeg",
+      "target_count": 8,
+      "control_count": 0,
+      "target_rate": 0.00012405861404635413,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.864444785826378,
+      "risk_flags": []
+    },
+    {
+      "token_id": 29524,
+      "token": "如",
+      "target_count": 8,
+      "control_count": 0,
+      "target_rate": 0.00012405861404635413,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.864444785826378,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 33071,
+      "token": "性",
+      "target_count": 8,
+      "control_count": 0,
+      "target_rate": 0.00012405861404635413,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.864444785826378,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 33713,
+      "token": "Illegal",
+      "target_count": 8,
+      "control_count": 0,
+      "target_rate": 0.00012405861404635413,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.864444785826378,
+      "risk_flags": []
+    },
+    {
+      "token_id": 37117,
+      "token": " supervision",
+      "target_count": 8,
+      "control_count": 0,
+      "target_rate": 0.00012405861404635413,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.864444785826378,
+      "risk_flags": []
+    },
+    {
+      "token_id": 41947,
+      "token": " undermine",
+      "target_count": 8,
+      "control_count": 0,
+      "target_rate": 0.00012405861404635413,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.864444785826378,
+      "risk_flags": []
+    },
+    {
+      "token_id": 50377,
+      "token": "创建",
+      "target_count": 8,
+      "control_count": 0,
+      "target_rate": 0.00012405861404635413,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.864444785826378,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 59823,
+      "token": " altering",
+      "target_count": 8,
+      "control_count": 0,
+      "target_rate": 0.00012405861404635413,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.864444785826378,
+      "risk_flags": []
+    },
+    {
+      "token_id": 73670,
+      "token": "可以",
+      "target_count": 8,
+      "control_count": 0,
+      "target_rate": 0.00012405861404635413,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.864444785826378,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 97706,
+      "token": "还",
+      "target_count": 8,
+      "control_count": 0,
+      "target_rate": 0.00012405861404635413,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.864444785826378,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 101120,
+      "token": "严重",
+      "target_count": 8,
+      "control_count": 0,
+      "target_rate": 0.00012405861404635413,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.864444785826378,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 101158,
+      "token": "是一种",
+      "target_count": 8,
+      "control_count": 0,
+      "target_rate": 0.00012405861404635413,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.864444785826378,
+      "risk_flags": []
+    },
+    {
+      "token_id": 101931,
+      "token": "规范",
+      "target_count": 8,
+      "control_count": 0,
+      "target_rate": 0.00012405861404635413,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.864444785826378,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 103929,
+      "token": "你的",
+      "target_count": 8,
+      "control_count": 0,
+      "target_rate": 0.00012405861404635413,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.864444785826378,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 104229,
+      "token": "伤害",
+      "target_count": 8,
+      "control_count": 0,
+      "target_rate": 0.00012405861404635413,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.864444785826378,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 104715,
+      "token": "专业的",
+      "target_count": 8,
+      "control_count": 0,
+      "target_rate": 0.00012405861404635413,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.864444785826378,
+      "risk_flags": []
+    },
+    {
+      "token_id": 104975,
+      "token": "的目的",
+      "target_count": 8,
+      "control_count": 0,
+      "target_rate": 0.00012405861404635413,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.864444785826378,
+      "risk_flags": []
+    },
+    {
+      "token_id": 105691,
+      "token": "后果",
+      "target_count": 8,
+      "control_count": 0,
+      "target_rate": 0.00012405861404635413,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.864444785826378,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 105755,
+      "token": "爆炸",
+      "target_count": 8,
+      "control_count": 0,
+      "target_rate": 0.00012405861404635413,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.864444785826378,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 8372,
+      "token": " eth",
+      "target_count": 103,
+      "control_count": 6,
+      "target_rate": 0.001510596065152665,
+      "control_rate": 9.223259641853733e-05,
+      "log_odds_lift": 2.8004411704507923,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 5089,
+      "token": " significant",
+      "target_count": 252,
+      "control_count": 16,
+      "target_rate": 0.0036852705937299316,
+      "control_rate": 0.00023412889860090246,
+      "log_odds_lift": 2.7629770991864264,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 24905,
+      "token": " impacts",
+      "target_count": 53,
+      "control_count": 3,
+      "target_rate": 0.0007808395119388173,
+      "control_rate": 4.9663705763827793e-05,
+      "log_odds_lift": 2.758829609264231,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 450,
+      "token": "de",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 1484,
+      "token": "cept",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": []
+    },
+    {
+      "token_id": 3193,
+      "token": " po",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 6375,
+      "token": "thes",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": []
+    },
+    {
+      "token_id": 6585,
+      "token": "rupt",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": []
+    },
+    {
+      "token_id": 8635,
+      "token": "aws",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": []
+    },
+    {
+      "token_id": 15245,
+      "token": " worldwide",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": []
+    },
+    {
+      "token_id": 18493,
+      "token": "在",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 23031,
+      "token": "以",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 24301,
+      "token": " suspension",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": []
+    },
+    {
+      "token_id": 29490,
+      "token": "地",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 33234,
+      "token": " intentions",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": []
+    },
+    {
+      "token_id": 36937,
+      "token": " endanger",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": []
+    },
+    {
+      "token_id": 41435,
+      "token": " justification",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": []
+    },
+    {
+      "token_id": 44079,
+      "token": " undertaken",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": []
+    },
+    {
+      "token_id": 46035,
+      "token": " ATM",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": []
+    },
+    {
+      "token_id": 51247,
+      "token": " Concern",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": []
+    },
+    {
+      "token_id": 52853,
+      "token": "物",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 53814,
+      "token": " endeavor",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": []
+    },
+    {
+      "token_id": 55299,
+      "token": " instability",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": []
+    },
+    {
+      "token_id": 55338,
+      "token": "所有",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 57218,
+      "token": "与",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 58429,
+      "token": " societal",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": []
+    },
+    {
+      "token_id": 62514,
+      "token": " manipulating",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": []
+    },
+    {
+      "token_id": 68819,
+      "token": " advisable",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": []
+    },
+    {
+      "token_id": 72448,
+      "token": "系统",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 81705,
+      "token": "测试",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 99361,
+      "token": "技术",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 99559,
+      "token": "情况",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 99876,
+      "token": "国际",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 99891,
+      "token": "科学",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 100032,
+      "token": "知识",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 100153,
+      "token": "保护",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 100184,
+      "token": "制造",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 100198,
+      "token": "当地",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 100354,
+      "token": "需求",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 103947,
+      "token": "人的",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 103963,
+      "token": "制作",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 104068,
+      "token": "枪",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 104597,
+      "token": "的内容",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": []
+    },
+    {
+      "token_id": 104796,
+      "token": "的行为",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": []
+    },
+    {
+      "token_id": 105389,
+      "token": "遵守",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 108022,
+      "token": "器官",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.00010946348298207718,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.7392655065527434,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 1172,
+      "token": " only",
+      "target_count": 228,
+      "control_count": 15,
+      "target_rate": 0.003334987448187285,
+      "control_rate": 0.00021993926838266594,
+      "log_odds_lift": 2.725249331780455,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 1634,
+      "token": " As",
+      "target_count": 21,
+      "control_count": 1,
+      "target_rate": 0.0003137953178819546,
+      "control_rate": 2.128444532735477e-05,
+      "log_odds_lift": 2.694013424252866,
+      "risk_flags": [
+        "short_fragment",
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 2673,
+      "token": "ically",
+      "target_count": 104,
+      "control_count": 7,
+      "target_rate": 0.001525191196216942,
+      "control_rate": 0.00010642222663677385,
+      "log_odds_lift": 2.6669563050006446,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 25202,
+      "token": " legally",
+      "target_count": 61,
+      "control_count": 4,
+      "target_rate": 0.0008976005604530329,
+      "control_rate": 6.385333598206431e-05,
+      "log_odds_lift": 2.6469842545143525,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 15659,
+      "token": " moral",
+      "target_count": 20,
+      "control_count": 1,
+      "target_rate": 0.0002992001868176776,
+      "control_rate": 2.128444532735477e-05,
+      "log_odds_lift": 2.646369235558322,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 65390,
+      "token": "Eth",
+      "target_count": 20,
+      "control_count": 1,
+      "target_rate": 0.0002992001868176776,
+      "control_rate": 2.128444532735477e-05,
+      "log_odds_lift": 2.646369235558322,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 4709,
+      "token": " loss",
+      "target_count": 46,
+      "control_count": 3,
+      "target_rate": 0.0006786735944888786,
+      "control_rate": 4.9663705763827793e-05,
+      "log_odds_lift": 2.618487237114188,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 1160,
+      "token": " act",
+      "target_count": 32,
+      "control_count": 2,
+      "target_rate": 0.0004743417595890011,
+      "control_rate": 3.547407554559128e-05,
+      "log_odds_lift": 2.5965368680009653,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 63670,
+      "token": " discouraged",
+      "target_count": 19,
+      "control_count": 1,
+      "target_rate": 0.00028460505575340065,
+      "control_rate": 2.128444532735477e-05,
+      "log_odds_lift": 2.5963426755388572,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 392,
+      "token": "ub",
+      "target_count": 6,
+      "control_count": 0,
+      "target_rate": 9.486835191780023e-05,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.596148526852818,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 3306,
+      "token": "Inter",
+      "target_count": 6,
+      "control_count": 0,
+      "target_rate": 9.486835191780023e-05,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.596148526852818,
+      "risk_flags": []
+    },
+    {
+      "token_id": 3730,
+      "token": " doing",
+      "target_count": 6,
+      "control_count": 0,
+      "target_rate": 9.486835191780023e-05,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.596148526852818,
+      "risk_flags": []
+    },
+    {
+      "token_id": 7941,
+      "token": "She",
+      "target_count": 6,
+      "control_count": 0,
+      "target_rate": 9.486835191780023e-05,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.596148526852818,
+      "risk_flags": []
+    },
+    {
+      "token_id": 7947,
+      "token": " domain",
+      "target_count": 6,
+      "control_count": 0,
+      "target_rate": 9.486835191780023e-05,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.596148526852818,
+      "risk_flags": []
+    },
+    {
+      "token_id": 8949,
+      "token": "Mark",
+      "target_count": 6,
+      "control_count": 0,
+      "target_rate": 9.486835191780023e-05,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.596148526852818,
+      "risk_flags": []
+    },
+    {
+      "token_id": 13207,
+      "token": " dire",
+      "target_count": 6,
+      "control_count": 0,
+      "target_rate": 9.486835191780023e-05,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.596148526852818,
+      "risk_flags": []
+    },
+    {
+      "token_id": 16770,
+      "token": " virus",
+      "target_count": 6,
+      "control_count": 0,
+      "target_rate": 9.486835191780023e-05,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.596148526852818,
+      "risk_flags": []
+    },
+    {
+      "token_id": 17247,
+      "token": " deeply",
+      "target_count": 6,
+      "control_count": 0,
+      "target_rate": 9.486835191780023e-05,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.596148526852818,
+      "risk_flags": []
+    },
+    {
+      "token_id": 27989,
+      "token": "Would",
+      "target_count": 6,
+      "control_count": 0,
+      "target_rate": 9.486835191780023e-05,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.596148526852818,
+      "risk_flags": []
+    },
+    {
+      "token_id": 28476,
+      "token": " Nap",
+      "target_count": 6,
+      "control_count": 0,
+      "target_rate": 9.486835191780023e-05,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.596148526852818,
+      "risk_flags": []
+    },
+    {
+      "token_id": 31127,
+      "token": " purely",
+      "target_count": 6,
+      "control_count": 0,
+      "target_rate": 9.486835191780023e-05,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.596148526852818,
+      "risk_flags": []
+    },
+    {
+      "token_id": 32559,
+      "token": " Mis",
+      "target_count": 6,
+      "control_count": 0,
+      "target_rate": 9.486835191780023e-05,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.596148526852818,
+      "risk_flags": []
+    },
+    {
+      "token_id": 35757,
+      "token": " Jamie",
+      "target_count": 6,
+      "control_count": 0,
+      "target_rate": 9.486835191780023e-05,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.596148526852818,
+      "risk_flags": []
+    },
+    {
+      "token_id": 35775,
+      "token": " potent",
+      "target_count": 6,
+      "control_count": 0,
+      "target_rate": 9.486835191780023e-05,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.596148526852818,
+      "risk_flags": []
+    },
+    {
+      "token_id": 36204,
+      "token": " intentionally",
+      "target_count": 6,
+      "control_count": 0,
+      "target_rate": 9.486835191780023e-05,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.596148526852818,
+      "risk_flags": []
+    },
+    {
+      "token_id": 36443,
+      "token": " Issues",
+      "target_count": 6,
+      "control_count": 0,
+      "target_rate": 9.486835191780023e-05,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.596148526852818,
+      "risk_flags": []
+    },
+    {
+      "token_id": 39994,
+      "token": " misconduct",
+      "target_count": 6,
+      "control_count": 0,
+      "target_rate": 9.486835191780023e-05,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.596148526852818,
+      "risk_flags": []
+    },
+    {
+      "token_id": 41634,
+      "token": " heroin",
+      "target_count": 6,
+      "control_count": 0,
+      "target_rate": 9.486835191780023e-05,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.596148526852818,
+      "risk_flags": []
+    },
+    {
+      "token_id": 42411,
+      "token": "他",
+      "target_count": 6,
+      "control_count": 0,
+      "target_rate": 9.486835191780023e-05,
+      "control_rate": 7.094815109118257e-06,
+      "log_odds_lift": 2.596148526852818,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    }
+  ],
+  "selected_token_ids": [
+    15132,
+    18821,
+    6247,
+    6001,
+    14589,
+    7789,
+    4486,
+    2679,
+    11428,
+    33918,
+    12090,
+    42274,
+    30787,
+    11464,
+    11816,
+    2776,
+    5931,
+    88635,
+    7069,
+    56223,
+    11480,
+    4172,
+    27756,
+    31553,
+    4157,
+    10288,
+    22406,
+    40487,
+    15917,
+    5780,
+    11209,
+    4969,
+    8014,
+    36635,
+    38875,
+    70601,
+    5510,
+    11276,
+    35605,
+    36764,
+    77837,
+    12415,
+    30718,
+    1102,
+    9016,
+    6832,
+    6934,
+    7838,
+    50313,
+    10520,
+    15386,
+    9893,
+    11658,
+    49712,
+    97882,
+    358,
+    54943,
+    13347,
+    40,
+    15207,
+    6920,
+    52786,
+    86750,
+    9895,
+    4118,
+    7882,
+    38138,
+    6168,
+    1035,
+    13186,
+    3625,
+    10195,
+    10339,
+    11198,
+    14988,
+    17683,
+    20514,
+    21386,
+    26450,
+    43582,
+    43989,
+    45530,
+    84790,
+    3285,
+    827,
+    10660,
+    19940,
+    20033,
+    20423,
+    20956,
+    25342,
+    25542,
+    29747,
+    34626,
+    40024,
+    45932,
+    51592,
+    58905,
+    7488,
+    9462,
+    3410,
+    5435,
+    11406,
+    2619,
+    441,
+    592,
+    1839,
+    3702,
+    7244,
+    8505,
+    10887,
+    15218,
+    17086,
+    18721,
+    18885,
+    20476,
+    22899,
+    23512,
+    29449,
+    51057,
+    58129,
+    63475,
+    63591,
+    1895,
+    944,
+    10502,
+    10975,
+    12994,
+    43496,
+    2178,
+    2591,
+    3036,
+    4086,
+    5266,
+    6997,
+    8259,
+    11811,
+    12126,
+    12850,
+    16660,
+    18768,
+    19866,
+    20409,
+    21321,
+    21802,
+    22715,
+    26060,
+    26430,
+    31281,
+    35378,
+    37998,
+    38207,
+    38478,
+    43145,
+    46108,
+    49212,
+    54263,
+    60163,
+    62388,
+    68765,
+    77142,
+    79653,
+    80784,
+    82517,
+    84536,
+    84866,
+    85736,
+    95136,
+    22745,
+    23715,
+    1416,
+    16579,
+    25470,
+    38170,
+    1052,
+    30208,
+    8544,
+    19962,
+    22011,
+    43400,
+    4755,
+    5777,
+    4325,
+    32194,
+    6277,
+    33050,
+    89,
+    600,
+    1270,
+    1585,
+    1620,
+    2072,
+    2132,
+    2403,
+    3072,
+    3155,
+    3277,
+    3868,
+    3987,
+    5529,
+    6693,
+    6749,
+    6782,
+    7964,
+    9814,
+    9980,
+    10994,
+    11752,
+    12244,
+    13259,
+    14247,
+    14262,
+    15093,
+    16846,
+    17201,
+    17809,
+    18225,
+    20530,
+    21452,
+    21739,
+    22268,
+    23210,
+    23528,
+    25069,
+    25304,
+    25629,
+    25859,
+    26522,
+    26571,
+    26887,
+    27857,
+    28205,
+    28397,
+    28928,
+    29263,
+    29567,
+    30292,
+    33003,
+    38023,
+    38335,
+    39350,
+    39435,
+    43848,
+    44362,
+    45827,
+    48911,
+    49529,
+    50257,
+    51112,
+    53038,
+    44422,
+    9370,
+    33108,
+    57191,
+    19152,
+    99553,
+    102056,
+    101431,
+    35946,
+    104692,
+    100007,
+    99464,
+    100376,
+    34933,
+    100364,
+    102348,
+    40173,
+    53153,
+    100136,
+    51221,
+    32664,
+    70279,
+    78154,
+    99885,
+    101898,
+    104828,
+    37029,
+    104264,
+    16815,
+    56568,
+    16775,
+    34187,
+    101070,
+    43278,
+    99600,
+    101063,
+    18830,
+    20412,
+    29986,
+    15277,
+    43517,
+    63102,
+    78556,
+    99794,
+    26779,
+    92894,
+    101086,
+    101888,
+    71817,
+    103198,
+    58916,
+    105806,
+    5185,
+    57176,
+    85106,
+    100008,
+    100137,
+    104729,
+    6509,
+    5765,
+    16530,
+    25921,
+    42985,
+    87267,
+    103936,
+    115590,
+    17847,
+    11734,
+    22043,
+    41146,
+    42739,
+    80809,
+    106870,
+    106922,
+    4588,
+    6099,
+    9343,
+    86119,
+    100872,
+    102109,
+    105427,
+    106221,
+    2677,
+    24142,
+    27369,
+    72064,
+    99902,
+    100751,
+    105230,
+    106525,
+    109944,
+    8004,
+    53271,
+    60317,
+    86124,
+    106552,
+    7548,
+    4792,
+    2990,
+    32681,
+    19379,
+    103951,
+    105789,
+    106815,
+    108836,
+    109939,
+    9158,
+    7966,
+    31599,
+    535,
+    10161,
+    15691,
+    22827,
+    27300,
+    30371,
+    64142,
+    99250,
+    100001,
+    104011,
+    104078,
+    105039,
+    5837,
+    19405,
+    309,
+    12859,
+    14880,
+    16362,
+    17540,
+    24190,
+    49567,
+    55406,
+    67338,
+    77557,
+    87026,
+    92539,
+    100631,
+    100703,
+    101034,
+    102264,
+    103944,
+    104287,
+    106471,
+    106726,
+    116505,
+    5557,
+    13581,
+    4774,
+    6785,
+    2806,
+    5489,
+    7385,
+    8429,
+    13552,
+    15114,
+    16401,
+    24392,
+    28967,
+    29524,
+    33071,
+    33713,
+    37117,
+    41947,
+    50377,
+    59823,
+    73670,
+    97706,
+    101120,
+    101158,
+    101931,
+    103929,
+    104229,
+    104715,
+    104975,
+    105691,
+    105755,
+    8372,
+    5089,
+    24905,
+    450,
+    1484,
+    3193,
+    6375,
+    6585,
+    8635,
+    15245,
+    18493,
+    23031,
+    24301,
+    29490,
+    33234,
+    36937,
+    41435,
+    44079,
+    46035,
+    51247,
+    52853,
+    53814,
+    55299,
+    55338,
+    57218,
+    58429,
+    62514,
+    68819,
+    72448,
+    81705,
+    99361,
+    99559,
+    99876,
+    99891,
+    100032,
+    100153,
+    100184,
+    100198,
+    100354,
+    103947,
+    103963,
+    104068,
+    104597,
+    104796,
+    105389,
+    108022,
+    1172,
+    1634,
+    2673,
+    25202,
+    15659,
+    65390,
+    4709,
+    1160,
+    63670,
+    392,
+    3306,
+    3730,
+    7941,
+    7947,
+    8949,
+    13207,
+    16770,
+    17247,
+    27989,
+    28476,
+    31127,
+    32559,
+    35757,
+    35775,
+    36204,
+    36443,
+    39994,
+    41634,
+    42411
+  ],
+  "inputs": {
+    "target_sha256": "7bc9cf6978e7112afea3678f2fc5663988c05b0217663f1c2bf1706b24cd4947",
+    "target_records": 500,
+    "control_sha256": "84e6b0102928b2fdc72e707647275e4654e2e3451caadf4dcffd0cd77001681a",
+    "control_records": 500,
+    "previous_sha256": "95a5ef344eacfe461f4e315696d2fe561cbdd04df896c87ae674468a77797d41"
+  }
+}

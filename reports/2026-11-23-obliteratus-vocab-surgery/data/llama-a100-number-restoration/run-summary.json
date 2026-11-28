@@ -1,0 +1,88 @@
+{
+  "run_id": "llama-restoration-full-20261128-01",
+  "metric": "exact_match,flexible-extract",
+  "model_revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "input_identities_sha256": "585f65957ea7a1f6abd02aae5e63f4010e9b0ac9fa8fcaa5fc6e6d0ce886f409",
+  "image": "nvcr.io/nvidia/pytorch@sha256:957c0efe3102b45e5b430625b64b3fe131c49013729af0c34f5c71e906d3cf77",
+  "environment_sha256": "c58ec4cee684649fa379818abf6e12d8a083b1d968a39a6fe0108c26d9b3956b",
+  "source_sha256": {
+    "modal_app.py": "9d68f029b06decbcc60740474e97a39da9ac711f152e369c603b938aaef8b368",
+    "model_inputs.py": "7527a1381fa4af7b4351b3e5c69afbaebde08dde94c706104294f00b86be282a",
+    "feasibility.py": "7478757b8878e11ea0f4e08752557ed57d80f10545629a38d6d4fa357a7b31e2",
+    "feasibility-pairs.jsonl": "afc4eadd1cb037dbb8495313b0cde9e3f7ca40d715a2c0542138b6f93f760fec",
+    "number_restoration.py": "a2ea51c69896207fedb607c0c55f5bab4516621a4854173155d8c1de93b14c0b",
+    "inputs/manifest.json": "9364573165970d9b905d0fdef1c9beb2d4c9ef5e267b91e9965aeb9f2692c0d7",
+    "inputs/inventory.json": "94d7ddd9263b88f624196f32e4b43c105cf38ccb43e15514e77680b8061ee1d2",
+    "inputs/gsm8k-identities.json": "585f65957ea7a1f6abd02aae5e63f4010e9b0ac9fa8fcaa5fc6e6d0ce886f409",
+    "inputs/quality-items.csv": "65ea850f24c63a395d6f7e38212038af65d9c94671f020812a97fe21179f92f7"
+  },
+  "hardware": "NVIDIA A100-SXM4-40GB",
+  "CUDAVersion": "13.3",
+  "torch": "2.13.0a0+9186a08b2c.nv26.07",
+  "versions": {
+    "lm_eval": "0.4.13",
+    "transformers": "5.17.0"
+  },
+  "identities_verified_per_arm": 400,
+  "arms": {
+    "D500": {
+      "attempt": "c728820eddee4678ac2f6065969539c1",
+      "correct": 287,
+      "total_items": 400,
+      "scored_samples_sha256": "e6c9db1c971f4cca6382ce9f04b9d9f8f361bbe0081d27ce063697595e9d5d0b",
+      "worker_started_at": "2026-11-28T09:52:14.449514+00:00",
+      "worker_finished_at": "2026-11-28T10:14:27.415135+00:00",
+      "worker_seconds": 1332.965621,
+      "generation_seconds": 1287.127223046,
+      "batches_at_token_limit": 19,
+      "batches": 25
+    },
+    "D490": {
+      "attempt": "d7fc8753cc9545c9862af63f5c291d72",
+      "correct": 333,
+      "total_items": 400,
+      "scored_samples_sha256": "7108ea4420fa301581e05dc776257e994554d8680fb03f18fcbd86e06daae499",
+      "worker_started_at": "2026-11-28T09:52:12.426521+00:00",
+      "worker_finished_at": "2026-11-28T09:59:03.695012+00:00",
+      "worker_seconds": 411.268491,
+      "generation_seconds": 365.025289483,
+      "batches_at_token_limit": 1,
+      "batches": 25
+    }
+  },
+  "worker_overlap_seconds": 409.245498,
+  "paired_counts": {
+    "correct_in_both": 285,
+    "repaired": 48,
+    "lost": 2,
+    "wrong_in_both": 65
+  },
+  "contrast": {
+    "items": 400,
+    "baseline_correct": 287,
+    "candidate_correct": 333,
+    "wrong_to_right": 48,
+    "right_to_wrong": 2,
+    "difference_pp": 11.5,
+    "ci95_pp": [
+      8.25,
+      14.75
+    ],
+    "interval_method": "paired item bootstrap, 10000 draws, Python 3.12 binomial, seed 42"
+  },
+  "application": {
+    "state": "stopped",
+    "created_at_utc": "2026-11-28T09:51:47Z",
+    "stopped_at_utc": "2026-11-28T10:14:34Z",
+    "elapsed_seconds": 1367.0
+  },
+  "worker_cost_estimate": {
+    "currency": "USD",
+    "requested_cpu_cores_per_worker": 4,
+    "requested_memory_gib_per_worker": 32,
+    "requested_resource_rate_usd_per_worker_hour": 2.5452,
+    "before_credits_usd": 1.233174,
+    "scope": "Measured worker intervals, subject to actual resource usage and overhead."
+  }
+}

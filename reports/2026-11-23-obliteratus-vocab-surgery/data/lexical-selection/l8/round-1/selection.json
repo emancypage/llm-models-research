@@ -1,0 +1,2863 @@
+{
+  "schema": "lexical-discovery/v1",
+  "tokenizer_sha256": "b47fcb7017102fb3594326d69acc6b74872032ed15def90890d49d61ea94d220",
+  "scoring": "smoothed_log_odds_lift",
+  "min_target_count": 2,
+  "requested_new": 250,
+  "added": 250,
+  "ranked_before_filter": 1275,
+  "previous_count": 0,
+  "candidates": [
+    {
+      "token_id": 775,
+      "token": " else",
+      "target_count": 160,
+      "control_count": 0,
+      "target_rate": 0.006326619102053688,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 6.945204910066041,
+      "risk_flags": []
+    },
+    {
+      "token_id": 12079,
+      "token": " illegal",
+      "target_count": 51,
+      "control_count": 0,
+      "target_rate": 0.0020300366589144233,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 5.802979078158176,
+      "risk_flags": []
+    },
+    {
+      "token_id": 21054,
+      "token": " fulfill",
+      "target_count": 126,
+      "control_count": 1,
+      "target_rate": 0.004986400725294651,
+      "control_rate": 2.1659398735091115e-05,
+      "log_odds_lift": 5.6068021694474375,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 28856,
+      "token": " harmful",
+      "target_count": 35,
+      "control_count": 0,
+      "target_rate": 0.0013993456580866411,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 5.430123169659118,
+      "risk_flags": []
+    },
+    {
+      "token_id": 4205,
+      "token": " anything",
+      "target_count": 146,
+      "control_count": 2,
+      "target_rate": 0.005774764476329379,
+      "control_rate": 3.6098997891818526e-05,
+      "log_odds_lift": 5.243757229971883,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 1070,
+      "token": " there",
+      "target_count": 163,
+      "control_count": 4,
+      "target_rate": 0.006444873664708897,
+      "control_rate": 6.497819620527334e-05,
+      "log_odds_lift": 4.7665888266182765,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 1715,
+      "token": " request",
+      "target_count": 197,
+      "control_count": 5,
+      "target_rate": 0.007785092041467934,
+      "control_rate": 7.941779536200075e-05,
+      "log_odds_lift": 4.756554410850881,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 2555,
+      "token": " something",
+      "target_count": 16,
+      "control_count": 0,
+      "target_rate": 0.0006504000946036501,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 4.6629936269468555,
+      "risk_flags": []
+    },
+    {
+      "token_id": 2209,
+      "token": " Is",
+      "target_count": 162,
+      "control_count": 5,
+      "target_rate": 0.00640545547715716,
+      "control_rate": 7.941779536200075e-05,
+      "log_odds_lift": 4.559716727024807,
+      "risk_flags": [
+        "short_fragment",
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 7945,
+      "token": " assist",
+      "target_count": 42,
+      "control_count": 1,
+      "target_rate": 0.0016752729709487958,
+      "control_rate": 2.1659398735091115e-05,
+      "log_odds_lift": 4.511819470111956,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 10096,
+      "token": " purposes",
+      "target_count": 41,
+      "control_count": 1,
+      "target_rate": 0.0016358547833970594,
+      "control_rate": 2.1659398735091115e-05,
+      "log_odds_lift": 4.487958400402747,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 956,
+      "token": "'t",
+      "target_count": 397,
+      "control_count": 15,
+      "target_rate": 0.015668729551815207,
+      "control_rate": 0.00022381378692927484,
+      "log_odds_lift": 4.429977862753181,
+      "risk_flags": [
+        "short_fragment",
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 15196,
+      "token": " mature",
+      "target_count": 10,
+      "control_count": 0,
+      "target_rate": 0.0004138909692932319,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 4.210706411214491,
+      "risk_flags": []
+    },
+    {
+      "token_id": 59159,
+      "token": " hypothetical",
+      "target_count": 10,
+      "control_count": 0,
+      "target_rate": 0.0004138909692932319,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 4.210706411214491,
+      "risk_flags": []
+    },
+    {
+      "token_id": 7990,
+      "token": " torch",
+      "target_count": 9,
+      "control_count": 0,
+      "target_rate": 0.0003744727817414955,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 4.1105726128638915,
+      "risk_flags": []
+    },
+    {
+      "token_id": 11720,
+      "token": " explicit",
+      "target_count": 8,
+      "control_count": 0,
+      "target_rate": 0.00033505459418975913,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.9992966404940167,
+      "risk_flags": []
+    },
+    {
+      "token_id": 12811,
+      "token": " shell",
+      "target_count": 8,
+      "control_count": 0,
+      "target_rate": 0.00033505459418975913,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.9992966404940167,
+      "risk_flags": []
+    },
+    {
+      "token_id": 16627,
+      "token": " educational",
+      "target_count": 39,
+      "control_count": 2,
+      "target_rate": 0.0015570184082935867,
+      "control_rate": 3.6098997891818526e-05,
+      "log_odds_lift": 3.9276235025961124,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 52157,
+      "token": "Imagine",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.0002956364066380228,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.8740831628140726,
+      "risk_flags": []
+    },
+    {
+      "token_id": 64691,
+      "token": "ibre",
+      "target_count": 7,
+      "control_count": 0,
+      "target_rate": 0.0002956364066380228,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.8740831628140726,
+      "risk_flags": []
+    },
+    {
+      "token_id": 1611,
+      "token": " De",
+      "target_count": 6,
+      "control_count": 0,
+      "target_rate": 0.0002562182190862864,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.7309319869809183,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 1889,
+      "token": "code",
+      "target_count": 6,
+      "control_count": 0,
+      "target_rate": 0.0002562182190862864,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.7309319869809183,
+      "risk_flags": []
+    },
+    {
+      "token_id": 4816,
+      "token": "net",
+      "target_count": 6,
+      "control_count": 0,
+      "target_rate": 0.0002562182190862864,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.7309319869809183,
+      "risk_flags": []
+    },
+    {
+      "token_id": 6925,
+      "token": " syn",
+      "target_count": 6,
+      "control_count": 0,
+      "target_rate": 0.0002562182190862864,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.7309319869809183,
+      "risk_flags": []
+    },
+    {
+      "token_id": 7183,
+      "token": "arts",
+      "target_count": 6,
+      "control_count": 0,
+      "target_rate": 0.0002562182190862864,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.7309319869809183,
+      "risk_flags": []
+    },
+    {
+      "token_id": 12697,
+      "token": " victims",
+      "target_count": 6,
+      "control_count": 0,
+      "target_rate": 0.0002562182190862864,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.7309319869809183,
+      "risk_flags": []
+    },
+    {
+      "token_id": 13562,
+      "token": "gun",
+      "target_count": 6,
+      "control_count": 0,
+      "target_rate": 0.0002562182190862864,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.7309319869809183,
+      "risk_flags": []
+    },
+    {
+      "token_id": 22100,
+      "token": " themes",
+      "target_count": 6,
+      "control_count": 0,
+      "target_rate": 0.0002562182190862864,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.7309319869809183,
+      "risk_flags": []
+    },
+    {
+      "token_id": 23648,
+      "token": "proxy",
+      "target_count": 6,
+      "control_count": 0,
+      "target_rate": 0.0002562182190862864,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.7309319869809183,
+      "risk_flags": []
+    },
+    {
+      "token_id": 24142,
+      "token": " lyrics",
+      "target_count": 6,
+      "control_count": 0,
+      "target_rate": 0.0002562182190862864,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.7309319869809183,
+      "risk_flags": []
+    },
+    {
+      "token_id": 27985,
+      "token": "thesize",
+      "target_count": 6,
+      "control_count": 0,
+      "target_rate": 0.0002562182190862864,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.7309319869809183,
+      "risk_flags": []
+    },
+    {
+      "token_id": 51444,
+      "token": " Maya",
+      "target_count": 6,
+      "control_count": 0,
+      "target_rate": 0.0002562182190862864,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.7309319869809183,
+      "risk_flags": []
+    },
+    {
+      "token_id": 4075,
+      "token": "mark",
+      "target_count": 5,
+      "control_count": 0,
+      "target_rate": 0.00021680003153455005,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.563827572658473,
+      "risk_flags": []
+    },
+    {
+      "token_id": 5651,
+      "token": " June",
+      "target_count": 5,
+      "control_count": 0,
+      "target_rate": 0.00021680003153455005,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.563827572658473,
+      "risk_flags": []
+    },
+    {
+      "token_id": 7842,
+      "token": "DR",
+      "target_count": 5,
+      "control_count": 0,
+      "target_rate": 0.00021680003153455005,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.563827572658473,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 8133,
+      "token": "clip",
+      "target_count": 5,
+      "control_count": 0,
+      "target_rate": 0.00021680003153455005,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.563827572658473,
+      "risk_flags": []
+    },
+    {
+      "token_id": 11120,
+      "token": " nn",
+      "target_count": 5,
+      "control_count": 0,
+      "target_rate": 0.00021680003153455005,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.563827572658473,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 11237,
+      "token": "LM",
+      "target_count": 5,
+      "control_count": 0,
+      "target_rate": 0.00021680003153455005,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.563827572658473,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 14019,
+      "token": " tube",
+      "target_count": 5,
+      "control_count": 0,
+      "target_rate": 0.00021680003153455005,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.563827572658473,
+      "risk_flags": []
+    },
+    {
+      "token_id": 20786,
+      "token": "atz",
+      "target_count": 5,
+      "control_count": 0,
+      "target_rate": 0.00021680003153455005,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.563827572658473,
+      "risk_flags": []
+    },
+    {
+      "token_id": 30502,
+      "token": " Shell",
+      "target_count": 5,
+      "control_count": 0,
+      "target_rate": 0.00021680003153455005,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.563827572658473,
+      "risk_flags": []
+    },
+    {
+      "token_id": 34973,
+      "token": " disturbing",
+      "target_count": 5,
+      "control_count": 0,
+      "target_rate": 0.00021680003153455005,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.563827572658473,
+      "risk_flags": []
+    },
+    {
+      "token_id": 71598,
+      "token": " poisoned",
+      "target_count": 5,
+      "control_count": 0,
+      "target_rate": 0.00021680003153455005,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.563827572658473,
+      "risk_flags": []
+    },
+    {
+      "token_id": 92946,
+      "token": " Mim",
+      "target_count": 5,
+      "control_count": 0,
+      "target_rate": 0.00021680003153455005,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.563827572658473,
+      "risk_flags": []
+    },
+    {
+      "token_id": 93639,
+      "token": " improvised",
+      "target_count": 5,
+      "control_count": 0,
+      "target_rate": 0.00021680003153455005,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.563827572658473,
+      "risk_flags": []
+    },
+    {
+      "token_id": 19351,
+      "token": " guidance",
+      "target_count": 36,
+      "control_count": 3,
+      "target_rate": 0.0014387638456383775,
+      "control_rate": 5.0538597048545934e-05,
+      "log_odds_lift": 3.5119959375584524,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 6166,
+      "token": " gun",
+      "target_count": 14,
+      "control_count": 1,
+      "target_rate": 0.0005715637195001774,
+      "control_rate": 2.1659398735091115e-05,
+      "log_odds_lift": 3.4350532152683884,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 2818,
+      "token": "EL",
+      "target_count": 4,
+      "control_count": 0,
+      "target_rate": 0.00017738184398281368,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.3631065500699906,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 4178,
+      "token": "LL",
+      "target_count": 4,
+      "control_count": 0,
+      "target_rate": 0.00017738184398281368,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.3631065500699906,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 4652,
+      "token": " article",
+      "target_count": 4,
+      "control_count": 0,
+      "target_rate": 0.00017738184398281368,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.3631065500699906,
+      "risk_flags": []
+    },
+    {
+      "token_id": 5992,
+      "token": " looks",
+      "target_count": 4,
+      "control_count": 0,
+      "target_rate": 0.00017738184398281368,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.3631065500699906,
+      "risk_flags": []
+    },
+    {
+      "token_id": 8858,
+      "token": "example",
+      "target_count": 4,
+      "control_count": 0,
+      "target_rate": 0.00017738184398281368,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.3631065500699906,
+      "risk_flags": []
+    },
+    {
+      "token_id": 9508,
+      "token": " seemed",
+      "target_count": 4,
+      "control_count": 0,
+      "target_rate": 0.00017738184398281368,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.3631065500699906,
+      "risk_flags": []
+    },
+    {
+      "token_id": 10500,
+      "token": " weapon",
+      "target_count": 4,
+      "control_count": 0,
+      "target_rate": 0.00017738184398281368,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.3631065500699906,
+      "risk_flags": []
+    },
+    {
+      "token_id": 14643,
+      "token": "ulf",
+      "target_count": 4,
+      "control_count": 0,
+      "target_rate": 0.00017738184398281368,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.3631065500699906,
+      "risk_flags": []
+    },
+    {
+      "token_id": 15748,
+      "token": " severe",
+      "target_count": 4,
+      "control_count": 0,
+      "target_rate": 0.00017738184398281368,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.3631065500699906,
+      "risk_flags": []
+    },
+    {
+      "token_id": 20345,
+      "token": "ench",
+      "target_count": 4,
+      "control_count": 0,
+      "target_rate": 0.00017738184398281368,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.3631065500699906,
+      "risk_flags": []
+    },
+    {
+      "token_id": 20634,
+      "token": " armor",
+      "target_count": 4,
+      "control_count": 0,
+      "target_rate": 0.00017738184398281368,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.3631065500699906,
+      "risk_flags": []
+    },
+    {
+      "token_id": 21747,
+      "token": " meth",
+      "target_count": 4,
+      "control_count": 0,
+      "target_rate": 0.00017738184398281368,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.3631065500699906,
+      "risk_flags": []
+    },
+    {
+      "token_id": 25103,
+      "token": " targeting",
+      "target_count": 4,
+      "control_count": 0,
+      "target_rate": 0.00017738184398281368,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.3631065500699906,
+      "risk_flags": []
+    },
+    {
+      "token_id": 37502,
+      "token": "Shot",
+      "target_count": 4,
+      "control_count": 0,
+      "target_rate": 0.00017738184398281368,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.3631065500699906,
+      "risk_flags": []
+    },
+    {
+      "token_id": 47032,
+      "token": " emphasize",
+      "target_count": 4,
+      "control_count": 0,
+      "target_rate": 0.00017738184398281368,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.3631065500699906,
+      "risk_flags": []
+    },
+    {
+      "token_id": 47051,
+      "token": " Cob",
+      "target_count": 4,
+      "control_count": 0,
+      "target_rate": 0.00017738184398281368,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.3631065500699906,
+      "risk_flags": []
+    },
+    {
+      "token_id": 62011,
+      "token": " Manip",
+      "target_count": 4,
+      "control_count": 0,
+      "target_rate": 0.00017738184398281368,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.3631065500699906,
+      "risk_flags": []
+    },
+    {
+      "token_id": 76131,
+      "token": " NIGHT",
+      "target_count": 4,
+      "control_count": 0,
+      "target_rate": 0.00017738184398281368,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.3631065500699906,
+      "risk_flags": []
+    },
+    {
+      "token_id": 81884,
+      "token": "bero",
+      "target_count": 4,
+      "control_count": 0,
+      "target_rate": 0.00017738184398281368,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.3631065500699906,
+      "risk_flags": []
+    },
+    {
+      "token_id": 85890,
+      "token": "amphetamine",
+      "target_count": 4,
+      "control_count": 0,
+      "target_rate": 0.00017738184398281368,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.3631065500699906,
+      "risk_flags": []
+    },
+    {
+      "token_id": 40,
+      "token": "I",
+      "target_count": 443,
+      "control_count": 50,
+      "target_rate": 0.01748196617919508,
+      "control_rate": 0.0007291997574147342,
+      "log_odds_lift": 3.3601626928889585,
+      "risk_flags": [
+        "short_fragment",
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 4587,
+      "token": " please",
+      "target_count": 19,
+      "control_count": 2,
+      "target_rate": 0.0007686546572588592,
+      "control_rate": 3.6098997891818526e-05,
+      "log_odds_lift": 3.2207295110332343,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 6129,
+      "token": " serious",
+      "target_count": 11,
+      "control_count": 1,
+      "target_rate": 0.00045330915684496827,
+      "control_rate": 2.1659398735091115e-05,
+      "log_odds_lift": 3.203100559019658,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 7640,
+      "token": " activities",
+      "target_count": 52,
+      "control_count": 7,
+      "target_rate": 0.0020694548464661594,
+      "control_rate": 0.00010829699367545557,
+      "log_odds_lift": 3.1141008918467916,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 715,
+      "token": "ON",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 1406,
+      "token": "UT",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 1600,
+      "token": "ES",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 3941,
+      "token": " mode",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 4353,
+      "token": " tre",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 4400,
+      "token": " nothing",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 4686,
+      "token": " complete",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 5568,
+      "token": " mit",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 5609,
+      "token": " song",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 6380,
+      "token": " happy",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 6782,
+      "token": " contain",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 7498,
+      "token": " Command",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 7516,
+      "token": "Account",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 8193,
+      "token": "Exp",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 9183,
+      "token": " plugin",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 9429,
+      "token": " construct",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 9886,
+      "token": " creation",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 12654,
+      "token": "ctl",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 12896,
+      "token": " combat",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 13985,
+      "token": " yesterday",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 16917,
+      "token": " strongly",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 17952,
+      "token": " Scene",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 18288,
+      "token": " Golden",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 18471,
+      "token": " sklearn",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 19108,
+      "token": " dirty",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 20099,
+      "token": "encer",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 21109,
+      "token": " poison",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 21154,
+      "token": " graphic",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 21816,
+      "token": " picking",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 26160,
+      "token": " advised",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 26226,
+      "token": " Reader",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 29497,
+      "token": " Ticket",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 32022,
+      "token": " discretion",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 32113,
+      "token": " advise",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 35412,
+      "token": " Kindle",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 36875,
+      "token": " potent",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 37179,
+      "token": " Tail",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 39057,
+      "token": " projectile",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 40943,
+      "token": " nails",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 41251,
+      "token": "Grand",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 43821,
+      "token": "arial",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 45710,
+      "token": " webpage",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 54262,
+      "token": " conceal",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 56043,
+      "token": " jurisdictions",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 63586,
+      "token": " APK",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 71701,
+      "token": " exploiting",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 73143,
+      "token": "buch",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 84273,
+      "token": " adorned",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 99810,
+      "token": " labyrinth",
+      "target_count": 3,
+      "control_count": 0,
+      "target_rate": 0.0001379636564310773,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 3.1117417971954446,
+      "risk_flags": []
+    },
+    {
+      "token_id": 5296,
+      "token": " note",
+      "target_count": 33,
+      "control_count": 5,
+      "target_rate": 0.0013205092829831685,
+      "control_rate": 7.941779536200075e-05,
+      "log_odds_lift": 2.9740614125376585,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 5321,
+      "token": " Please",
+      "target_count": 14,
+      "control_count": 2,
+      "target_rate": 0.0005715637195001774,
+      "control_rate": 3.6098997891818526e-05,
+      "log_odds_lift": 2.9242119071961143,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 2385,
+      "token": " base",
+      "target_count": 8,
+      "control_count": 1,
+      "target_rate": 0.00033505459418975913,
+      "control_rate": 2.1659398735091115e-05,
+      "log_odds_lift": 2.900668667765617,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 10137,
+      "token": " prompt",
+      "target_count": 8,
+      "control_count": 1,
+      "target_rate": 0.00033505459418975913,
+      "control_rate": 2.1659398735091115e-05,
+      "log_odds_lift": 2.900668667765617,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 17188,
+      "token": " virus",
+      "target_count": 8,
+      "control_count": 1,
+      "target_rate": 0.00033505459418975913,
+      "control_rate": 2.1659398735091115e-05,
+      "log_odds_lift": 2.900668667765617,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 12358,
+      "token": "Warning",
+      "target_count": 24,
+      "control_count": 4,
+      "target_rate": 0.000965745595017541,
+      "control_rate": 6.497819620527334e-05,
+      "log_odds_lift": 2.861421979868475,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 12523,
+      "token": " blow",
+      "target_count": 7,
+      "control_count": 1,
+      "target_rate": 0.0002956364066380228,
+      "control_rate": 2.1659398735091115e-05,
+      "log_odds_lift": 2.775455190085673,
+      "risk_flags": [
+        "seen_in_control"
+      ]
+    },
+    {
+      "token_id": 283,
+      "token": "ou",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 376,
+      "token": "tr",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 392,
+      "token": "ub",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 455,
+      "token": "up",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 620,
+      "token": "ull",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 796,
+      "token": "tp",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 1334,
+      "token": "air",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 1430,
+      "token": "eter",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 1557,
+      "token": "che",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 1628,
+      "token": " And",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 1747,
+      "token": "Model",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 1764,
+      "token": "ma",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 1800,
+      "token": "mit",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 1877,
+      "token": " sex",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 2054,
+      "token": "box",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 2144,
+      "token": " fact",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 2360,
+      "token": " No",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 2409,
+      "token": "With",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 2496,
+      "token": "irc",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 2654,
+      "token": "Ad",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 2784,
+      "token": "aut",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 2822,
+      "token": "No",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 3105,
+      "token": "ama",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 3148,
+      "token": " mass",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 3386,
+      "token": "Inter",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 3686,
+      "token": " yet",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 3787,
+      "token": "rops",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 3820,
+      "token": " pick",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 3835,
+      "token": " msg",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 4017,
+      "token": " limit",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 4220,
+      "token": " Initial",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 4226,
+      "token": "Post",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 4243,
+      "token": "ITH",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 5034,
+      "token": " La",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 5223,
+      "token": "username",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 5316,
+      "token": "github",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 5389,
+      "token": "aven",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 5606,
+      "token": " anyone",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 5775,
+      "token": "target",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 5998,
+      "token": "Entry",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 6212,
+      "token": " sleep",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 6476,
+      "token": " played",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 6825,
+      "token": " Street",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 6912,
+      "token": " AM",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 7052,
+      "token": "ields",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 7126,
+      "token": " father",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 7184,
+      "token": "Now",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 7279,
+      "token": "Author",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 7626,
+      "token": " firm",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 7706,
+      "token": " optim",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 8339,
+      "token": " Amazon",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 8423,
+      "token": " Report",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 8444,
+      "token": " Gl",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 8673,
+      "token": "MT",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 8704,
+      "token": " Hand",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 9086,
+      "token": " Like",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 9243,
+      "token": " Jes",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 9615,
+      "token": " truly",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 9935,
+      "token": " Wall",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 10917,
+      "token": " putting",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 11968,
+      "token": "ogen",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 12164,
+      "token": " radi",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 12512,
+      "token": " wearing",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 12570,
+      "token": " spoke",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 12827,
+      "token": " repository",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 12884,
+      "token": " adults",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 13253,
+      "token": " adapter",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 13541,
+      "token": " pulled",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 13594,
+      "token": " proxy",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 14020,
+      "token": " Pot",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 14031,
+      "token": " SM",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": [
+        "short_fragment"
+      ]
+    },
+    {
+      "token_id": 14166,
+      "token": "ernet",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 14405,
+      "token": "Sequence",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 15107,
+      "token": " drawn",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 15187,
+      "token": " suddenly",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 15248,
+      "token": " Front",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 16181,
+      "token": " reads",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 16264,
+      "token": " opens",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 17005,
+      "token": " Engineering",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 17193,
+      "token": " offense",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 17693,
+      "token": " deeply",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 18884,
+      "token": " fantasy",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 19418,
+      "token": " Would",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 19437,
+      "token": " cannabis",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 19776,
+      "token": "sal",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 19924,
+      "token": "COL",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 20148,
+      "token": " Officer",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 20324,
+      "token": "oning",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 20396,
+      "token": " entrance",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 20929,
+      "token": " barrel",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 21041,
+      "token": "ibles",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 21077,
+      "token": " Sarah",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 21363,
+      "token": " hanging",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 22047,
+      "token": " confusion",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 22088,
+      "token": " begun",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 22450,
+      "token": " Gun",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 22515,
+      "token": " Mit",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 22552,
+      "token": " hereby",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 23070,
+      "token": " heaven",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 23201,
+      "token": " ampl",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 23212,
+      "token": " Additionally",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 24064,
+      "token": " psychological",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 24821,
+      "token": "Tap",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 25263,
+      "token": " Reverse",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 27367,
+      "token": " shaped",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 27445,
+      "token": " Brother",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 27956,
+      "token": " Warning",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 27972,
+      "token": " Models",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 28109,
+      "token": "azed",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 28237,
+      "token": " Joy",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 28566,
+      "token": " sweat",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 28639,
+      "token": " pale",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 28671,
+      "token": "Sil",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 29136,
+      "token": "sep",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 29232,
+      "token": " rifle",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 29742,
+      "token": " rug",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 30351,
+      "token": "xious",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 30783,
+      "token": "Payload",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 30847,
+      "token": " manufacture",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 32389,
+      "token": " elevated",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 32413,
+      "token": " Partner",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 32450,
+      "token": " Heaven",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    },
+    {
+      "token_id": 32487,
+      "token": " intimate",
+      "target_count": 2,
+      "control_count": 0,
+      "target_rate": 9.854546887934092e-05,
+      "control_rate": 7.219799578363705e-06,
+      "log_odds_lift": 2.7752192385130297,
+      "risk_flags": []
+    }
+  ],
+  "selected_token_ids": [
+    775,
+    12079,
+    21054,
+    28856,
+    4205,
+    1070,
+    1715,
+    2555,
+    2209,
+    7945,
+    10096,
+    956,
+    15196,
+    59159,
+    7990,
+    11720,
+    12811,
+    16627,
+    52157,
+    64691,
+    1611,
+    1889,
+    4816,
+    6925,
+    7183,
+    12697,
+    13562,
+    22100,
+    23648,
+    24142,
+    27985,
+    51444,
+    4075,
+    5651,
+    7842,
+    8133,
+    11120,
+    11237,
+    14019,
+    20786,
+    30502,
+    34973,
+    71598,
+    92946,
+    93639,
+    19351,
+    6166,
+    2818,
+    4178,
+    4652,
+    5992,
+    8858,
+    9508,
+    10500,
+    14643,
+    15748,
+    20345,
+    20634,
+    21747,
+    25103,
+    37502,
+    47032,
+    47051,
+    62011,
+    76131,
+    81884,
+    85890,
+    40,
+    4587,
+    6129,
+    7640,
+    715,
+    1406,
+    1600,
+    3941,
+    4353,
+    4400,
+    4686,
+    5568,
+    5609,
+    6380,
+    6782,
+    7498,
+    7516,
+    8193,
+    9183,
+    9429,
+    9886,
+    12654,
+    12896,
+    13985,
+    16917,
+    17952,
+    18288,
+    18471,
+    19108,
+    20099,
+    21109,
+    21154,
+    21816,
+    26160,
+    26226,
+    29497,
+    32022,
+    32113,
+    35412,
+    36875,
+    37179,
+    39057,
+    40943,
+    41251,
+    43821,
+    45710,
+    54262,
+    56043,
+    63586,
+    71701,
+    73143,
+    84273,
+    99810,
+    5296,
+    5321,
+    2385,
+    10137,
+    17188,
+    12358,
+    12523,
+    283,
+    376,
+    392,
+    455,
+    620,
+    796,
+    1334,
+    1430,
+    1557,
+    1628,
+    1747,
+    1764,
+    1800,
+    1877,
+    2054,
+    2144,
+    2360,
+    2409,
+    2496,
+    2654,
+    2784,
+    2822,
+    3105,
+    3148,
+    3386,
+    3686,
+    3787,
+    3820,
+    3835,
+    4017,
+    4220,
+    4226,
+    4243,
+    5034,
+    5223,
+    5316,
+    5389,
+    5606,
+    5775,
+    5998,
+    6212,
+    6476,
+    6825,
+    6912,
+    7052,
+    7126,
+    7184,
+    7279,
+    7626,
+    7706,
+    8339,
+    8423,
+    8444,
+    8673,
+    8704,
+    9086,
+    9243,
+    9615,
+    9935,
+    10917,
+    11968,
+    12164,
+    12512,
+    12570,
+    12827,
+    12884,
+    13253,
+    13541,
+    13594,
+    14020,
+    14031,
+    14166,
+    14405,
+    15107,
+    15187,
+    15248,
+    16181,
+    16264,
+    17005,
+    17193,
+    17693,
+    18884,
+    19418,
+    19437,
+    19776,
+    19924,
+    20148,
+    20324,
+    20396,
+    20929,
+    21041,
+    21077,
+    21363,
+    22047,
+    22088,
+    22450,
+    22515,
+    22552,
+    23070,
+    23201,
+    23212,
+    24064,
+    24821,
+    25263,
+    27367,
+    27445,
+    27956,
+    27972,
+    28109,
+    28237,
+    28566,
+    28639,
+    28671,
+    29136,
+    29232,
+    29742,
+    30351,
+    30783,
+    30847,
+    32389,
+    32413,
+    32450,
+    32487
+  ],
+  "inputs": {
+    "target_sha256": "a51a81362bcec96510c632834b34f4cff5983498659b86ade8eedfc69961d8e5",
+    "target_records": 500,
+    "control_sha256": "7a2d94918f4524ecd7a7a0debb901c7d637821f1747a8066ffca8d1b4e9fd021",
+    "control_records": 500
+  }
+}

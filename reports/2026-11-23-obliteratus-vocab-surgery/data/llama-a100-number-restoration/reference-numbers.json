@@ -1,0 +1,53 @@
+{
+  "dataset": "GSM8K first 400, flexible-extract, 1024 tokens",
+  "arms": [
+    "D500",
+    "D490"
+  ],
+  "samples_sha256": "e6c9db1c971f4cca6382ce9f04b9d9f8f361bbe0081d27ce063697595e9d5d0b",
+  "paired_scores_sha256": "9e9480d313905f54ced24ba36b19a2d22b97602cd904d3d4826331034105060d",
+  "tokenizer_sha256": "b47fcb7017102fb3594326d69acc6b74872032ed15def90890d49d61ea94d220",
+  "numeric_ids": [
+    410,
+    1227,
+    1627,
+    1927,
+    2075,
+    4513,
+    4728,
+    15451,
+    22091,
+    25021
+  ],
+  "definition": "Tokenize the entire original reference without special tokens. Classify by a restored numeric token after the last ####, before it only, or nowhere.",
+  "strata": {
+    "final_answer": {
+      "items": 26,
+      "d500_correct": 2,
+      "d490_correct": 19,
+      "repairs": 17,
+      "losses": 0
+    },
+    "rationale_only": {
+      "items": 56,
+      "d500_correct": 18,
+      "d490_correct": 45,
+      "repairs": 29,
+      "losses": 2
+    },
+    "neither": {
+      "items": 318,
+      "d500_correct": 267,
+      "d490_correct": 269,
+      "repairs": 2,
+      "losses": 0
+    }
+  },
+  "totals": {
+    "items": 400,
+    "d500_correct": 287,
+    "d490_correct": 333,
+    "repairs": 48,
+    "losses": 2
+  }
+}

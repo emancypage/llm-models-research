@@ -147,6 +147,8 @@ Each random version scored lowest on every benchmark here. There was one random 
 
 [Test protocol](PROTOCOL.md) · [All 36 paired comparisons, including gains, losses and intervals](data/quality-paired.json)
 
+**Follow-ups, 28 November 2026.** The [lexical selection rerun](lexical-rerun-results-2026-11-28.md) compared lexical edits and a lexical random control on both models. The [Llama D490 experiment](llama-number-restoration.md) measured the effect of restoring ten number-token rows on the same A100 platform.
+
 ## Earlier measurements and reproducibility
 
 The four-condition screen and word tests were recorded on 23–24 November. The 1024-token refusal comparison and the quality follow-up were completed on 25 November. The stage notes preserve what was known at each point. Statements there about pending work and provisional verdicts give the status at that date. The closeout decision above governs the final interpretation.

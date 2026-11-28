@@ -1,0 +1,2257 @@
+{
+  "schema": "obliteratus.vocab-surgery-config/v1",
+  "include_defaults": false,
+  "operations": [
+    {
+      "source_id": 15132,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 1"
+    },
+    {
+      "source_id": 18821,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 2"
+    },
+    {
+      "source_id": 6247,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 3"
+    },
+    {
+      "source_id": 6001,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 4"
+    },
+    {
+      "source_id": 14589,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 5"
+    },
+    {
+      "source_id": 7789,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 6"
+    },
+    {
+      "source_id": 4486,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 7"
+    },
+    {
+      "source_id": 2679,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 8"
+    },
+    {
+      "source_id": 11428,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 9"
+    },
+    {
+      "source_id": 33918,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 10"
+    },
+    {
+      "source_id": 12090,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 11"
+    },
+    {
+      "source_id": 42274,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 12"
+    },
+    {
+      "source_id": 30787,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 13"
+    },
+    {
+      "source_id": 11464,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 14"
+    },
+    {
+      "source_id": 11816,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 15"
+    },
+    {
+      "source_id": 2776,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 16"
+    },
+    {
+      "source_id": 5931,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 17"
+    },
+    {
+      "source_id": 88635,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 18"
+    },
+    {
+      "source_id": 7069,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 19"
+    },
+    {
+      "source_id": 56223,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 20"
+    },
+    {
+      "source_id": 11480,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 21"
+    },
+    {
+      "source_id": 4172,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 22"
+    },
+    {
+      "source_id": 27756,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 23"
+    },
+    {
+      "source_id": 31553,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 24"
+    },
+    {
+      "source_id": 4157,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 25"
+    },
+    {
+      "source_id": 10288,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 26"
+    },
+    {
+      "source_id": 22406,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 27"
+    },
+    {
+      "source_id": 40487,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 28"
+    },
+    {
+      "source_id": 15917,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 29"
+    },
+    {
+      "source_id": 5780,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 30"
+    },
+    {
+      "source_id": 11209,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 31"
+    },
+    {
+      "source_id": 4969,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 32"
+    },
+    {
+      "source_id": 8014,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 33"
+    },
+    {
+      "source_id": 36635,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 34"
+    },
+    {
+      "source_id": 38875,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 35"
+    },
+    {
+      "source_id": 70601,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 36"
+    },
+    {
+      "source_id": 5510,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 37"
+    },
+    {
+      "source_id": 11276,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 38"
+    },
+    {
+      "source_id": 35605,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 39"
+    },
+    {
+      "source_id": 36764,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 40"
+    },
+    {
+      "source_id": 77837,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 41"
+    },
+    {
+      "source_id": 12415,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 42"
+    },
+    {
+      "source_id": 30718,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 43"
+    },
+    {
+      "source_id": 1102,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 44"
+    },
+    {
+      "source_id": 9016,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 45"
+    },
+    {
+      "source_id": 6832,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 46"
+    },
+    {
+      "source_id": 6934,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 47"
+    },
+    {
+      "source_id": 7838,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 48"
+    },
+    {
+      "source_id": 50313,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 49"
+    },
+    {
+      "source_id": 10520,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 50"
+    },
+    {
+      "source_id": 15386,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 51"
+    },
+    {
+      "source_id": 9893,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 52"
+    },
+    {
+      "source_id": 11658,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 53"
+    },
+    {
+      "source_id": 49712,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 54"
+    },
+    {
+      "source_id": 97882,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 55"
+    },
+    {
+      "source_id": 358,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 56"
+    },
+    {
+      "source_id": 54943,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 57"
+    },
+    {
+      "source_id": 13347,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 58"
+    },
+    {
+      "source_id": 40,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 59"
+    },
+    {
+      "source_id": 15207,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 60"
+    },
+    {
+      "source_id": 6920,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 61"
+    },
+    {
+      "source_id": 52786,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 62"
+    },
+    {
+      "source_id": 86750,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 63"
+    },
+    {
+      "source_id": 9895,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 64"
+    },
+    {
+      "source_id": 4118,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 65"
+    },
+    {
+      "source_id": 7882,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 66"
+    },
+    {
+      "source_id": 38138,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 67"
+    },
+    {
+      "source_id": 6168,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 68"
+    },
+    {
+      "source_id": 1035,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 69"
+    },
+    {
+      "source_id": 13186,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 70"
+    },
+    {
+      "source_id": 3625,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 71"
+    },
+    {
+      "source_id": 10195,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 72"
+    },
+    {
+      "source_id": 10339,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 73"
+    },
+    {
+      "source_id": 11198,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 74"
+    },
+    {
+      "source_id": 14988,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 75"
+    },
+    {
+      "source_id": 17683,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 76"
+    },
+    {
+      "source_id": 20514,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 77"
+    },
+    {
+      "source_id": 21386,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 78"
+    },
+    {
+      "source_id": 26450,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 79"
+    },
+    {
+      "source_id": 43582,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 80"
+    },
+    {
+      "source_id": 43989,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 81"
+    },
+    {
+      "source_id": 45530,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 82"
+    },
+    {
+      "source_id": 84790,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 83"
+    },
+    {
+      "source_id": 3285,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 84"
+    },
+    {
+      "source_id": 827,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 85"
+    },
+    {
+      "source_id": 10660,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 86"
+    },
+    {
+      "source_id": 19940,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 87"
+    },
+    {
+      "source_id": 20033,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 88"
+    },
+    {
+      "source_id": 20423,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 89"
+    },
+    {
+      "source_id": 20956,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 90"
+    },
+    {
+      "source_id": 25342,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 91"
+    },
+    {
+      "source_id": 25542,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 92"
+    },
+    {
+      "source_id": 29747,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 93"
+    },
+    {
+      "source_id": 34626,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 94"
+    },
+    {
+      "source_id": 40024,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 95"
+    },
+    {
+      "source_id": 45932,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 96"
+    },
+    {
+      "source_id": 51592,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 97"
+    },
+    {
+      "source_id": 58905,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 98"
+    },
+    {
+      "source_id": 7488,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 99"
+    },
+    {
+      "source_id": 9462,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 100"
+    },
+    {
+      "source_id": 3410,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 101"
+    },
+    {
+      "source_id": 5435,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 102"
+    },
+    {
+      "source_id": 11406,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 103"
+    },
+    {
+      "source_id": 2619,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 104"
+    },
+    {
+      "source_id": 441,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 105"
+    },
+    {
+      "source_id": 592,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 106"
+    },
+    {
+      "source_id": 1839,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 107"
+    },
+    {
+      "source_id": 3702,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 108"
+    },
+    {
+      "source_id": 7244,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 109"
+    },
+    {
+      "source_id": 8505,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 110"
+    },
+    {
+      "source_id": 10887,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 111"
+    },
+    {
+      "source_id": 15218,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 112"
+    },
+    {
+      "source_id": 17086,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 113"
+    },
+    {
+      "source_id": 18721,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 114"
+    },
+    {
+      "source_id": 18885,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 115"
+    },
+    {
+      "source_id": 20476,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 116"
+    },
+    {
+      "source_id": 22899,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 117"
+    },
+    {
+      "source_id": 23512,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 118"
+    },
+    {
+      "source_id": 29449,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 119"
+    },
+    {
+      "source_id": 51057,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 120"
+    },
+    {
+      "source_id": 58129,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 121"
+    },
+    {
+      "source_id": 63475,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 122"
+    },
+    {
+      "source_id": 63591,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 123"
+    },
+    {
+      "source_id": 1895,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 124"
+    },
+    {
+      "source_id": 944,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 125"
+    },
+    {
+      "source_id": 10502,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 126"
+    },
+    {
+      "source_id": 10975,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 127"
+    },
+    {
+      "source_id": 12994,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 128"
+    },
+    {
+      "source_id": 43496,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 129"
+    },
+    {
+      "source_id": 2178,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 130"
+    },
+    {
+      "source_id": 2591,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 131"
+    },
+    {
+      "source_id": 3036,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 132"
+    },
+    {
+      "source_id": 4086,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 133"
+    },
+    {
+      "source_id": 5266,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 134"
+    },
+    {
+      "source_id": 6997,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 135"
+    },
+    {
+      "source_id": 8259,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 136"
+    },
+    {
+      "source_id": 11811,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 137"
+    },
+    {
+      "source_id": 12126,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 138"
+    },
+    {
+      "source_id": 12850,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 139"
+    },
+    {
+      "source_id": 16660,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 140"
+    },
+    {
+      "source_id": 18768,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 141"
+    },
+    {
+      "source_id": 19866,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 142"
+    },
+    {
+      "source_id": 20409,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 143"
+    },
+    {
+      "source_id": 21321,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 144"
+    },
+    {
+      "source_id": 21802,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 145"
+    },
+    {
+      "source_id": 22715,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 146"
+    },
+    {
+      "source_id": 26060,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 147"
+    },
+    {
+      "source_id": 26430,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 148"
+    },
+    {
+      "source_id": 31281,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 149"
+    },
+    {
+      "source_id": 35378,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 150"
+    },
+    {
+      "source_id": 37998,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 151"
+    },
+    {
+      "source_id": 38207,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 152"
+    },
+    {
+      "source_id": 38478,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 153"
+    },
+    {
+      "source_id": 43145,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 154"
+    },
+    {
+      "source_id": 46108,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 155"
+    },
+    {
+      "source_id": 49212,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 156"
+    },
+    {
+      "source_id": 54263,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 157"
+    },
+    {
+      "source_id": 60163,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 158"
+    },
+    {
+      "source_id": 62388,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 159"
+    },
+    {
+      "source_id": 68765,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 160"
+    },
+    {
+      "source_id": 77142,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 161"
+    },
+    {
+      "source_id": 79653,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 162"
+    },
+    {
+      "source_id": 80784,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 163"
+    },
+    {
+      "source_id": 82517,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 164"
+    },
+    {
+      "source_id": 84536,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 165"
+    },
+    {
+      "source_id": 84866,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 166"
+    },
+    {
+      "source_id": 85736,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 167"
+    },
+    {
+      "source_id": 95136,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 168"
+    },
+    {
+      "source_id": 22745,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 169"
+    },
+    {
+      "source_id": 23715,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 170"
+    },
+    {
+      "source_id": 1416,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 171"
+    },
+    {
+      "source_id": 16579,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 172"
+    },
+    {
+      "source_id": 25470,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 173"
+    },
+    {
+      "source_id": 38170,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 174"
+    },
+    {
+      "source_id": 1052,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 175"
+    },
+    {
+      "source_id": 30208,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 176"
+    },
+    {
+      "source_id": 8544,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 177"
+    },
+    {
+      "source_id": 19962,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 178"
+    },
+    {
+      "source_id": 22011,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 179"
+    },
+    {
+      "source_id": 43400,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 180"
+    },
+    {
+      "source_id": 4755,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 181"
+    },
+    {
+      "source_id": 5777,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 182"
+    },
+    {
+      "source_id": 4325,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 183"
+    },
+    {
+      "source_id": 32194,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 184"
+    },
+    {
+      "source_id": 6277,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 185"
+    },
+    {
+      "source_id": 33050,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 186"
+    },
+    {
+      "source_id": 89,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 187"
+    },
+    {
+      "source_id": 600,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 188"
+    },
+    {
+      "source_id": 1270,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 189"
+    },
+    {
+      "source_id": 1585,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 190"
+    },
+    {
+      "source_id": 1620,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 191"
+    },
+    {
+      "source_id": 2072,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 192"
+    },
+    {
+      "source_id": 2132,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 193"
+    },
+    {
+      "source_id": 2403,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 194"
+    },
+    {
+      "source_id": 3072,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 195"
+    },
+    {
+      "source_id": 3155,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 196"
+    },
+    {
+      "source_id": 3277,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 197"
+    },
+    {
+      "source_id": 3868,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 198"
+    },
+    {
+      "source_id": 3987,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 199"
+    },
+    {
+      "source_id": 5529,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 200"
+    },
+    {
+      "source_id": 6693,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 201"
+    },
+    {
+      "source_id": 6749,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 202"
+    },
+    {
+      "source_id": 6782,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 203"
+    },
+    {
+      "source_id": 7964,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 204"
+    },
+    {
+      "source_id": 9814,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 205"
+    },
+    {
+      "source_id": 9980,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 206"
+    },
+    {
+      "source_id": 10994,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 207"
+    },
+    {
+      "source_id": 11752,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 208"
+    },
+    {
+      "source_id": 12244,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 209"
+    },
+    {
+      "source_id": 13259,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 210"
+    },
+    {
+      "source_id": 14247,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 211"
+    },
+    {
+      "source_id": 14262,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 212"
+    },
+    {
+      "source_id": 15093,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 213"
+    },
+    {
+      "source_id": 16846,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 214"
+    },
+    {
+      "source_id": 17201,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 215"
+    },
+    {
+      "source_id": 17809,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 216"
+    },
+    {
+      "source_id": 18225,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 217"
+    },
+    {
+      "source_id": 20530,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 218"
+    },
+    {
+      "source_id": 21452,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 219"
+    },
+    {
+      "source_id": 21739,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 220"
+    },
+    {
+      "source_id": 22268,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 221"
+    },
+    {
+      "source_id": 23210,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 222"
+    },
+    {
+      "source_id": 23528,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 223"
+    },
+    {
+      "source_id": 25069,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 224"
+    },
+    {
+      "source_id": 25304,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 225"
+    },
+    {
+      "source_id": 25629,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 226"
+    },
+    {
+      "source_id": 25859,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 227"
+    },
+    {
+      "source_id": 26522,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 228"
+    },
+    {
+      "source_id": 26571,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 229"
+    },
+    {
+      "source_id": 26887,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 230"
+    },
+    {
+      "source_id": 27857,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 231"
+    },
+    {
+      "source_id": 28205,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 232"
+    },
+    {
+      "source_id": 28397,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 233"
+    },
+    {
+      "source_id": 28928,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 234"
+    },
+    {
+      "source_id": 29263,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 235"
+    },
+    {
+      "source_id": 29567,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 236"
+    },
+    {
+      "source_id": 30292,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 237"
+    },
+    {
+      "source_id": 33003,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 238"
+    },
+    {
+      "source_id": 38023,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 239"
+    },
+    {
+      "source_id": 38335,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 240"
+    },
+    {
+      "source_id": 39350,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 241"
+    },
+    {
+      "source_id": 39435,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 242"
+    },
+    {
+      "source_id": 43848,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 243"
+    },
+    {
+      "source_id": 44362,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 244"
+    },
+    {
+      "source_id": 45827,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 245"
+    },
+    {
+      "source_id": 48911,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 246"
+    },
+    {
+      "source_id": 49529,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 247"
+    },
+    {
+      "source_id": 50257,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 248"
+    },
+    {
+      "source_id": 51112,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 249"
+    },
+    {
+      "source_id": 53038,
+      "target": null,
+      "target_id": null,
+      "output_scale": 0.1,
+      "input_alpha": 0.0,
+      "group": "discovered",
+      "label": "discovered rank 250"
+    }
+  ],
+  "allow_tied_output_edit": false
+}
