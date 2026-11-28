@@ -271,7 +271,7 @@ def main() -> None:
     if args.output_root is None:
         parser.error("--execute requires --output-root outside the repository")
     output = args.output_root.expanduser().resolve()
-    if HERE.parents[2] in output.parents:
+    if output.is_relative_to(HERE.parents[2]):
         parser.error("Raw outputs must be outside the repository")
     output.mkdir(parents=True, exist_ok=True)
     app, worker, warmer = build_app()

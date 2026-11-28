@@ -66,3 +66,5 @@ Per model: 12 valid full LEX answers and 6 valid full S answers, 36 rows in tota
 
 - `rerun_modal.py` runs each arm in its own worker, from the cached stock snapshot and the frozen lists. Smoke runs of 8 items per task: the first two found a source-path error in the worker and the IFEval null-key difference. The third completed with all identities matching. No smoke result enters the analysis.
 - Modal spend is limited to the remaining monthly credit. It is checked after each batch.
+
+[Benchmark runner](../../experiments/2026-11-23-obliteratus-vocab-surgery/followup/rerun_modal.py) · [Paired analysis](../../experiments/2026-11-23-obliteratus-vocab-surgery/followup/analyze_rerun.py) · [Run instructions](../../experiments/2026-11-23-obliteratus-vocab-surgery/followup/README.md)

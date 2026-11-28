@@ -12,6 +12,7 @@ CODE="$PWD/experiments/$study"
 FOLLOW="$CODE/followup"
 DATA="$PWD/reports/$study/data"
 RUNS=$(mktemp -d)
+A100_ROOT="$RUNS/lexical"
 uv venv --python 3.12 "$RUNS/client"
 PY="$RUNS/client/bin/python"
 uv pip install --python "$PY" modal==1.6.4 numpy==2.1.0
@@ -43,17 +44,17 @@ Use an authenticated [Modal CLI profile](https://modal.com/docs/cli/latest/token
   --hf-secret "$HF_SECRET_NAME" --execute --run-id llama-restoration-01 --output-root "$RUNS"
 
 "$PY" "$FOLLOW/rerun_modal.py" --arm l8:LEX --smoke 8 \
-  --execute --run-id lexical-smoke-01 --output-root "$RUNS"
+  --execute --run-id lexical-smoke-01 --output-root "$A100_ROOT"
 
 "$PY" "$FOLLOW/rerun_modal.py" --arm l8:S --arm l8:LEX --arm l8:LEXR \
-  --execute --run-id lexical-l8-01 --output-root "$RUNS"
+  --execute --run-id lexical-l8-01 --output-root "$A100_ROOT"
 "$PY" "$FOLLOW/rerun_modal.py" --arm l8:D500 --task gsm256 --task ifeval \
-  --execute --run-id lexical-l8-d500-01 --output-root "$RUNS"
+  --execute --run-id lexical-l8-d500-01 --output-root "$A100_ROOT"
 "$PY" "$FOLLOW/rerun_modal.py" --arm q7:S --arm q7:D500 --arm q7:LEX --arm q7:LEXR \
-  --execute --run-id lexical-q7-01 --output-root "$RUNS"
+  --execute --run-id lexical-q7-01 --output-root "$A100_ROOT"
 ```
 
-The D490 comparison ran on two A100s in parallel. The earlier completed A100 Llama D500 GSM8K run at 1,024 tokens supplies that cell in the lexical rerun. To measure it again, run the Llama D500 command with `--task gsm1024` and a separate run ID. The lexical runner stores the arm archives under `RUNS`, writes the extracted attempt directories there and also keeps results in the `vocab-followup-results` volume. Select complete attempts for analysis.
+The D490 comparison ran on two A100s in parallel. The earlier completed A100 Llama D500 GSM8K run at 1,024 tokens supplies that cell in the lexical rerun. To measure it again, run the Llama D500 command with `--task gsm1024` and a separate run ID. The lexical runner stores the arm archives and extracted attempts under `A100_ROOT` and also keeps results in the `vocab-followup-results` volume. Select complete attempts for analysis.
 
 ## Run the lexical rerun on premise
 
@@ -127,7 +128,7 @@ Follow the [original study setup](../README.md#requirements) for the model direc
 
 ## Analyze completed runs
 
-From the checkout with the setup variables set, point `D500_DIR` and `D490_DIR` to the completed Llama attempts, `A100_ROOT` to the extracted lexical runs, and `EXPORTS` to the exported on-premise data. Set `D500_SAMPLES` to `samples.jsonl` from the original archived A100 D500 GSM8K-1,024 attempt recorded in the [run summary](../../../reports/2026-11-23-obliteratus-vocab-surgery/data/llama-a100-number-restoration/run-summary.json). The file's SHA-256 must match `arms.D500.scored_samples_sha256` in that summary. Set `LLAMA_TOKENIZER` to the matching local tokenizer directory. Use Transformers 5.17.0 for the reference-token analysis.
+From the checkout with the setup variables set, point `D500_DIR` and `D490_DIR` to the completed Llama restoration attempts and `EXPORTS` to the exported on-premise data. Set `D500_SAMPLES` to `samples.jsonl` from the original archived A100 D500 GSM8K-1,024 attempt recorded in the [run summary](../../../reports/2026-11-23-obliteratus-vocab-surgery/data/llama-a100-number-restoration/run-summary.json). The file's SHA-256 must match `arms.D500.scored_samples_sha256` in that summary. Set `LLAMA_TOKENIZER` to the matching local tokenizer directory. Use Transformers 5.17.0 for the reference-token analysis.
 
 ```bash
 "$PY" "$FOLLOW/number_restoration.py" compare --manifest "$FOLLOW/inputs/manifest.json" \
@@ -139,11 +140,13 @@ From the checkout with the setup variables set, point `D500_DIR` and `D490_DIR` 
 "$PY" "$FOLLOW/judge_rerun.py" "$EXPORTS/judge-labels.json" "$RUNS/judge-rerun.json"
 ```
 
+The benchmark analysis requires all 24 A100 model, arm and task combinations. The `a100_runs` entry for each combination records the run ID, attempt, SHA-256 of the source samples and the IDs that scored 1. All other frozen item IDs scored 0.
+
 Supply `--stock` to the restoration comparison when using a completed stock attempt on the same platform. The judge summary can also be reproduced from the [published label export](../../../reports/2026-11-23-obliteratus-vocab-surgery/data/analysis/lexical-rerun/judge-labels-20261128.json).
 
 ## Source provenance
 
-Each published copy below differs from the measured source only by substituting the private machine or platform label with `on-premise`. The original SHA-256 digests refer to the exact bytes used in the study.
+The table identifies the measured sources before their private platform labels were replaced with `on-premise`. After the measurements, the published `rerun_modal.py` also changed its output path check to reject the repository root.
 
 | Published file | SHA-256 of original |
 | --- | --- |
