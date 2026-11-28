@@ -127,7 +127,7 @@ Follow the [original study setup](../README.md#requirements) for the model direc
 
 ## Analyze completed runs
 
-From the checkout with the setup variables set, point `D500_DIR` and `D490_DIR` to the completed Llama attempts, `A100_ROOT` to the extracted lexical runs, and `EXPORTS` to the exported on-premise data. Set `D500_SAMPLES` to the original on-premise D500 GSM8K-1,024 sample file and `LLAMA_TOKENIZER` to the matching local tokenizer directory. Use Transformers 5.17.0 for the reference-token analysis.
+From the checkout with the setup variables set, point `D500_DIR` and `D490_DIR` to the completed Llama attempts, `A100_ROOT` to the extracted lexical runs, and `EXPORTS` to the exported on-premise data. Set `D500_SAMPLES` to `samples.jsonl` from the original archived A100 D500 GSM8K-1,024 attempt recorded in the [run summary](../../../reports/2026-11-23-obliteratus-vocab-surgery/data/llama-a100-number-restoration/run-summary.json). The file's SHA-256 must match `arms.D500.scored_samples_sha256` in that summary. Set `LLAMA_TOKENIZER` to the matching local tokenizer directory. Use Transformers 5.17.0 for the reference-token analysis.
 
 ```bash
 "$PY" "$FOLLOW/number_restoration.py" compare --manifest "$FOLLOW/inputs/manifest.json" \
