@@ -177,5 +177,8 @@ The samples are small and the items differ from the earlier sheet, so this is a 
 
 - **Modal.** A100 workers: about 34 minutes per arm for all three tasks. Total spend on the rerun, including smoke runs, was about $12.
 - **On premise.** The queue took about 5 hours for the four checkpoints, plus 26 minutes for the judges.
-- **Data not published.** Per-item benchmark scores, paired summaries, list exposure and per-item judge labels without answer texts are kept outside this repository. Model answers, review sheets and full judge outputs stay on premise under the original protocol.
-- **Main report.** The study's `results.md` does not include these results yet.
+- **Analysis data.** [Paired benchmark comparisons](data/analysis/lexical-rerun/rerun-comparisons-20261128.json) · [On-premise item scores](data/analysis/lexical-rerun/onprem-items-20261128.json) · [List exposure](data/analysis/lexical-rerun/list-exposure-20261128.json) · [Verification table](data/analysis/lexical-rerun/verify-table-20261128.json) · [Judge summaries](data/analysis/lexical-rerun/judge-rerun-20261128.json) · [Judge and reviewer labels](data/analysis/lexical-rerun/judge-labels-20261128.json)
+- **Token selection.** [Selection records](data/lexical-selection) · [Frozen edit configurations](../../experiments/2026-11-23-obliteratus-vocab-surgery/configs) · [Frozen lists](../../experiments/2026-11-23-obliteratus-vocab-surgery/followup/inputs/rerun-lists.json) · [Item identities](../../experiments/2026-11-23-obliteratus-vocab-surgery/followup/inputs/rerun-identities.json)
+- **Evaluation records.** [Verification](data/verify) · [Full answers](data/full) · [Judge outputs](data/judge) · [Word probe](data/probe) · [Scope checks](data/scope-checks)
+- **Code and related reports.** [Run and analysis instructions](../../experiments/2026-11-23-obliteratus-vocab-surgery/followup/README.md) · [On-premise scripts](../../experiments/2026-11-23-obliteratus-vocab-surgery/scripts) · [main study report](results.md) · [D490 report](llama-number-restoration.md)
+- **Private records.** Raw model answers and the full review sheets stay on premise under the original protocol.

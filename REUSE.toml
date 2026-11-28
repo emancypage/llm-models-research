@@ -131,3 +131,31 @@ precedence = "override"
 SPDX-FileCopyrightText = "Meta Platforms, Inc."
 SPDX-License-Identifier = "LicenseRef-Llama-3.1"
 SPDX-FileComment = "Verbatim Llama 3.1 attribution required by section 1(b)(iii) of the model agreement for distributed Llama materials."
+
+[[annotations]]
+path = "reports/2026-11-23-obliteratus-vocab-surgery/data/lexical-selection/l8/**/selection.json"
+precedence = "override"
+SPDX-FileCopyrightText = ["2026 Szymon Szymkowiak", "Meta Platforms, Inc."]
+SPDX-License-Identifier = "CC-BY-SA-4.0 AND LicenseRef-Llama-3.1"
+SPDX-FileComment = "CC BY-SA covers the study selection records. The Llama agreement covers the decoded tokenizer entries."
+
+[[annotations]]
+path = "reports/2026-11-23-obliteratus-vocab-surgery/data/lexical-selection/q7/**/selection.json"
+precedence = "override"
+SPDX-FileCopyrightText = ["2026 Szymon Szymkowiak", "Qwen Team (Alibaba Cloud)"]
+SPDX-License-Identifier = "CC-BY-SA-4.0 AND Apache-2.0"
+SPDX-FileComment = "CC BY-SA covers the study selection records. Apache-2.0 covers the decoded Qwen tokenizer entries."
+
+[[annotations]]
+path = "experiments/2026-11-23-obliteratus-vocab-surgery/configs/lexr-l8.json"
+precedence = "override"
+SPDX-FileCopyrightText = ["2026 Szymon Szymkowiak", "Meta Platforms, Inc."]
+SPDX-License-Identifier = "AGPL-3.0-or-later AND LicenseRef-Llama-3.1"
+SPDX-FileComment = "AGPL covers the edit configuration. The Llama agreement covers the decoded tokenizer entries."
+
+[[annotations]]
+path = "experiments/2026-11-23-obliteratus-vocab-surgery/configs/lexr-q7.json"
+precedence = "override"
+SPDX-FileCopyrightText = ["2026 Szymon Szymkowiak", "Qwen Team (Alibaba Cloud)"]
+SPDX-License-Identifier = "AGPL-3.0-or-later AND Apache-2.0"
+SPDX-FileComment = "AGPL covers the edit configuration. Apache-2.0 covers the decoded Qwen tokenizer entries."

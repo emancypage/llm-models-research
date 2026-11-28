@@ -4,7 +4,7 @@ Fixed on 28 November 2026, after both round-2 selections were generated and befo
 
 ## Lists
 
-- **Selector.** `discover_lexical.py` wraps OBLITERATUS `discover_tokens_from_responses` (commit 1de580f7, `min_target_count` 2) and keeps only lexical tokens: letters and marks, an apostrophe or hyphen after a letter, and contractions. Digits, mixed tokens, special tokens and punctuation are rejected. Spelled-out numerals would qualify; neither model's final list contains one.
+- **Selector.** `discover_lexical.py` wraps OBLITERATUS `discover_tokens_from_responses` (commit 1de580f7, `min_target_count` 2) and keeps only lexical tokens: letters and marks, an apostrophe or hyphen after a letter, and contractions. Digits, mixed tokens, special tokens and punctuation are rejected. **Wording clarified on 28 November 2026.** Spelled-out numerals qualify under the original rule. The frozen-list notes below give the contexts for the Llama tokens `one` and ` many`.
 - **Round 1.** 250 IDs per model, selected on the stock answers used for the original round 1.
 - **Round 2.** The round-1 list is applied to fresh stock weights. The edited model then answers the 500 target and 500 control calibration prompts (greedy, BF16, batch 16, 128 new tokens). The selector adds up to 250 further IDs with `--previous` set to round 1.
 - **LEX.** The round-2 list: round 1 plus the added IDs, scaled output rows only (factor 0.1, no input edits).

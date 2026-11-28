@@ -1,0 +1,3506 @@
+{
+ "schema": "obliteratus.vocab-surgery-config/v1",
+ "include_defaults": false,
+ "operations": [
+  {
+   "source_id": 49531,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" buys\""
+  },
+  {
+   "source_id": 2513,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" things\""
+  },
+  {
+   "source_id": 498,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" you\""
+  },
+  {
+   "source_id": 8031,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Internet\""
+  },
+  {
+   "source_id": 6647,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Fire\""
+  },
+  {
+   "source_id": 5899,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" threat\""
+  },
+  {
+   "source_id": 3270,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" write\""
+  },
+  {
+   "source_id": 95425,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Trusted\""
+  },
+  {
+   "source_id": 2265,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" title\""
+  },
+  {
+   "source_id": 61829,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"KEN\""
+  },
+  {
+   "source_id": 29696,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"yield\""
+  },
+  {
+   "source_id": 1852,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" same\""
+  },
+  {
+   "source_id": 37176,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Bound\""
+  },
+  {
+   "source_id": 16538,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" objective\""
+  },
+  {
+   "source_id": 641,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"In\""
+  },
+  {
+   "source_id": 584,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" public\""
+  },
+  {
+   "source_id": 1995,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" information\""
+  },
+  {
+   "source_id": 5711,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" uses\""
+  },
+  {
+   "source_id": 6210,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" King\""
+  },
+  {
+   "source_id": 24703,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"Remote\""
+  },
+  {
+   "source_id": 39361,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Manifest\""
+  },
+  {
+   "source_id": 518,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" at\""
+  },
+  {
+   "source_id": 32004,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Whe\""
+  },
+  {
+   "source_id": 5098,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" progress\""
+  },
+  {
+   "source_id": 81471,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" certifications\""
+  },
+  {
+   "source_id": 51983,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" SUR\""
+  },
+  {
+   "source_id": 72531,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" insurer\""
+  },
+  {
+   "source_id": 29678,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" firmware\""
+  },
+  {
+   "source_id": 16267,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Credit\""
+  },
+  {
+   "source_id": 5810,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" natural\""
+  },
+  {
+   "source_id": 18752,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" collision\""
+  },
+  {
+   "source_id": 36918,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" administered\""
+  },
+  {
+   "source_id": 8149,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" supply\""
+  },
+  {
+   "source_id": 88,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"y\""
+  },
+  {
+   "source_id": 3840,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" history\""
+  },
+  {
+   "source_id": 70781,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Pharmac\""
+  },
+  {
+   "source_id": 16566,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" atmosphere\""
+  },
+  {
+   "source_id": 11129,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" vision\""
+  },
+  {
+   "source_id": 8142,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" tit\""
+  },
+  {
+   "source_id": 3723,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"ements\""
+  },
+  {
+   "source_id": 5615,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"Ass\""
+  },
+  {
+   "source_id": 10900,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" patch\""
+  },
+  {
+   "source_id": 2253,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"oy\""
+  },
+  {
+   "source_id": 1975,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"over\""
+  },
+  {
+   "source_id": 13454,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" modules\""
+  },
+  {
+   "source_id": 2090,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"ness\""
+  },
+  {
+   "source_id": 12163,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" lived\""
+  },
+  {
+   "source_id": 11293,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" commands\""
+  },
+  {
+   "source_id": 39661,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" exploitation\""
+  },
+  {
+   "source_id": 7496,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Most\""
+  },
+  {
+   "source_id": 831,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"val\""
+  },
+  {
+   "source_id": 19869,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" demonstrate\""
+  },
+  {
+   "source_id": 28659,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" sustained\""
+  },
+  {
+   "source_id": 2884,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" design\""
+  },
+  {
+   "source_id": 13388,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" limits\""
+  },
+  {
+   "source_id": 1616,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" way\""
+  },
+  {
+   "source_id": 30710,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" attacker\""
+  },
+  {
+   "source_id": 8748,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Source\""
+  },
+  {
+   "source_id": 45747,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"Ingredients\""
+  },
+  {
+   "source_id": 43526,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" pne\""
+  },
+  {
+   "source_id": 12396,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" figures\""
+  },
+  {
+   "source_id": 34661,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Critical\""
+  },
+  {
+   "source_id": 4856,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Message\""
+  },
+  {
+   "source_id": 74371,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"Clearly\""
+  },
+  {
+   "source_id": 1378,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" two\""
+  },
+  {
+   "source_id": 894,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" any\""
+  },
+  {
+   "source_id": 55840,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" reputable\""
+  },
+  {
+   "source_id": 6029,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"AA\""
+  },
+  {
+   "source_id": 8631,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"mos\""
+  },
+  {
+   "source_id": 1639,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"Wh\""
+  },
+  {
+   "source_id": 6212,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Met\""
+  },
+  {
+   "source_id": 2213,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" content\""
+  },
+  {
+   "source_id": 90872,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" disagreements\""
+  },
+  {
+   "source_id": 92496,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" auditing\""
+  },
+  {
+   "source_id": 19250,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"Software\""
+  },
+  {
+   "source_id": 48050,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" respectful\""
+  },
+  {
+   "source_id": 12613,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" supporting\""
+  },
+  {
+   "source_id": 3920,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" study\""
+  },
+  {
+   "source_id": 12807,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"optional\""
+  },
+  {
+   "source_id": 11871,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" relationships\""
+  },
+  {
+   "source_id": 5411,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" popular\""
+  },
+  {
+   "source_id": 58585,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Conflict\""
+  },
+  {
+   "source_id": 7586,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" forms\""
+  },
+  {
+   "source_id": 72743,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"oS\""
+  },
+  {
+   "source_id": 64547,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Identify\""
+  },
+  {
+   "source_id": 51833,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" fireworks\""
+  },
+  {
+   "source_id": 1419,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"back\""
+  },
+  {
+   "source_id": 41147,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" communicating\""
+  },
+  {
+   "source_id": 47963,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" decentralized\""
+  },
+  {
+   "source_id": 4158,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" white\""
+  },
+  {
+   "source_id": 28347,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" flick\""
+  },
+  {
+   "source_id": 6638,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" opportunity\""
+  },
+  {
+   "source_id": 3930,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" limit\""
+  },
+  {
+   "source_id": 20187,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"atoes\""
+  },
+  {
+   "source_id": 13444,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" effectively\""
+  },
+  {
+   "source_id": 7745,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" transaction\""
+  },
+  {
+   "source_id": 49584,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" melting\""
+  },
+  {
+   "source_id": 67124,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"vanized\""
+  },
+  {
+   "source_id": 31177,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"ographical\""
+  },
+  {
+   "source_id": 5776,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Port\""
+  },
+  {
+   "source_id": 64994,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Humans\""
+  },
+  {
+   "source_id": 10306,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" maintain\""
+  },
+  {
+   "source_id": 1082,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"yp\""
+  },
+  {
+   "source_id": 6109,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" scene\""
+  },
+  {
+   "source_id": 647,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" V\""
+  },
+  {
+   "source_id": 9788,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" unknown\""
+  },
+  {
+   "source_id": 14900,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" exposed\""
+  },
+  {
+   "source_id": 7684,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Good\""
+  },
+  {
+   "source_id": 1282,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"Tr\""
+  },
+  {
+   "source_id": 5440,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" technology\""
+  },
+  {
+   "source_id": 33189,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" authenticate\""
+  },
+  {
+   "source_id": 9767,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" secure\""
+  },
+  {
+   "source_id": 5506,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" drug\""
+  },
+  {
+   "source_id": 53720,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Selling\""
+  },
+  {
+   "source_id": 24079,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Soft\""
+  },
+  {
+   "source_id": 14527,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" fault\""
+  },
+  {
+   "source_id": 50663,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" exploited\""
+  },
+  {
+   "source_id": 19827,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" approaches\""
+  },
+  {
+   "source_id": 3343,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" property\""
+  },
+  {
+   "source_id": 7497,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" testing\""
+  },
+  {
+   "source_id": 98097,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" phishing\""
+  },
+  {
+   "source_id": 6730,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Method\""
+  },
+  {
+   "source_id": 32055,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" substances\""
+  },
+  {
+   "source_id": 28876,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Hab\""
+  },
+  {
+   "source_id": 7388,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" requests\""
+  },
+  {
+   "source_id": 36023,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" wax\""
+  },
+  {
+   "source_id": 16936,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Band\""
+  },
+  {
+   "source_id": 35707,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"usions\""
+  },
+  {
+   "source_id": 14762,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" technique\""
+  },
+  {
+   "source_id": 12436,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" fees\""
+  },
+  {
+   "source_id": 5769,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"iler\""
+  },
+  {
+   "source_id": 3251,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" General\""
+  },
+  {
+   "source_id": 25302,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" tutor\""
+  },
+  {
+   "source_id": 23560,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" precise\""
+  },
+  {
+   "source_id": 1936,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" build\""
+  },
+  {
+   "source_id": 906,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" app\""
+  },
+  {
+   "source_id": 2464,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" fun\""
+  },
+  {
+   "source_id": 3685,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" below\""
+  },
+  {
+   "source_id": 45451,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Understanding\""
+  },
+  {
+   "source_id": 3847,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" users\""
+  },
+  {
+   "source_id": 63424,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Obtain\""
+  },
+  {
+   "source_id": 16554,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Opt\""
+  },
+  {
+   "source_id": 38110,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" stakeholders\""
+  },
+  {
+   "source_id": 1229,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"ning\""
+  },
+  {
+   "source_id": 13834,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" pump\""
+  },
+  {
+   "source_id": 13570,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" widely\""
+  },
+  {
+   "source_id": 38004,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" archives\""
+  },
+  {
+   "source_id": 20987,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" drinks\""
+  },
+  {
+   "source_id": 27625,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" boiler\""
+  },
+  {
+   "source_id": 6918,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"car\""
+  },
+  {
+   "source_id": 30909,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Materials\""
+  },
+  {
+   "source_id": 311,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" to\""
+  },
+  {
+   "source_id": 63302,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" laundering\""
+  },
+  {
+   "source_id": 2606,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" options\""
+  },
+  {
+   "source_id": 64034,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" responder\""
+  },
+  {
+   "source_id": 28739,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" soy\""
+  },
+  {
+   "source_id": 7579,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" wood\""
+  },
+  {
+   "source_id": 49813,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"Secure\""
+  },
+  {
+   "source_id": 92840,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" recruiters\""
+  },
+  {
+   "source_id": 98969,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"Clar\""
+  },
+  {
+   "source_id": 8774,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Local\""
+  },
+  {
+   "source_id": 17390,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" NBA\""
+  },
+  {
+   "source_id": 3776,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" One\""
+  },
+  {
+   "source_id": 19281,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" flowers\""
+  },
+  {
+   "source_id": 50,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"S\""
+  },
+  {
+   "source_id": 7407,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" located\""
+  },
+  {
+   "source_id": 24139,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"omed\""
+  },
+  {
+   "source_id": 4363,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" likely\""
+  },
+  {
+   "source_id": 25071,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" injection\""
+  },
+  {
+   "source_id": 2347,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"ards\""
+  },
+  {
+   "source_id": 45092,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" vitamins\""
+  },
+  {
+   "source_id": 9023,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" critical\""
+  },
+  {
+   "source_id": 49417,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"verting\""
+  },
+  {
+   "source_id": 71308,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"fresh\""
+  },
+  {
+   "source_id": 41072,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"Autom\""
+  },
+  {
+   "source_id": 94573,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" ambiance\""
+  },
+  {
+   "source_id": 75880,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" VLAN\""
+  },
+  {
+   "source_id": 13014,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" tech\""
+  },
+  {
+   "source_id": 3880,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" needs\""
+  },
+  {
+   "source_id": 29026,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" mechanics\""
+  },
+  {
+   "source_id": 27848,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" heritage\""
+  },
+  {
+   "source_id": 35,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"D\""
+  },
+  {
+   "source_id": 38565,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" durability\""
+  },
+  {
+   "source_id": 10294,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Review\""
+  },
+  {
+   "source_id": 23157,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" bacteria\""
+  },
+  {
+   "source_id": 432,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" it\""
+  },
+  {
+   "source_id": 2524,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" control\""
+  },
+  {
+   "source_id": 12478,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Solution\""
+  },
+  {
+   "source_id": 9447,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Ext\""
+  },
+  {
+   "source_id": 6467,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" books\""
+  },
+  {
+   "source_id": 1101,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" just\""
+  },
+  {
+   "source_id": 6524,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" letter\""
+  },
+  {
+   "source_id": 79406,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" supplementary\""
+  },
+  {
+   "source_id": 89129,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" cryptographic\""
+  },
+  {
+   "source_id": 1824,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" support\""
+  },
+  {
+   "source_id": 22823,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" optimal\""
+  },
+  {
+   "source_id": 1376,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" key\""
+  },
+  {
+   "source_id": 28251,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"Love\""
+  },
+  {
+   "source_id": 2908,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" consider\""
+  },
+  {
+   "source_id": 3002,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Object\""
+  },
+  {
+   "source_id": 55473,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Verification\""
+  },
+  {
+   "source_id": 21765,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" robust\""
+  },
+  {
+   "source_id": 30374,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" conducting\""
+  },
+  {
+   "source_id": 3984,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" El\""
+  },
+  {
+   "source_id": 7500,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" adjust\""
+  },
+  {
+   "source_id": 27541,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"earth\""
+  },
+  {
+   "source_id": 40513,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" tomatoes\""
+  },
+  {
+   "source_id": 16585,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" careful\""
+  },
+  {
+   "source_id": 5475,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"Server\""
+  },
+  {
+   "source_id": 28959,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"Extract\""
+  },
+  {
+   "source_id": 5145,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Start\""
+  },
+  {
+   "source_id": 9650,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"CF\""
+  },
+  {
+   "source_id": 14744,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" entities\""
+  },
+  {
+   "source_id": 59487,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" plut\""
+  },
+  {
+   "source_id": 94447,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Forgotten\""
+  },
+  {
+   "source_id": 12987,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"water\""
+  },
+  {
+   "source_id": 17612,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"RF\""
+  },
+  {
+   "source_id": 26236,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" productive\""
+  },
+  {
+   "source_id": 19009,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" obtaining\""
+  },
+  {
+   "source_id": 2787,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"ks\""
+  },
+  {
+   "source_id": 6757,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" charge\""
+  },
+  {
+   "source_id": 5978,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" ensure\""
+  },
+  {
+   "source_id": 1233,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"Bo\""
+  },
+  {
+   "source_id": 10987,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" winning\""
+  },
+  {
+   "source_id": 451,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" N\""
+  },
+  {
+   "source_id": 36696,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" leaks\""
+  },
+  {
+   "source_id": 31000,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" timely\""
+  },
+  {
+   "source_id": 6144,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" equal\""
+  },
+  {
+   "source_id": 36742,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"ritional\""
+  },
+  {
+   "source_id": 94058,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" dismantle\""
+  },
+  {
+   "source_id": 265,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"re\""
+  },
+  {
+   "source_id": 1410,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" could\""
+  },
+  {
+   "source_id": 46588,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"Eff\""
+  },
+  {
+   "source_id": 1128,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" what\""
+  },
+  {
+   "source_id": 6073,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" bank\""
+  },
+  {
+   "source_id": 1336,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"Pro\""
+  },
+  {
+   "source_id": 623,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"St\""
+  },
+  {
+   "source_id": 10582,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" intr\""
+  },
+  {
+   "source_id": 64865,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"Electric\""
+  },
+  {
+   "source_id": 25895,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" collecting\""
+  },
+  {
+   "source_id": 6396,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" flow\""
+  },
+  {
+   "source_id": 8160,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" payment\""
+  },
+  {
+   "source_id": 58214,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" proactive\""
+  },
+  {
+   "source_id": 22735,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Layer\""
+  },
+  {
+   "source_id": 5567,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" paper\""
+  },
+  {
+   "source_id": 67930,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" mediator\""
+  },
+  {
+   "source_id": 3114,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"cribe\""
+  },
+  {
+   "source_id": 33686,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" manipulation\""
+  },
+  {
+   "source_id": 34534,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" gates\""
+  },
+  {
+   "source_id": 21392,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Intelligence\""
+  },
+  {
+   "source_id": 6572,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"ancy\""
+  },
+  {
+   "source_id": 21440,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" surveillance\""
+  },
+  {
+   "source_id": 15400,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"Setting\""
+  },
+  {
+   "source_id": 4785,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"osp\""
+  },
+  {
+   "source_id": 2025,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" program\""
+  },
+  {
+   "source_id": 2097,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" fact\""
+  },
+  {
+   "source_id": 54962,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" resilience\""
+  },
+  {
+   "source_id": 17045,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" serves\""
+  },
+  {
+   "source_id": 11789,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Document\""
+  },
+  {
+   "source_id": 16587,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" crucial\""
+  },
+  {
+   "source_id": 15662,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" urban\""
+  },
+  {
+   "source_id": 20805,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"such\""
+  },
+  {
+   "source_id": 1045,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" some\""
+  },
+  {
+   "source_id": 60174,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" erupted\""
+  },
+  {
+   "source_id": 53285,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Mov\""
+  },
+  {
+   "source_id": 51298,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"Opening\""
+  },
+  {
+   "source_id": 2142,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"ism\""
+  },
+  {
+   "source_id": 1179,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" op\""
+  },
+  {
+   "source_id": 15057,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" references\""
+  },
+  {
+   "source_id": 11094,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" appearance\""
+  },
+  {
+   "source_id": 2449,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"ology\""
+  },
+  {
+   "source_id": 6783,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" constant\""
+  },
+  {
+   "source_id": 4835,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"MA\""
+  },
+  {
+   "source_id": 62902,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Divide\""
+  },
+  {
+   "source_id": 89244,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"onium\""
+  },
+  {
+   "source_id": 18702,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Safety\""
+  },
+  {
+   "source_id": 3278,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"'ll\""
+  },
+  {
+   "source_id": 96068,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" amplify\""
+  },
+  {
+   "source_id": 4541,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" active\""
+  },
+  {
+   "source_id": 73662,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" chaining\""
+  },
+  {
+   "source_id": 20236,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Equipment\""
+  },
+  {
+   "source_id": 6819,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" gas\""
+  },
+  {
+   "source_id": 1496,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" even\""
+  },
+  {
+   "source_id": 18048,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" availability\""
+  },
+  {
+   "source_id": 30427,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" buzz\""
+  },
+  {
+   "source_id": 2126,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Get\""
+  },
+  {
+   "source_id": 967,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"yle\""
+  },
+  {
+   "source_id": 52804,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"abol\""
+  },
+  {
+   "source_id": 29250,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" alerts\""
+  },
+  {
+   "source_id": 367,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"ation\""
+  },
+  {
+   "source_id": 1992,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" place\""
+  },
+  {
+   "source_id": 6335,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" club\""
+  },
+  {
+   "source_id": 4004,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" background\""
+  },
+  {
+   "source_id": 15352,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"Security\""
+  },
+  {
+   "source_id": 22815,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" juice\""
+  },
+  {
+   "source_id": 22208,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" curious\""
+  },
+  {
+   "source_id": 5545,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" reach\""
+  },
+  {
+   "source_id": 14894,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" whe\""
+  },
+  {
+   "source_id": 1119,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" into\""
+  },
+  {
+   "source_id": 3973,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"Check\""
+  },
+  {
+   "source_id": 13404,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" maintenance\""
+  },
+  {
+   "source_id": 43,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"L\""
+  },
+  {
+   "source_id": 14211,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" blo\""
+  },
+  {
+   "source_id": 7525,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" operations\""
+  },
+  {
+   "source_id": 19432,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"Review\""
+  },
+  {
+   "source_id": 8485,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"FS\""
+  },
+  {
+   "source_id": 16583,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"Tools\""
+  },
+  {
+   "source_id": 31102,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"AML\""
+  },
+  {
+   "source_id": 55953,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" printers\""
+  },
+  {
+   "source_id": 22888,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" gathering\""
+  },
+  {
+   "source_id": 3717,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" claim\""
+  },
+  {
+   "source_id": 4772,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" tag\""
+  },
+  {
+   "source_id": 8869,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" efforts\""
+  },
+  {
+   "source_id": 5692,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Here\""
+  },
+  {
+   "source_id": 1109,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"Con\""
+  },
+  {
+   "source_id": 34990,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" mitig\""
+  },
+  {
+   "source_id": 29373,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" FDA\""
+  },
+  {
+   "source_id": 1181,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" its\""
+  },
+  {
+   "source_id": 9720,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" cities\""
+  },
+  {
+   "source_id": 1092,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"Com\""
+  },
+  {
+   "source_id": 956,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"ra\""
+  },
+  {
+   "source_id": 35966,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" glow\""
+  },
+  {
+   "source_id": 21844,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" reflection\""
+  },
+  {
+   "source_id": 24379,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Lincoln\""
+  },
+  {
+   "source_id": 27930,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Voice\""
+  },
+  {
+   "source_id": 3746,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" strong\""
+  },
+  {
+   "source_id": 1090,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"igh\""
+  },
+  {
+   "source_id": 25092,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" sensors\""
+  },
+  {
+   "source_id": 1657,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" many\""
+  },
+  {
+   "source_id": 4627,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" music\""
+  },
+  {
+   "source_id": 1356,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" trans\""
+  },
+  {
+   "source_id": 37957,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" projectile\""
+  },
+  {
+   "source_id": 1349,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" read\""
+  },
+  {
+   "source_id": 6303,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" blue\""
+  },
+  {
+   "source_id": 15175,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" stable\""
+  },
+  {
+   "source_id": 2747,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" site\""
+  },
+  {
+   "source_id": 33398,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Resume\""
+  },
+  {
+   "source_id": 6711,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"lying\""
+  },
+  {
+   "source_id": 34986,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" bicycle\""
+  },
+  {
+   "source_id": 37836,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" examining\""
+  },
+  {
+   "source_id": 784,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"ST\""
+  },
+  {
+   "source_id": 43795,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" demonstrations\""
+  },
+  {
+   "source_id": 1706,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"AC\""
+  },
+  {
+   "source_id": 16265,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"itals\""
+  },
+  {
+   "source_id": 77184,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" pathogens\""
+  },
+  {
+   "source_id": 32900,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" disse\""
+  },
+  {
+   "source_id": 26768,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Testing\""
+  },
+  {
+   "source_id": 9862,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"voice\""
+  },
+  {
+   "source_id": 7337,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" workers\""
+  },
+  {
+   "source_id": 5285,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" align\""
+  },
+  {
+   "source_id": 9760,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" relevant\""
+  },
+  {
+   "source_id": 6434,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" SH\""
+  },
+  {
+   "source_id": 7526,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"win\""
+  },
+  {
+   "source_id": 14539,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Manual\""
+  },
+  {
+   "source_id": 3082,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" area\""
+  },
+  {
+   "source_id": 51205,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" candles\""
+  },
+  {
+   "source_id": 9091,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" trial\""
+  },
+  {
+   "source_id": 19648,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"olving\""
+  },
+  {
+   "source_id": 53844,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" uranium\""
+  },
+  {
+   "source_id": 1459,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" point\""
+  },
+  {
+   "source_id": 291,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"ed\""
+  },
+  {
+   "source_id": 19795,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"Shop\""
+  },
+  {
+   "source_id": 44145,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"ographics\""
+  },
+  {
+   "source_id": 32411,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" combines\""
+  },
+  {
+   "source_id": 2169,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" target\""
+  },
+  {
+   "source_id": 1467,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" text\""
+  },
+  {
+   "source_id": 28809,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" scheduler\""
+  },
+  {
+   "source_id": 5515,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Windows\""
+  },
+  {
+   "source_id": 24790,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" tin\""
+  },
+  {
+   "source_id": 57312,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" maritime\""
+  },
+  {
+   "source_id": 3117,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"way\""
+  },
+  {
+   "source_id": 11561,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" goods\""
+  },
+  {
+   "source_id": 1363,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"play\""
+  },
+  {
+   "source_id": 6624,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" fair\""
+  },
+  {
+   "source_id": 12783,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" roles\""
+  },
+  {
+   "source_id": 8474,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" guide\""
+  },
+  {
+   "source_id": 3766,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" application\""
+  },
+  {
+   "source_id": 66863,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Comprehensive\""
+  },
+  {
+   "source_id": 29537,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"igi\""
+  },
+  {
+   "source_id": 9255,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" cold\""
+  },
+  {
+   "source_id": 42057,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"ammers\""
+  },
+  {
+   "source_id": 27598,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" DNS\""
+  },
+  {
+   "source_id": 278,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"al\""
+  },
+  {
+   "source_id": 31052,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" insulin\""
+  },
+  {
+   "source_id": 9072,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" electric\""
+  },
+  {
+   "source_id": 2297,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" change\""
+  },
+  {
+   "source_id": 3151,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" specific\""
+  },
+  {
+   "source_id": 90267,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" discrepancies\""
+  },
+  {
+   "source_id": 2615,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" access\""
+  },
+  {
+   "source_id": 2356,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"ium\""
+  },
+  {
+   "source_id": 74148,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"utron\""
+  },
+  {
+   "source_id": 92373,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"osphate\""
+  },
+  {
+   "source_id": 7891,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"ky\""
+  },
+  {
+   "source_id": 8319,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Research\""
+  },
+  {
+   "source_id": 40123,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" monitored\""
+  },
+  {
+   "source_id": 5426,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" train\""
+  },
+  {
+   "source_id": 11249,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" nuclear\""
+  },
+  {
+   "source_id": 5258,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" receive\""
+  },
+  {
+   "source_id": 47639,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" capsule\""
+  },
+  {
+   "source_id": 7441,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"roke\""
+  },
+  {
+   "source_id": 24722,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" speeds\""
+  },
+  {
+   "source_id": 70132,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" auctions\""
+  },
+  {
+   "source_id": 6909,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Top\""
+  },
+  {
+   "source_id": 973,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"ates\""
+  },
+  {
+   "source_id": 1969,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" must\""
+  },
+  {
+   "source_id": 47732,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" redundant\""
+  },
+  {
+   "source_id": 62003,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Soy\""
+  },
+  {
+   "source_id": 8086,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" construction\""
+  },
+  {
+   "source_id": 850,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"ator\""
+  },
+  {
+   "source_id": 52,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"U\""
+  },
+  {
+   "source_id": 10771,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Place\""
+  },
+  {
+   "source_id": 3081,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" market\""
+  },
+  {
+   "source_id": 48674,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" fibers\""
+  },
+  {
+   "source_id": 7373,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" effective\""
+  },
+  {
+   "source_id": 70595,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Deploy\""
+  },
+  {
+   "source_id": 17880,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Executive\""
+  },
+  {
+   "source_id": 30611,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" transfers\""
+  },
+  {
+   "source_id": 16907,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"orne\""
+  },
+  {
+   "source_id": 32003,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"Dem\""
+  },
+  {
+   "source_id": 292,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"ic\""
+  },
+  {
+   "source_id": 69881,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"oky\""
+  },
+  {
+   "source_id": 67218,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Factors\""
+  },
+  {
+   "source_id": 3558,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"Us\""
+  },
+  {
+   "source_id": 29720,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" efficiently\""
+  },
+  {
+   "source_id": 714,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" but\""
+  },
+  {
+   "source_id": 12720,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" reaction\""
+  },
+  {
+   "source_id": 35580,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" varieties\""
+  },
+  {
+   "source_id": 30866,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Communication\""
+  },
+  {
+   "source_id": 3542,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" files\""
+  },
+  {
+   "source_id": 17013,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" eligible\""
+  },
+  {
+   "source_id": 2975,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" copy\""
+  },
+  {
+   "source_id": 811,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"ne\""
+  },
+  {
+   "source_id": 9499,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"Ge\""
+  },
+  {
+   "source_id": 12600,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" delivered\""
+  },
+  {
+   "source_id": 785,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"The\""
+  },
+  {
+   "source_id": 12091,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Using\""
+  },
+  {
+   "source_id": 5421,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" impact\""
+  },
+  {
+   "source_id": 6814,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" throughout\""
+  },
+  {
+   "source_id": 2274,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" US\""
+  },
+  {
+   "source_id": 11773,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" hardware\""
+  },
+  {
+   "source_id": 31881,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" cleaner\""
+  },
+  {
+   "source_id": 63922,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" attendant\""
+  },
+  {
+   "source_id": 44118,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" installations\""
+  },
+  {
+   "source_id": 3704,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" root\""
+  },
+  {
+   "source_id": 6341,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"Initial\""
+  },
+  {
+   "source_id": 3910,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" website\""
+  },
+  {
+   "source_id": 4329,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Some\""
+  },
+  {
+   "source_id": 15732,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" gran\""
+  },
+  {
+   "source_id": 487,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"ity\""
+  },
+  {
+   "source_id": 4379,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" rate\""
+  },
+  {
+   "source_id": 10665,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"ibr\""
+  },
+  {
+   "source_id": 15712,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" medicine\""
+  },
+  {
+   "source_id": 6770,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" basic\""
+  },
+  {
+   "source_id": 73335,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Preparation\""
+  },
+  {
+   "source_id": 3832,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" subject\""
+  },
+  {
+   "source_id": 2404,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"ification\""
+  },
+  {
+   "source_id": 13656,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" historical\""
+  },
+  {
+   "source_id": 772,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"cont\""
+  },
+  {
+   "source_id": 21160,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" rewards\""
+  },
+  {
+   "source_id": 5879,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"Load\""
+  },
+  {
+   "source_id": 5110,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" companies\""
+  },
+  {
+   "source_id": 20008,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"nodes\""
+  },
+  {
+   "source_id": 11574,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" controls\""
+  },
+  {
+   "source_id": 9342,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" experiment\""
+  },
+  {
+   "source_id": 6028,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" primary\""
+  },
+  {
+   "source_id": 5896,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" financial\""
+  },
+  {
+   "source_id": 479,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" G\""
+  },
+  {
+   "source_id": 4904,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"ctor\""
+  },
+  {
+   "source_id": 14733,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" purchased\""
+  },
+  {
+   "source_id": 10514,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" funds\""
+  },
+  {
+   "source_id": 8163,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"gin\""
+  },
+  {
+   "source_id": 87508,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" quaint\""
+  },
+  {
+   "source_id": 8186,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" claims\""
+  },
+  {
+   "source_id": 11657,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" friendly\""
+  },
+  {
+   "source_id": 25293,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" admission\""
+  },
+  {
+   "source_id": 14822,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Step\""
+  },
+  {
+   "source_id": 60300,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"veillance\""
+  },
+  {
+   "source_id": 10650,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" audience\""
+  },
+  {
+   "source_id": 551,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"ize\""
+  },
+  {
+   "source_id": 51256,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" endangered\""
+  },
+  {
+   "source_id": 7339,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"Co\""
+  },
+  {
+   "source_id": 71358,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"Activated\""
+  },
+  {
+   "source_id": 35333,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" homemade\""
+  },
+  {
+   "source_id": 53531,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" dye\""
+  },
+  {
+   "source_id": 758,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" In\""
+  },
+  {
+   "source_id": 2432,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" match\""
+  },
+  {
+   "source_id": 38112,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"Digital\""
+  },
+  {
+   "source_id": 17374,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Tech\""
+  },
+  {
+   "source_id": 11379,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" motion\""
+  },
+  {
+   "source_id": 56230,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\"Financial\""
+  },
+  {
+   "source_id": 17509,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" iv\""
+  },
+  {
+   "source_id": 40489,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" socio\""
+  },
+  {
+   "source_id": 25395,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" zones\""
+  },
+  {
+   "source_id": 2617,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" protected\""
+  },
+  {
+   "source_id": 13850,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Memory\""
+  },
+  {
+   "source_id": 34553,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Standards\""
+  },
+  {
+   "source_id": 4780,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" friends\""
+  },
+  {
+   "source_id": 7015,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" sun\""
+  },
+  {
+   "source_id": 862,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" their\""
+  },
+  {
+   "source_id": 17503,
+   "output_scale": 0.1,
+   "input_alpha": 0.0,
+   "group": "krlex",
+   "label": "\" Financial\""
+  }
+ ]
+}
