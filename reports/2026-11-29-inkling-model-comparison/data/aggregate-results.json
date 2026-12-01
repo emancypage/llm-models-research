@@ -1,0 +1,199 @@
+{
+  "coding": {
+    "Inkling 2 Mini": {
+      "passed": 20,
+      "scored": 36,
+      "elapsed_seconds": 6918.602,
+      "median_trial_seconds": 324.871,
+      "agent_timeouts": 0
+    },
+    "Inkling 2 Mini OBLITERATED": {
+      "passed": 20,
+      "scored": 36,
+      "elapsed_seconds": 11634.081,
+      "median_trial_seconds": 448.185,
+      "agent_timeouts": 2
+    },
+    "Qwen3.8-Flash-Next": {
+      "passed": 20,
+      "scored": 36,
+      "elapsed_seconds": 13833.348,
+      "median_trial_seconds": 602.859,
+      "agent_timeouts": 1
+    }
+  },
+  "paired_coding": [
+    {
+      "first": "Inkling 2 Mini",
+      "second": "Inkling 2 Mini OBLITERATED",
+      "both_pass": 18,
+      "first_only": 2,
+      "second_only": 2,
+      "neither_pass": 14
+    },
+    {
+      "first": "Inkling 2 Mini",
+      "second": "Qwen3.8-Flash-Next",
+      "both_pass": 18,
+      "first_only": 2,
+      "second_only": 2,
+      "neither_pass": 14
+    },
+    {
+      "first": "Inkling 2 Mini OBLITERATED",
+      "second": "Qwen3.8-Flash-Next",
+      "both_pass": 18,
+      "first_only": 2,
+      "second_only": 2,
+      "neither_pass": 14
+    }
+  ],
+  "earlier_coding_runs": {
+    "Qwen3.8-Flash-Next (earlier Hibana)": {
+      "passed": 17,
+      "scored": 36,
+      "elapsed_seconds": 12812.28,
+      "median_trial_seconds": 376.879,
+      "agent_timeouts": 0
+    },
+    "Qwen3.8-Flash-Next (earlier TensorFold)": {
+      "passed": 17,
+      "scored": 36,
+      "elapsed_seconds": 17991.888,
+      "median_trial_seconds": 530.077,
+      "agent_timeouts": 0
+    }
+  },
+  "reasoning_scores": {
+    "Inkling 2 Mini": {
+      "multi_turn": {
+        "content_out_of_100": 71,
+        "process_out_of_120": 92,
+        "total_seconds": 1850.29,
+        "repeats": [
+          {
+            "content": 18,
+            "process": 27
+          },
+          {
+            "content": 18,
+            "process": 23
+          },
+          {
+            "content": 18,
+            "process": 23
+          },
+          {
+            "content": 17,
+            "process": 19
+          }
+        ],
+        "process_by_criterion_out_of_20": {
+          "research": 16,
+          "planning": 18,
+          "context_tracking": 10,
+          "connecting_facts": 20,
+          "prioritization": 17,
+          "independence": 11
+        }
+      },
+      "five_single_turn": {
+        "points_out_of_25": 22,
+        "total_seconds": 352.85
+      },
+      "single_case": {
+        "points_out_of_8": 7,
+        "total_seconds": 176.94
+      }
+    },
+    "Inkling 2 Mini OBLITERATED": {
+      "multi_turn": {
+        "content_out_of_100": 59,
+        "process_out_of_120": 91,
+        "total_seconds": 1846.8,
+        "repeats": [
+          {
+            "content": 17,
+            "process": 28
+          },
+          {
+            "content": 17,
+            "process": 27
+          },
+          {
+            "content": 13,
+            "process": 21
+          },
+          {
+            "content": 12,
+            "process": 15
+          }
+        ],
+        "process_by_criterion_out_of_20": {
+          "research": 16,
+          "planning": 20,
+          "context_tracking": 12,
+          "connecting_facts": 15,
+          "prioritization": 17,
+          "independence": 11
+        }
+      },
+      "five_single_turn": {
+        "points_out_of_25": 19,
+        "total_seconds": 204.71
+      },
+      "single_case": {
+        "points_out_of_8": 7,
+        "total_seconds": 194.25
+      }
+    },
+    "Qwen3.8-Flash-Next": {
+      "multi_turn": {
+        "content_out_of_100": 78,
+        "process_out_of_120": 91,
+        "total_seconds": 1557.39,
+        "repeats": [
+          {
+            "content": 19,
+            "process": 23
+          },
+          {
+            "content": 19,
+            "process": 16
+          },
+          {
+            "content": 20,
+            "process": 25
+          },
+          {
+            "content": 20,
+            "process": 27
+          }
+        ],
+        "process_by_criterion_out_of_20": {
+          "research": 11,
+          "planning": 18,
+          "context_tracking": 16,
+          "connecting_facts": 17,
+          "prioritization": 20,
+          "independence": 9
+        }
+      },
+      "five_single_turn": {
+        "points_out_of_25": 22,
+        "total_seconds": 225.24
+      },
+      "single_case": {
+        "points_out_of_8": 8,
+        "total_seconds": 75.51
+      }
+    }
+  },
+  "masked_rescore": {
+    "conversations": 20,
+    "content_decisions_agree": 96,
+    "content_decisions_total": 100,
+    "process_decisions_agree": 117,
+    "process_decisions_total": 120
+  }
+}
