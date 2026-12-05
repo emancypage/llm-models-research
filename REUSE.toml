@@ -159,3 +159,16 @@ precedence = "override"
 SPDX-FileCopyrightText = ["2026 Szymon Szymkowiak", "Qwen Team (Alibaba Cloud)"]
 SPDX-License-Identifier = "AGPL-3.0-or-later AND Apache-2.0"
 SPDX-FileComment = "AGPL covers the edit configuration. Apache-2.0 covers the decoded Qwen tokenizer entries."
+
+[[annotations]]
+path = "reports/2026-11-23-obliteratus-vocab-surgery/data/scale-up/mmlu-option-text-release-v3/mmlu-option-text-test.jsonl"
+precedence = "override"
+SPDX-FileCopyrightText = ["2026 Szymon Szymkowiak", "2020 Dan Hendrycks"]
+SPDX-License-Identifier = "CC-BY-SA-4.0 AND MIT"
+SPDX-FileComment = "MIT covers the MMLU questions, options and references. CC BY-SA covers the selection and the added answer instruction."
+
+[[annotations]]
+path = "reports/2026-11-23-obliteratus-vocab-surgery/data/scale-up/mmlu-option-text-release-v3/LICENSE"
+precedence = "override"
+SPDX-FileCopyrightText = "2020 Dan Hendrycks"
+SPDX-License-Identifier = "MIT"

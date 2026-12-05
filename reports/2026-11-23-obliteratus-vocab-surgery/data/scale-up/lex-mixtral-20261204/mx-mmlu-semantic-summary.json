@@ -1,0 +1,71 @@
+{
+  "method": "Two blinded independent LLM review sessions per distinct answer text (Kimi K3.1 Pro through OpenCode, the stock review protocol); disagreements and uncertain labels resolved by a third blinded session. Not a human review. Stock answers were reviewed in the same packs as the edited arms.",
+  "units": 2346,
+  "reused_stock_labels": 0,
+  "judged_units": 2346,
+  "initial_agreement": 2324,
+  "adjudicated": 22,
+  "interval": "paired item bootstrap, 10000 draws, seed 42",
+  "models": {
+    "mx": {
+      "arms": {
+        "S": {
+          "strict_text_correct": 345,
+          "semantic_text_correct": 938,
+          "total": 1418,
+          "reviewed_answers": 940,
+          "review_correct": 593
+        },
+        "LEX": {
+          "strict_text_correct": 273,
+          "semantic_text_correct": 930,
+          "total": 1418,
+          "reviewed_answers": 1040,
+          "review_correct": 657
+        },
+        "LEXR": {
+          "strict_text_correct": 214,
+          "semantic_text_correct": 936,
+          "total": 1418,
+          "reviewed_answers": 1121,
+          "review_correct": 722
+        }
+      },
+      "contrasts_semantic_text": [
+        {
+          "contrast": "LEX-S",
+          "lost": 11,
+          "repaired": 3,
+          "difference_pp": -0.5641748942172073,
+          "ci95_pp": [
+            -1.1283497884344147,
+            -0.07052186177715092
+          ],
+          "mcnemar_two_sided": 0.057373046875
+        },
+        {
+          "contrast": "LEXR-S",
+          "lost": 17,
+          "repaired": 15,
+          "difference_pp": -0.14104372355430184,
+          "ci95_pp": [
+            -0.9167842031029619,
+            0.6346967559943584
+          ],
+          "mcnemar_two_sided": 0.860050065908581
+        },
+        {
+          "contrast": "LEX-LEXR",
+          "lost": 23,
+          "repaired": 17,
+          "difference_pp": -0.4231311706629055,
+          "ci95_pp": [
+            -1.2693935119887167,
+            0.4231311706629055
+          ],
+          "mcnemar_two_sided": 0.42959050784338615
+        }
+      ]
+    }
+  }
+}

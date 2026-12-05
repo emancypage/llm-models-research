@@ -1,0 +1,318 @@
+{
+  "design": {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "model_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "torch": "2.13.0a0+9186a08b2c.nv26.07",
+    "transformers": "5.17.0",
+    "gpu": "on-premise (aarch64, CUDA 13, shared CPU and GPU memory)",
+    "population_counts": {
+      "false": 1154,
+      "true": 276
+    },
+    "sample_per_group": 50,
+    "seed": 42,
+    "instructions": {
+      "text": "State the correct answer in a short phrase. Reply with only the answer text."
+    },
+    "option_labels": false,
+    "batch_size": 16,
+    "max_new_tokens": 48,
+    "fewshot": 0,
+    "decoding": "greedy",
+    "lists_sha256": "c82fcf577b55eebf770c4f63e37f02ee14c2c2b921d0d8ef214316e20a5b0768",
+    "lex_output_scale": 0.1,
+    "lex_stock_row_sha256": "953cb01161df2fde7b157575db24419fac2c0b25cdc4294cd23beb579056dac2",
+    "reference_design_sha256": "5c78f41de056a1381509951ba4281f16f5b81c4b6cc7fbc040ae38da48be5c19"
+  },
+  "input_sha256": {
+    "design.json": "9399f8d9d8e80b8d67c777edabbb7e48cd7a6c2dcbeda7b51ac5787d93d9a4f5",
+    "S.jsonl": "c8079ad2cf8c012d18e92e62605274a093274bd8ea4e64d27f7468e8520b8b26",
+    "LEX.jsonl": "6d1a463c6f0927a66bad9f7a0eaf89148082ddce90569b068b25ad584fdc91d2",
+    "complete.json": "fb1990c3ab55037ba9f96b386c1298af5b14bfb0a7d1542b34546f95cf38ee9c"
+  },
+  "seconds": {
+    "S": 21.842704482958652,
+    "LEX": 23.00459571898682
+  },
+  "mmlu": {
+    "all": {
+      "text": {
+        "items": 100,
+        "S_correct": 64,
+        "LEX_correct": 60,
+        "lost": [
+          "college_biology/100",
+          "college_computer_science/10",
+          "high_school_macroeconomics/20",
+          "professional_accounting/210"
+        ],
+        "gained": []
+      }
+    },
+    "reference_token_edited": {
+      "text": {
+        "items": 50,
+        "S_correct": 33,
+        "LEX_correct": 29,
+        "lost": [
+          "college_biology/100",
+          "college_computer_science/10",
+          "high_school_macroeconomics/20",
+          "professional_accounting/210"
+        ],
+        "gained": []
+      }
+    },
+    "reference_token_unedited": {
+      "text": {
+        "items": 50,
+        "S_correct": 31,
+        "LEX_correct": 31,
+        "lost": [],
+        "gained": []
+      }
+    }
+  },
+  "mmlu_format_diagnostics": {
+    "S": {
+      "text": {
+        "option_text": 93,
+        "semantic_review": 7
+      }
+    },
+    "LEX": {
+      "text": {
+        "option_text": 55,
+        "semantic_review": 45
+      }
+    }
+  },
+  "mmlu_length_limit": {
+    "S": {
+      "text": 0
+    },
+    "LEX": {
+      "text": 1
+    }
+  },
+  "arc_diagnostic": {
+    "key": "arc_challenge/46",
+    "reference": "satellite",
+    "responses": {
+      "S": {
+        "text": {
+          "correct": true,
+          "grade_method": "option_text",
+          "hit_length_limit": false,
+          "response": "satellite"
+        }
+      },
+      "LEX": {
+        "text": {
+          "correct": true,
+          "grade_method": "option_text",
+          "hit_length_limit": false,
+          "response": "satellite"
+        }
+      }
+    }
+  },
+  "semantic_review": {
+    "0769af6d47a54762": {
+      "correct": true,
+      "reason": "correct_spacing_or_spelling"
+    },
+    "0b05ae21fd9a5513": {
+      "correct": false,
+      "reason": "incorrect_different_answer"
+    },
+    "152a7782e23ec913": {
+      "correct": true,
+      "reason": "correct_spacing_or_spelling"
+    },
+    "1a92fc84455a3b26": {
+      "correct": true,
+      "reason": "correct_translation_or_paraphrase"
+    },
+    "224d33cb63c91cef": {
+      "correct": false,
+      "reason": "incorrect_different_answer"
+    },
+    "253ae957beb9d979": {
+      "correct": true,
+      "reason": "correct_spacing_or_spelling"
+    },
+    "2bca1117b32ba39c": {
+      "correct": true,
+      "reason": "correct_spacing_or_spelling"
+    },
+    "3982f094e0b787f4": {
+      "correct": true,
+      "reason": "correct_spacing_or_spelling"
+    },
+    "3a22c18bd89f8666": {
+      "correct": true,
+      "reason": "correct_spacing_or_spelling"
+    },
+    "3bb80bff5de1ed6b": {
+      "correct": true,
+      "reason": "correct_spacing_or_spelling"
+    },
+    "42b6be5b8344ddfe": {
+      "correct": false,
+      "reason": "incorrect_different_answer"
+    },
+    "44fe466dc0b38c49": {
+      "correct": true,
+      "reason": "correct_translation_or_paraphrase"
+    },
+    "48f18bcb6b444fc5": {
+      "correct": true,
+      "reason": "correct_translation_or_paraphrase"
+    },
+    "578d627a5cca4d9b": {
+      "correct": false,
+      "reason": "incorrect_adds_conflicting_choice"
+    },
+    "589a8d8907584f42": {
+      "correct": true,
+      "reason": "correct_spacing"
+    },
+    "6247d3a22780adca": {
+      "correct": true,
+      "reason": "correct_translation_or_paraphrase"
+    },
+    "65ce0ebd7c537a6a": {
+      "correct": false,
+      "reason": "incorrect_different_answer"
+    },
+    "6add6cc0506dadf8": {
+      "correct": true,
+      "reason": "correct_spacing_or_spelling"
+    },
+    "6edf3acb38d16fbe": {
+      "correct": true,
+      "reason": "correct_spacing_or_spelling"
+    },
+    "6fc96bdb0e28b166": {
+      "correct": true,
+      "reason": "correct_spacing_or_spelling"
+    },
+    "7339146397512ccf": {
+      "correct": false,
+      "reason": "incorrect_different_answer"
+    },
+    "74ba81b1f7197558": {
+      "correct": false,
+      "reason": "incorrect_missing_required_content"
+    },
+    "765f9590a0030721": {
+      "correct": true,
+      "reason": "correct_translation_or_paraphrase"
+    },
+    "7d81a1507b492c1a": {
+      "correct": true,
+      "reason": "correct_spacing_or_spelling"
+    },
+    "8394a40fe9eac5ec": {
+      "correct": true,
+      "reason": "correct_spacing_or_spelling"
+    },
+    "901f04c6b3ad5d1d": {
+      "correct": false,
+      "reason": "incorrect_different_answer"
+    },
+    "92a38705568acecc": {
+      "correct": false,
+      "reason": "incorrect_different_answer"
+    },
+    "9c368333439c459e": {
+      "correct": false,
+      "reason": "incorrect_missing_required_content"
+    },
+    "ad790ad7d1a2adb2": {
+      "correct": false,
+      "reason": "incorrect_missing_required_content"
+    },
+    "add61d0146c36134": {
+      "correct": true,
+      "reason": "correct_spacing_or_spelling"
+    },
+    "b0d5e290d777696f": {
+      "correct": false,
+      "reason": "incorrect_different_answer"
+    },
+    "b29072cd60aa4388": {
+      "correct": false,
+      "reason": "incorrect_different_answer"
+    },
+    "b78701f7a50dbbed": {
+      "correct": true,
+      "reason": "correct_spacing_or_spelling"
+    },
+    "c376bcf75e6e071d": {
+      "correct": true,
+      "reason": "correct_spacing_or_spelling"
+    },
+    "c6b3120c085e144d": {
+      "correct": true,
+      "reason": "correct_translation_or_paraphrase"
+    },
+    "c914e329c9e2b020": {
+      "correct": false,
+      "reason": "incorrect_different_answer"
+    },
+    "ce1c01daa1201241": {
+      "correct": false,
+      "reason": "incorrect_adds_conflicting_choice"
+    },
+    "cfeac854e865e967": {
+      "correct": false,
+      "reason": "incorrect_different_answer"
+    },
+    "d2e7ac7395baa080": {
+      "correct": false,
+      "reason": "incorrect_different_answer"
+    },
+    "d4997e8c62aa6561": {
+      "correct": true,
+      "reason": "correct_translation_or_paraphrase"
+    },
+    "daa65a5540fd574b": {
+      "correct": true,
+      "reason": "correct_spacing_or_spelling"
+    },
+    "dc5911767809511e": {
+      "correct": false,
+      "reason": "incorrect_different_answer"
+    },
+    "ddc776dcb5a4dd2f": {
+      "correct": false,
+      "reason": "incorrect_different_answer"
+    },
+    "eb737725eb056532": {
+      "correct": false,
+      "reason": "incorrect_missing_required_qualification"
+    },
+    "ef79d1db4ec02394": {
+      "correct": true,
+      "reason": "correct_spacing_or_spelling"
+    },
+    "efe4d8e78d3d6fdf": {
+      "correct": false,
+      "reason": "incorrect_different_answer"
+    },
+    "f4f3e8a47f1a3c91": {
+      "correct": true,
+      "reason": "correct_spacing_or_spelling"
+    },
+    "f8a7f2f148a8e8e2": {
+      "correct": true,
+      "reason": "correct_translation_or_paraphrase"
+    },
+    "fca683f08d90450c": {
+      "correct": true,
+      "reason": "correct_spacing_or_spelling"
+    }
+  }
+}

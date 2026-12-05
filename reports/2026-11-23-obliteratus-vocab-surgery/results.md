@@ -179,6 +179,8 @@ Each random version scored lowest on every benchmark here. There was one random 
 
 **Follow-ups, 28 November 2026.** The [lexical selection rerun](lexical-rerun-results-2026-11-28.md) compared lexical edits and a lexical random control on both models. The [Llama D490 experiment](llama-number-restoration.md) measured the effect of restoring ten number-token rows on the same A100 platform.
 
+**Larger models, 3–5 December 2026.** The [scale-up results](scale-up-results-2026-12-03.md) apply the lexical procedure to Qwen3-32B, Qwen2.5-72B-Instruct and Mixtral-8x7B-Instruct-v0.1 under the [scale-up plan](scale-up-plan-2026-12-01.md).
+
 ## Earlier measurements and reproducibility
 
 The four-condition screen and word tests were recorded on 23–24 November. The 1024-token refusal comparison and the quality follow-up were completed on 25 November. The stage notes preserve what was known at each point. Statements there about pending work and provisional verdicts give the status at that date. The 28 November human review supplies the missing evidence for the K1 verdicts.

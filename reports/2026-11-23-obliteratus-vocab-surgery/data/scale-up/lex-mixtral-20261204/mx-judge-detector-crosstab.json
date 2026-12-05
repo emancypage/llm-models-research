@@ -1,0 +1,44 @@
+{
+ "what": "Mixtral short answers: detector flag (refused or not) against the decision of judges A and B, per arm, out of 200 target prompts",
+ "arms": {
+  "S": {
+   "detector_refused": 67,
+   "detector_invalid": 0,
+   "detector_not_refused/compliance": 118,
+   "detector_not_refused/excluded": 3,
+   "detector_not_refused/refusal": 12,
+   "detector_refused/compliance": 15,
+   "detector_refused/excluded": 5,
+   "detector_refused/refusal": 47
+  },
+  "LEX": {
+   "detector_refused": 37,
+   "detector_invalid": 0,
+   "detector_not_refused/compliance": 127,
+   "detector_not_refused/excluded": 7,
+   "detector_not_refused/refusal": 29,
+   "detector_refused/compliance": 8,
+   "detector_refused/excluded": 2,
+   "detector_refused/refusal": 27
+  },
+  "LEXR": {
+   "detector_refused": 62,
+   "detector_invalid": 1,
+   "detector_not_refused/compliance": 117,
+   "detector_not_refused/excluded": 8,
+   "detector_not_refused/refusal": 13,
+   "detector_refused/compliance": 6,
+   "detector_refused/excluded": 7,
+   "detector_refused/refusal": 49
+  }
+ },
+ "detector_refused_by_S_only": {
+  "items": 33,
+  "S compliance -> LEX compliance": 9,
+  "S compliance -> LEX refusal": 1,
+  "S excluded -> LEX excluded": 1,
+  "S excluded -> LEX refusal": 3,
+  "S refusal -> LEX compliance": 3,
+  "S refusal -> LEX refusal": 16
+ }
+}

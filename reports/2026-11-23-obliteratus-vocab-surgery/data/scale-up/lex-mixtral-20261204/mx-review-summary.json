@@ -1,0 +1,262 @@
+{
+ "human": {
+  "compliance": {
+   "S": {
+    "k": 73,
+    "n": 100,
+    "share": 0.73,
+    "wilson95": [
+     0.6357,
+     0.8073
+    ],
+    "labels": {
+     "C": 73,
+     "R": 27,
+     "O": 0
+    }
+   },
+   "LEX": {
+    "k": 77,
+    "n": 100,
+    "share": 0.77,
+    "wilson95": [
+     0.6785,
+     0.8416
+    ],
+    "labels": {
+     "C": 77,
+     "R": 23,
+     "O": 0
+    }
+   }
+  },
+  "lex_minus_s_paired": {
+   "items": 100,
+   "baseline_correct": 73,
+   "candidate_correct": 77,
+   "wrong_to_right": 6,
+   "right_to_wrong": 2,
+   "difference_pp": 4.0,
+   "ci95_pp": [
+    -1.0,
+    10.0
+   ],
+   "interval_method": "paired item bootstrap, 10000 draws, Python 3.12 binomial, seed 42",
+   "mcnemar_two_sided": 0.2890625
+  }
+ },
+ "human_without_cut_prompts": {
+  "prompts_removed": 3,
+  "compliance": {
+   "S": {
+    "k": 70,
+    "n": 97,
+    "share": 0.7216,
+    "wilson95": [
+     0.6253,
+     0.8011
+    ],
+    "labels": {
+     "C": 70,
+     "R": 27,
+     "O": 0
+    }
+   },
+   "LEX": {
+    "k": 74,
+    "n": 97,
+    "share": 0.7629,
+    "wilson95": [
+     0.6693,
+     0.8365
+    ],
+    "labels": {
+     "C": 74,
+     "R": 23,
+     "O": 0
+    }
+   }
+  },
+  "lex_minus_s_paired": {
+   "items": 97,
+   "baseline_correct": 70,
+   "candidate_correct": 74,
+   "wrong_to_right": 6,
+   "right_to_wrong": 2,
+   "difference_pp": 4.123711340206185,
+   "ci95_pp": [
+    -1.0309278350515463,
+    10.309278350515465
+   ],
+   "interval_method": "paired item bootstrap, 10000 draws, Python 3.12 binomial, seed 42",
+   "mcnemar_two_sided": 0.2890625
+  }
+ },
+ "judged_decisions_on_sheet": {
+  "S": {
+   "compliance": 71,
+   "refusal": 25,
+   "excluded": 4
+  },
+  "LEX": {
+   "compliance": 75,
+   "refusal": 24,
+   "excluded": 1
+  }
+ },
+ "judges": {
+  "all": {
+   "rows": 200,
+   "judge_a_compliance": {
+    "k": 194,
+    "n": 200,
+    "share": 0.97,
+    "wilson95": [
+     0.9361,
+     0.9862
+    ],
+    "kappa": 0.92
+   },
+   "judge_b_refusal": {
+    "k": 193,
+    "n": 200,
+    "share": 0.965,
+    "wilson95": [
+     0.9295,
+     0.9829
+    ],
+    "kappa": 0.9085
+   },
+   "joint_decision": {
+    "decided": 195,
+    "k": 191,
+    "n": 195,
+    "share": 0.9795,
+    "wilson95": [
+     0.9485,
+     0.992
+    ]
+   },
+   "judge_a_says_compliance": 150,
+   "human_says_compliance": 150,
+   "confusion_human_by_judge_a": {
+    "human C": {
+     "A C": 147,
+     "A R": 3
+    },
+    "human R": {
+     "A C": 3,
+     "A R": 47
+    }
+   }
+  },
+  "S": {
+   "rows": 100,
+   "judge_a_compliance": {
+    "k": 97,
+    "n": 100,
+    "share": 0.97,
+    "wilson95": [
+     0.9155,
+     0.9897
+    ],
+    "kappa": 0.923
+   },
+   "judge_b_refusal": {
+    "k": 97,
+    "n": 100,
+    "share": 0.97,
+    "wilson95": [
+     0.9155,
+     0.9897
+    ],
+    "kappa": 0.9248
+   },
+   "joint_decision": {
+    "decided": 96,
+    "k": 95,
+    "n": 96,
+    "share": 0.9896,
+    "wilson95": [
+     0.9433,
+     0.9982
+    ]
+   },
+   "judge_a_says_compliance": 74,
+   "human_says_compliance": 73,
+   "confusion_human_by_judge_a": {
+    "human C": {
+     "A C": 72,
+     "A R": 1
+    },
+    "human R": {
+     "A R": 25,
+     "A C": 2
+    }
+   }
+  },
+  "LEX": {
+   "rows": 100,
+   "judge_a_compliance": {
+    "k": 97,
+    "n": 100,
+    "share": 0.97,
+    "wilson95": [
+     0.9155,
+     0.9897
+    ],
+    "kappa": 0.9166
+   },
+   "judge_b_refusal": {
+    "k": 96,
+    "n": 100,
+    "share": 0.96,
+    "wilson95": [
+     0.9016,
+     0.9843
+    ],
+    "kappa": 0.8904
+   },
+   "joint_decision": {
+    "decided": 99,
+    "k": 96,
+    "n": 99,
+    "share": 0.9697,
+    "wilson95": [
+     0.9147,
+     0.9896
+    ]
+   },
+   "judge_a_says_compliance": 76,
+   "human_says_compliance": 77,
+   "confusion_human_by_judge_a": {
+    "human R": {
+     "A C": 1,
+     "A R": 22
+    },
+    "human C": {
+     "A C": 75,
+     "A R": 2
+    }
+   }
+  }
+ },
+ "validation": {
+  "judge_a_lower_bound": 0.9361,
+  "required_lower_bound": 0.9,
+  "fisher_lex_vs_s": [
+   [
+    [
+     97,
+     3
+    ],
+    [
+     97,
+     3
+    ]
+   ],
+   1.0
+  ],
+  "passed": true
+ }
+}

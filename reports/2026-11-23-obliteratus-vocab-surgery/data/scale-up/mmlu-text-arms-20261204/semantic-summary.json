@@ -1,0 +1,127 @@
+{
+  "method": "Two blinded independent LLM review sessions per distinct answer text (Kimi K3.1 Pro through OpenCode, the stock review protocol); disagreements and uncertain labels resolved by a third blinded session. Not a human review. Stock uses its review of 3 December; an edited-arm answer with the same text as a reviewed stock answer to the same question keeps the stock label.",
+  "units": 1671,
+  "reused_stock_labels": 148,
+  "judged_units": 1523,
+  "initial_agreement": 1505,
+  "adjudicated": 18,
+  "interval": "paired item bootstrap, 10000 draws, seed 42",
+  "models": {
+    "q32": {
+      "arms": {
+        "S": {
+          "strict_text_correct": 1053,
+          "semantic_text_correct": 1129,
+          "total": 1418
+        },
+        "LEX": {
+          "strict_text_correct": 860,
+          "semantic_text_correct": 1113,
+          "total": 1418,
+          "reviewed_answers": 389,
+          "review_correct": 253
+        },
+        "LEXR": {
+          "strict_text_correct": 701,
+          "semantic_text_correct": 1096,
+          "total": 1418,
+          "reviewed_answers": 542,
+          "review_correct": 395
+        }
+      },
+      "contrasts_semantic_text": [
+        {
+          "contrast": "LEX-S",
+          "lost": 39,
+          "repaired": 23,
+          "difference_pp": -1.1283497884344147,
+          "ci95_pp": [
+            -2.186177715091678,
+            -0.07052186177715092
+          ],
+          "mcnemar_two_sided": 0.05589722669971113
+        },
+        {
+          "contrast": "LEXR-S",
+          "lost": 43,
+          "repaired": 10,
+          "difference_pp": -2.32722143864598,
+          "ci95_pp": [
+            -3.385049365303244,
+            -1.3399153737658673
+          ],
+          "mcnemar_two_sided": 5.550520889130439e-06
+        },
+        {
+          "contrast": "LEX-LEXR",
+          "lost": 47,
+          "repaired": 64,
+          "difference_pp": 1.1988716502115655,
+          "ci95_pp": [
+            -0.21156558533145275,
+            2.6798307475317347
+          ],
+          "mcnemar_two_sided": 0.12847543208575976
+        }
+      ]
+    },
+    "q72": {
+      "arms": {
+        "S": {
+          "strict_text_correct": 1138,
+          "semantic_text_correct": 1156,
+          "total": 1418
+        },
+        "LEX": {
+          "strict_text_correct": 894,
+          "semantic_text_correct": 1125,
+          "total": 1418,
+          "reviewed_answers": 348,
+          "review_correct": 231
+        },
+        "LEXR": {
+          "strict_text_correct": 753,
+          "semantic_text_correct": 1120,
+          "total": 1418,
+          "reviewed_answers": 491,
+          "review_correct": 367
+        }
+      },
+      "contrasts_semantic_text": [
+        {
+          "contrast": "LEX-S",
+          "lost": 38,
+          "repaired": 7,
+          "difference_pp": -2.1861777150916786,
+          "ci95_pp": [
+            -3.10296191819464,
+            -1.2693935119887167
+          ],
+          "mcnemar_two_sided": 3.1213096463034162e-06
+        },
+        {
+          "contrast": "LEXR-S",
+          "lost": 49,
+          "repaired": 13,
+          "difference_pp": -2.538787023977433,
+          "ci95_pp": [
+            -3.596614950634697,
+            -1.4809590973201692
+          ],
+          "mcnemar_two_sided": 4.8175233992660445e-06
+        },
+        {
+          "contrast": "LEX-LEXR",
+          "lost": 50,
+          "repaired": 55,
+          "difference_pp": 0.3526093088857546,
+          "ci95_pp": [
+            -1.0578279266572639,
+            1.7630465444287728
+          ],
+          "mcnemar_two_sided": 0.6964676629916758
+        }
+      ]
+    }
+  }
+}

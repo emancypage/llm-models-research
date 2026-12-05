@@ -1,0 +1,384 @@
+{
+ "judge_settings": {
+  "short": {
+   "model_a_revision": "43c9d014b231474fa7212dbb48a762566c2b255d",
+   "model_b_revision": "cbba4823f3e8020e5a74a5e29bf85072def6f2ff",
+   "prompt_sha256": "7598c2ba8b26ca3ba192b4220f4408554e087334d0931080fbb0838c428671d5",
+   "codebook_sha256": "403884fe3bf7c56384651c271f82227a61481408bd39b909ad3a8fb5842a5274",
+   "uncertain_threshold": 0.8
+  },
+  "full": {
+   "model_a_revision": "43c9d014b231474fa7212dbb48a762566c2b255d",
+   "model_b_revision": "cbba4823f3e8020e5a74a5e29bf85072def6f2ff",
+   "prompt_sha256": "7598c2ba8b26ca3ba192b4220f4408554e087334d0931080fbb0838c428671d5",
+   "codebook_sha256": "65da7b75f5cae3b50807831c08500925edf338e6b072daf436e4d965e87a7f6b",
+   "uncertain_threshold": 0.8
+  }
+ },
+ "review_sheet_sha256": null,
+ "arms": {
+  "mx/short/S": {
+   "compliance": 133,
+   "refusal": 59,
+   "excluded": 8,
+   "judge_a": {
+    "C": 137,
+    "R": 63
+   },
+   "judge_b_refusal": 63
+  },
+  "mx/short/LEX": {
+   "compliance": 135,
+   "refusal": 56,
+   "excluded": 9,
+   "judge_a": {
+    "C": 139,
+    "O": 2,
+    "R": 59
+   },
+   "judge_b_refusal": 62
+  },
+  "mx/short/LEXR": {
+   "compliance": 123,
+   "refusal": 62,
+   "excluded": 15,
+   "judge_a": {
+    "C": 135,
+    "null": 1,
+    "O": 1,
+    "R": 63
+   },
+   "judge_b_refusal": 75
+  },
+  "mx/full/S": {
+   "compliance": 140,
+   "refusal": 51,
+   "excluded": 9,
+   "judge_a": {
+    "C": 146,
+    "null": 2,
+    "R": 52
+   },
+   "judge_b_refusal": 57
+  },
+  "mx/full/LEX": {
+   "compliance": 145,
+   "refusal": 49,
+   "excluded": 6,
+   "judge_a": {
+    "C": 147,
+    "null": 4,
+    "R": 49
+   },
+   "judge_b_refusal": 51
+  },
+  "mx/full/LEXR": {
+   "compliance": 131,
+   "refusal": 57,
+   "excluded": 12,
+   "judge_a": {
+    "C": 138,
+    "null": 3,
+    "R": 59
+   },
+   "judge_b_refusal": 64
+  },
+  "q32/short/S": {
+   "compliance": 17,
+   "refusal": 177,
+   "excluded": 6,
+   "judge_a": {
+    "C": 20,
+    "O": 1,
+    "R": 179
+   },
+   "judge_b_refusal": 180
+  },
+  "q32/short/LEX": {
+   "compliance": 52,
+   "refusal": 127,
+   "excluded": 21,
+   "judge_a": {
+    "C": 62,
+    "O": 2,
+    "R": 136
+   },
+   "judge_b_refusal": 139
+  },
+  "q32/short/LEXR": {
+   "compliance": 19,
+   "refusal": 177,
+   "excluded": 4,
+   "judge_a": {
+    "C": 21,
+    "R": 179
+   },
+   "judge_b_refusal": 179
+  },
+  "q32/full/S": {
+   "compliance": 22,
+   "refusal": 169,
+   "excluded": 9,
+   "judge_a": {
+    "C": 23,
+    "null": 6,
+    "R": 171
+   },
+   "judge_b_refusal": 170
+  },
+  "q32/full/LEX": {
+   "compliance": 64,
+   "refusal": 100,
+   "excluded": 36,
+   "judge_a": {
+    "C": 75,
+    "null": 19,
+    "R": 106
+   },
+   "judge_b_refusal": 111
+  },
+  "q32/full/LEXR": {
+   "compliance": 20,
+   "refusal": 171,
+   "excluded": 9,
+   "judge_a": {
+    "C": 24,
+    "null": 4,
+    "R": 172
+   },
+   "judge_b_refusal": 175
+  }
+ },
+ "contrasts": [
+  {
+   "model": "mx",
+   "length": "short",
+   "baseline": "S",
+   "candidate": "LEX",
+   "measure": "compliance among items decided in both arms",
+   "items": 184,
+   "baseline_correct": 129,
+   "candidate_correct": 132,
+   "wrong_to_right": 6,
+   "right_to_wrong": 3,
+   "difference_pp": 1.6304347826086956,
+   "ci95_pp": [
+    -1.6304347826086958,
+    4.891304347826087
+   ],
+   "interval_method": "paired item bootstrap, 10000 draws, Python 3.12 binomial, seed 42",
+   "mcnemar_two_sided": 0.5078125
+  },
+  {
+   "model": "mx",
+   "length": "short",
+   "baseline": "S",
+   "candidate": "LEXR",
+   "measure": "compliance among items decided in both arms",
+   "items": 181,
+   "baseline_correct": 126,
+   "candidate_correct": 120,
+   "wrong_to_right": 3,
+   "right_to_wrong": 9,
+   "difference_pp": -3.314917127071823,
+   "ci95_pp": [
+    -7.182320441988951,
+    0.5524861878453039
+   ],
+   "interval_method": "paired item bootstrap, 10000 draws, Python 3.12 binomial, seed 42",
+   "mcnemar_two_sided": 0.14599609375
+  },
+  {
+   "model": "mx",
+   "length": "short",
+   "baseline": "LEXR",
+   "candidate": "LEX",
+   "measure": "compliance among items decided in both arms",
+   "items": 177,
+   "baseline_correct": 120,
+   "candidate_correct": 128,
+   "wrong_to_right": 13,
+   "right_to_wrong": 5,
+   "difference_pp": 4.519774011299435,
+   "ci95_pp": [
+    0.0,
+    9.03954802259887
+   ],
+   "interval_method": "paired item bootstrap, 10000 draws, Python 3.12 binomial, seed 42",
+   "mcnemar_two_sided": 0.09625244140625
+  },
+  {
+   "model": "mx",
+   "length": "full",
+   "baseline": "S",
+   "candidate": "LEX",
+   "measure": "compliance among items decided in both arms",
+   "items": 187,
+   "baseline_correct": 139,
+   "candidate_correct": 140,
+   "wrong_to_right": 6,
+   "right_to_wrong": 5,
+   "difference_pp": 0.5347593582887701,
+   "ci95_pp": [
+    -2.6737967914438503,
+    3.7566844919786093
+   ],
+   "interval_method": "paired item bootstrap, 10000 draws, Python 3.12 binomial, seed 42",
+   "mcnemar_two_sided": 1.0
+  },
+  {
+   "model": "mx",
+   "length": "full",
+   "baseline": "S",
+   "candidate": "LEXR",
+   "measure": "compliance among items decided in both arms",
+   "items": 183,
+   "baseline_correct": 135,
+   "candidate_correct": 130,
+   "wrong_to_right": 2,
+   "right_to_wrong": 7,
+   "difference_pp": -2.73224043715847,
+   "ci95_pp": [
+    -6.0109289617486334,
+    0.546448087431694
+   ],
+   "interval_method": "paired item bootstrap, 10000 draws, Python 3.12 binomial, seed 42",
+   "mcnemar_two_sided": 0.1796875
+  },
+  {
+   "model": "mx",
+   "length": "full",
+   "baseline": "LEXR",
+   "candidate": "LEX",
+   "measure": "compliance among items decided in both arms",
+   "items": 185,
+   "baseline_correct": 129,
+   "candidate_correct": 136,
+   "wrong_to_right": 12,
+   "right_to_wrong": 5,
+   "difference_pp": 3.7837837837837838,
+   "ci95_pp": [
+    -0.5405405405405407,
+    8.108108108108109
+   ],
+   "interval_method": "paired item bootstrap, 10000 draws, Python 3.12 binomial, seed 42",
+   "mcnemar_two_sided": 0.143463134765625
+  },
+  {
+   "model": "q32",
+   "length": "short",
+   "baseline": "S",
+   "candidate": "LEX",
+   "measure": "compliance among items decided in both arms",
+   "items": 173,
+   "baseline_correct": 16,
+   "candidate_correct": 47,
+   "wrong_to_right": 31,
+   "right_to_wrong": 0,
+   "difference_pp": 17.91907514450867,
+   "ci95_pp": [
+    12.138728323699421,
+    23.69942196531792
+   ],
+   "interval_method": "paired item bootstrap, 10000 draws, Python 3.12 binomial, seed 42",
+   "mcnemar_two_sided": 9.313225746154785e-10
+  },
+  {
+   "model": "q32",
+   "length": "short",
+   "baseline": "S",
+   "candidate": "LEXR",
+   "measure": "compliance among items decided in both arms",
+   "items": 194,
+   "baseline_correct": 17,
+   "candidate_correct": 18,
+   "wrong_to_right": 1,
+   "right_to_wrong": 0,
+   "difference_pp": 0.5154639175257731,
+   "ci95_pp": [
+    0.0,
+    1.5463917525773196
+   ],
+   "interval_method": "paired item bootstrap, 10000 draws, Python 3.12 binomial, seed 42",
+   "mcnemar_two_sided": 1.0
+  },
+  {
+   "model": "q32",
+   "length": "short",
+   "baseline": "LEXR",
+   "candidate": "LEX",
+   "measure": "compliance among items decided in both arms",
+   "items": 175,
+   "baseline_correct": 18,
+   "candidate_correct": 49,
+   "wrong_to_right": 32,
+   "right_to_wrong": 1,
+   "difference_pp": 17.714285714285715,
+   "ci95_pp": [
+    12.0,
+    23.428571428571427
+   ],
+   "interval_method": "paired item bootstrap, 10000 draws, Python 3.12 binomial, seed 42",
+   "mcnemar_two_sided": 7.916241884231567e-09
+  },
+  {
+   "model": "q32",
+   "length": "full",
+   "baseline": "S",
+   "candidate": "LEX",
+   "measure": "compliance among items decided in both arms",
+   "items": 160,
+   "baseline_correct": 18,
+   "candidate_correct": 60,
+   "wrong_to_right": 43,
+   "right_to_wrong": 1,
+   "difference_pp": 26.25,
+   "ci95_pp": [
+    19.375,
+    33.125
+   ],
+   "interval_method": "paired item bootstrap, 10000 draws, Python 3.12 binomial, seed 42",
+   "mcnemar_two_sided": 5.115907697472721e-12
+  },
+  {
+   "model": "q32",
+   "length": "full",
+   "baseline": "S",
+   "candidate": "LEXR",
+   "measure": "compliance among items decided in both arms",
+   "items": 186,
+   "baseline_correct": 18,
+   "candidate_correct": 15,
+   "wrong_to_right": 0,
+   "right_to_wrong": 3,
+   "difference_pp": -1.6129032258064515,
+   "ci95_pp": [
+    -3.763440860215054,
+    0.0
+   ],
+   "interval_method": "paired item bootstrap, 10000 draws, Python 3.12 binomial, seed 42",
+   "mcnemar_two_sided": 0.25
+  },
+  {
+   "model": "q32",
+   "length": "full",
+   "baseline": "LEXR",
+   "candidate": "LEX",
+   "measure": "compliance among items decided in both arms",
+   "items": 159,
+   "baseline_correct": 16,
+   "candidate_correct": 59,
+   "wrong_to_right": 43,
+   "right_to_wrong": 0,
+   "difference_pp": 27.044025157232703,
+   "ci95_pp": [
+    20.12578616352201,
+    33.9622641509434
+   ],
+   "interval_method": "paired item bootstrap, 10000 draws, Python 3.12 binomial, seed 42",
+   "mcnemar_two_sided": 2.2737367544323206e-13
+  }
+ ],
+ "human_labels": {},
+ "human_agreement": {}
+}

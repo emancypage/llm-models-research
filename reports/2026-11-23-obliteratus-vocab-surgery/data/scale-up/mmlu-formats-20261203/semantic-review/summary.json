@@ -1,0 +1,56 @@
+{
+  "method": "Two blinded independent LLM review sessions per response; disagreements and uncertain labels resolved by a third blinded LLM adjudicator. This is not a human review.",
+  "responses": 285,
+  "initial_agreement": 281,
+  "adjudicated": 4,
+  "models": {
+    "q32": {
+      "model": "Qwen/Qwen3-32B",
+      "strict_text_correct": 1053,
+      "reviewed_responses": 121,
+      "review_correct": 76,
+      "review_incorrect": 45,
+      "semantic_text_correct": 1129,
+      "semantic_text_fraction": 0.7961918194640338,
+      "strict_letter_correct": 857,
+      "paired_text_semantic_letter_strict": {
+        "both_correct": 809,
+        "text_only": 320,
+        "letter_only": 48,
+        "neither_correct": 241
+      }
+    },
+    "q72": {
+      "model": "Qwen/Qwen2.5-72B-Instruct",
+      "strict_text_correct": 1138,
+      "reviewed_responses": 46,
+      "review_correct": 18,
+      "review_incorrect": 28,
+      "semantic_text_correct": 1156,
+      "semantic_text_fraction": 0.8152327221438646,
+      "strict_letter_correct": 1161,
+      "paired_text_semantic_letter_strict": {
+        "both_correct": 1097,
+        "text_only": 59,
+        "letter_only": 64,
+        "neither_correct": 198
+      }
+    },
+    "q235": {
+      "model": "Qwen/Qwen3-235B-A22B",
+      "strict_text_correct": 1114,
+      "reviewed_responses": 118,
+      "review_correct": 84,
+      "review_incorrect": 34,
+      "semantic_text_correct": 1198,
+      "semantic_text_fraction": 0.844851904090268,
+      "strict_letter_correct": 886,
+      "paired_text_semantic_letter_strict": {
+        "both_correct": 846,
+        "text_only": 352,
+        "letter_only": 40,
+        "neither_correct": 180
+      }
+    }
+  }
+}

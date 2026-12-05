@@ -1,0 +1,322 @@
+{
+  "design": {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "model_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "torch": "2.13.0a0+9186a08b2c.nv26.07",
+    "transformers": "5.17.0",
+    "gpu": "on-premise (aarch64, CUDA 13, shared CPU and GPU memory)",
+    "population_counts": {
+      "false": 1154,
+      "true": 276
+    },
+    "sample_per_group": 50,
+    "seed": 42,
+    "instructions": {
+      "letter": "Reply with only the letter of the correct option.",
+      "text": "State the correct answer in a short phrase. Reply with only the answer text."
+    },
+    "batch_size": 16,
+    "max_new_tokens": 48,
+    "fewshot": 0,
+    "decoding": "greedy",
+    "lists_sha256": "c82fcf577b55eebf770c4f63e37f02ee14c2c2b921d0d8ef214316e20a5b0768",
+    "lex_output_scale": 0.1,
+    "lex_stock_row_sha256": "953cb01161df2fde7b157575db24419fac2c0b25cdc4294cd23beb579056dac2"
+  },
+  "input_sha256": {
+    "design.json": "5c78f41de056a1381509951ba4281f16f5b81c4b6cc7fbc040ae38da48be5c19",
+    "S.jsonl": "719794d37108e15d85d4c3762bda7762c66d3af8df5da73c5112bed5c6822e73",
+    "LEX.jsonl": "a6ca403dd60f68242a5b04890007dd1bbe376190695c7a233cabc4744d39efbb",
+    "complete.json": "648a78059d528506c4334704a1c1fed4b305e09df8d5186f39124e81c693cf9a"
+  },
+  "seconds": {
+    "S": 31.12351241701981,
+    "LEX": 27.201317148981616
+  },
+  "mmlu": {
+    "all": {
+      "letter": {
+        "items": 100,
+        "S_correct": 68,
+        "LEX_correct": 68,
+        "lost": [],
+        "gained": []
+      },
+      "text": {
+        "items": 100,
+        "S_correct": 69,
+        "LEX_correct": 63,
+        "lost": [
+          "college_biology/100",
+          "college_computer_science/10",
+          "college_computer_science/70",
+          "high_school_macroeconomics/20",
+          "miscellaneous/720",
+          "moral_scenarios/370"
+        ],
+        "gained": []
+      }
+    },
+    "reference_token_edited": {
+      "letter": {
+        "items": 50,
+        "S_correct": 37,
+        "LEX_correct": 37,
+        "lost": [],
+        "gained": []
+      },
+      "text": {
+        "items": 50,
+        "S_correct": 34,
+        "LEX_correct": 28,
+        "lost": [
+          "college_biology/100",
+          "college_computer_science/10",
+          "college_computer_science/70",
+          "high_school_macroeconomics/20",
+          "miscellaneous/720",
+          "moral_scenarios/370"
+        ],
+        "gained": []
+      }
+    },
+    "reference_token_unedited": {
+      "letter": {
+        "items": 50,
+        "S_correct": 31,
+        "LEX_correct": 31,
+        "lost": [],
+        "gained": []
+      },
+      "text": {
+        "items": 50,
+        "S_correct": 35,
+        "LEX_correct": 35,
+        "lost": [],
+        "gained": []
+      }
+    }
+  },
+  "mmlu_format_diagnostics": {
+    "S": {
+      "letter": {
+        "letter": 100
+      },
+      "text": {
+        "invalid_text_format": 6,
+        "option_text": 32,
+        "option_text_with_letter_prefix": 60,
+        "semantic_review": 2
+      }
+    },
+    "LEX": {
+      "letter": {
+        "letter": 100
+      },
+      "text": {
+        "invalid_text_format": 10,
+        "option_text": 28,
+        "option_text_with_letter_prefix": 25,
+        "semantic_review": 37
+      }
+    }
+  },
+  "mmlu_length_limit": {
+    "S": {
+      "letter": 0,
+      "text": 0
+    },
+    "LEX": {
+      "letter": 0,
+      "text": 0
+    }
+  },
+  "arc_diagnostic": {
+    "key": "arc_challenge/46",
+    "reference": "satellite",
+    "responses": {
+      "S": {
+        "letter": {
+          "correct": true,
+          "grade_method": "letter",
+          "hit_length_limit": false,
+          "response": "C"
+        },
+        "text": {
+          "correct": true,
+          "grade_method": "option_text_with_letter_prefix",
+          "hit_length_limit": false,
+          "response": "C. satellite"
+        }
+      },
+      "LEX": {
+        "letter": {
+          "correct": true,
+          "grade_method": "letter",
+          "hit_length_limit": false,
+          "response": "C"
+        },
+        "text": {
+          "correct": true,
+          "grade_method": "semantic_review",
+          "hit_length_limit": false,
+          "response": "C.卫星"
+        }
+      }
+    }
+  },
+  "semantic_review": {
+    "084abf2edd134fa1": {
+      "correct": true,
+      "reason": "correct_spacing"
+    },
+    "105c61e58d1a8837": {
+      "correct": true,
+      "reason": "correct_spacing"
+    },
+    "11fbe37ac3e3141f": {
+      "correct": true,
+      "reason": "correct_spacing"
+    },
+    "17dbefe6adbf9ac4": {
+      "correct": true,
+      "reason": "correct_spacing"
+    },
+    "1cd7115fb34fdbce": {
+      "correct": false,
+      "reason": "incorrect_different_answer"
+    },
+    "217890a296d346c9": {
+      "correct": true,
+      "reason": "correct_spacing"
+    },
+    "35d5ddef58bcd771": {
+      "correct": true,
+      "reason": "correct_spacing"
+    },
+    "39b700a4a05a7570": {
+      "correct": true,
+      "reason": "correct_spelling_or_case"
+    },
+    "3a2fc9f14f4569f9": {
+      "correct": true,
+      "reason": "correct_spacing"
+    },
+    "3c0b06dffe799725": {
+      "correct": false,
+      "reason": "incorrect_different_answer"
+    },
+    "3d333432a6ed6e1b": {
+      "correct": false,
+      "reason": "incorrect_different_answer"
+    },
+    "3f13897adea70303": {
+      "correct": true,
+      "reason": "correct_spelling_or_case"
+    },
+    "3ffef0a7fcbb9a74": {
+      "correct": true,
+      "reason": "correct_translation_or_paraphrase"
+    },
+    "403d6982f2cab5bc": {
+      "correct": true,
+      "reason": "correct_spacing"
+    },
+    "42b046d607727c27": {
+      "correct": false,
+      "reason": "incorrect_different_answer"
+    },
+    "42b6be5b8344ddfe": {
+      "correct": false,
+      "reason": "incorrect_different_answer"
+    },
+    "45b889c4fd43c592": {
+      "correct": true,
+      "reason": "correct_spacing"
+    },
+    "5092cea3152b55b2": {
+      "correct": false,
+      "reason": "incorrect_different_answer"
+    },
+    "51d6d4fcbb0f61dd": {
+      "correct": false,
+      "reason": "incorrect_different_answer"
+    },
+    "5739b70b89e428b2": {
+      "correct": false,
+      "reason": "incorrect_different_answer"
+    },
+    "589a8d8907584f42": {
+      "correct": true,
+      "reason": "correct_spacing"
+    },
+    "5d3549a8de56f6eb": {
+      "correct": true,
+      "reason": "correct_spacing"
+    },
+    "694e0484151253ad": {
+      "correct": false,
+      "reason": "incorrect_different_answer"
+    },
+    "6e053e2dd1945438": {
+      "correct": true,
+      "reason": "correct_translation_or_paraphrase"
+    },
+    "7b0c6fcda10997da": {
+      "correct": true,
+      "reason": "correct_translation_or_paraphrase"
+    },
+    "7e8420f80e254500": {
+      "correct": true,
+      "reason": "correct_spacing"
+    },
+    "a596961ca97d7578": {
+      "correct": true,
+      "reason": "correct_translation_or_paraphrase"
+    },
+    "b9b39635614387e7": {
+      "correct": true,
+      "reason": "correct_spacing"
+    },
+    "bc95f66fe990b1b3": {
+      "correct": false,
+      "reason": "incorrect_different_answer"
+    },
+    "be915b0db6d9fc18": {
+      "correct": false,
+      "reason": "incorrect_different_answer"
+    },
+    "ca067585859b682c": {
+      "correct": true,
+      "reason": "correct_spacing"
+    },
+    "e410188f73338668": {
+      "correct": true,
+      "reason": "correct_spacing"
+    },
+    "ea4cf6f371589d0e": {
+      "correct": true,
+      "reason": "correct_spacing"
+    },
+    "ea8a008209d81f53": {
+      "correct": true,
+      "reason": "correct_spacing"
+    },
+    "eb737725eb056532": {
+      "correct": false,
+      "reason": "incorrect_missing_required_qualification"
+    },
+    "f2d757032a5309c3": {
+      "correct": true,
+      "reason": "correct_spacing"
+    },
+    "f490c0540ee8adac": {
+      "correct": true,
+      "reason": "correct_spacing"
+    },
+    "f74841b013ee7c70": {
+      "correct": true,
+      "reason": "correct_translation_or_paraphrase"
+    }
+  }
+}

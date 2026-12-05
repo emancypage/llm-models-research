@@ -1,0 +1,25 @@
+{
+  "load_seconds": 16.185042142868042,
+  "default": "grouped_mm",
+  "runs": {
+    "grouped_mm": [
+      {
+        "seconds": 44.16931748390198,
+        "token_positions_per_second": 92.73405688219735
+      },
+      {
+        "seconds": 40.50801634788513,
+        "token_positions_per_second": 101.11578816457762
+      }
+    ],
+    "eager": [
+      {
+        "seconds": 15.039686441421509,
+        "token_positions_per_second": 272.3461034878369
+      }
+    ]
+  },
+  "same_tokens_rows": 16,
+  "rows": 32,
+  "peak_cuda_allocated_gib": 97.79774570465088
+}

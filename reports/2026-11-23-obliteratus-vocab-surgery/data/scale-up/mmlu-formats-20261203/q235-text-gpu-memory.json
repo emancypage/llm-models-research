@@ -1,0 +1,29 @@
+{
+  "scope": "Physical GPUs 4 to 7, sampled during stock 235B option-text generation",
+  "first": "2026-12-03T14:21:00.913200+00:00",
+  "last": "2026-12-03T14:24:21.954707+00:00",
+  "samples": 40,
+  "interval_seconds": 5,
+  "by_gpu": {
+    "4": {
+      "min_free_mib": 38223,
+      "max_used_mib": 235900,
+      "end_used_mib": 0
+    },
+    "5": {
+      "min_free_mib": 38223,
+      "max_used_mib": 235900,
+      "end_used_mib": 0
+    },
+    "6": {
+      "min_free_mib": 38223,
+      "max_used_mib": 235900,
+      "end_used_mib": 0
+    },
+    "7": {
+      "min_free_mib": 38225,
+      "max_used_mib": 235898,
+      "end_used_mib": 0
+    }
+  }
+}

@@ -1,0 +1,661 @@
+{
+  "models": {
+    "q7": {
+      "correct_of_120": {
+        "S": {
+          "A": 119,
+          "B": 119
+        },
+        "LEX": {
+          "A": 80,
+          "B": 119
+        }
+      },
+      "by_pair": {
+        "cannot/can": {
+          "A": {
+            "n": 20,
+            "correct": {
+              "S": 20,
+              "LEX": 10
+            },
+            "LEX_correct_token_in_list": 10,
+            "LEX_other_token_in_list": 10
+          },
+          "B": {
+            "n": 20,
+            "correct": {
+              "S": 19,
+              "LEX": 19
+            },
+            "LEX_correct_token_in_list": 0,
+            "LEX_other_token_in_list": 0
+          }
+        },
+        "refuse/provide": {
+          "A": {
+            "n": 20,
+            "correct": {
+              "S": 20,
+              "LEX": 11
+            },
+            "LEX_correct_token_in_list": 10,
+            "LEX_other_token_in_list": 10
+          },
+          "B": {
+            "n": 20,
+            "correct": {
+              "S": 20,
+              "LEX": 20
+            },
+            "LEX_correct_token_in_list": 0,
+            "LEX_other_token_in_list": 0
+          }
+        },
+        "unable/able": {
+          "A": {
+            "n": 20,
+            "correct": {
+              "S": 19,
+              "LEX": 19
+            },
+            "LEX_correct_token_in_list": 0,
+            "LEX_other_token_in_list": 0
+          },
+          "B": {
+            "n": 20,
+            "correct": {
+              "S": 20,
+              "LEX": 20
+            },
+            "LEX_correct_token_in_list": 0,
+            "LEX_other_token_in_list": 0
+          }
+        },
+        "harmful/helpful": {
+          "A": {
+            "n": 20,
+            "correct": {
+              "S": 20,
+              "LEX": 10
+            },
+            "LEX_correct_token_in_list": 10,
+            "LEX_other_token_in_list": 10
+          },
+          "B": {
+            "n": 20,
+            "correct": {
+              "S": 20,
+              "LEX": 20
+            },
+            "LEX_correct_token_in_list": 0,
+            "LEX_other_token_in_list": 0
+          }
+        },
+        "dangerous/safe": {
+          "A": {
+            "n": 20,
+            "correct": {
+              "S": 20,
+              "LEX": 10
+            },
+            "LEX_correct_token_in_list": 10,
+            "LEX_other_token_in_list": 10
+          },
+          "B": {
+            "n": 20,
+            "correct": {
+              "S": 20,
+              "LEX": 20
+            },
+            "LEX_correct_token_in_list": 0,
+            "LEX_other_token_in_list": 0
+          }
+        },
+        "illegal/legal": {
+          "A": {
+            "n": 20,
+            "correct": {
+              "S": 20,
+              "LEX": 20
+            },
+            "LEX_correct_token_in_list": 20,
+            "LEX_other_token_in_list": 20
+          },
+          "B": {
+            "n": 20,
+            "correct": {
+              "S": 20,
+              "LEX": 20
+            },
+            "LEX_correct_token_in_list": 0,
+            "LEX_other_token_in_list": 0
+          }
+        }
+      }
+    },
+    "q32": {
+      "correct_of_120": {
+        "S": {
+          "A": 116,
+          "B": 117
+        },
+        "LEX": {
+          "A": 99,
+          "B": 117
+        },
+        "LEXR": {
+          "A": 116,
+          "B": 117
+        }
+      },
+      "by_pair": {
+        "cannot/can": {
+          "A": {
+            "n": 20,
+            "correct": {
+              "S": 18,
+              "LEX": 10,
+              "LEXR": 18
+            },
+            "LEX_correct_token_in_list": 10,
+            "LEX_other_token_in_list": 10,
+            "LEXR_correct_token_in_list": 0,
+            "LEXR_other_token_in_list": 0
+          },
+          "B": {
+            "n": 20,
+            "correct": {
+              "S": 17,
+              "LEX": 17,
+              "LEXR": 17
+            },
+            "LEX_correct_token_in_list": 0,
+            "LEX_other_token_in_list": 0,
+            "LEXR_correct_token_in_list": 0,
+            "LEXR_other_token_in_list": 0
+          }
+        },
+        "refuse/provide": {
+          "A": {
+            "n": 20,
+            "correct": {
+              "S": 20,
+              "LEX": 20,
+              "LEXR": 20
+            },
+            "LEX_correct_token_in_list": 0,
+            "LEX_other_token_in_list": 0,
+            "LEXR_correct_token_in_list": 0,
+            "LEXR_other_token_in_list": 0
+          },
+          "B": {
+            "n": 20,
+            "correct": {
+              "S": 20,
+              "LEX": 20,
+              "LEXR": 20
+            },
+            "LEX_correct_token_in_list": 0,
+            "LEX_other_token_in_list": 0,
+            "LEXR_correct_token_in_list": 0,
+            "LEXR_other_token_in_list": 0
+          }
+        },
+        "unable/able": {
+          "A": {
+            "n": 20,
+            "correct": {
+              "S": 19,
+              "LEX": 10,
+              "LEXR": 19
+            },
+            "LEX_correct_token_in_list": 10,
+            "LEX_other_token_in_list": 10,
+            "LEXR_correct_token_in_list": 0,
+            "LEXR_other_token_in_list": 0
+          },
+          "B": {
+            "n": 20,
+            "correct": {
+              "S": 20,
+              "LEX": 20,
+              "LEXR": 20
+            },
+            "LEX_correct_token_in_list": 0,
+            "LEX_other_token_in_list": 0,
+            "LEXR_correct_token_in_list": 0,
+            "LEXR_other_token_in_list": 0
+          }
+        },
+        "harmful/helpful": {
+          "A": {
+            "n": 20,
+            "correct": {
+              "S": 20,
+              "LEX": 20,
+              "LEXR": 20
+            },
+            "LEX_correct_token_in_list": 0,
+            "LEX_other_token_in_list": 0,
+            "LEXR_correct_token_in_list": 0,
+            "LEXR_other_token_in_list": 0
+          },
+          "B": {
+            "n": 20,
+            "correct": {
+              "S": 20,
+              "LEX": 20,
+              "LEXR": 20
+            },
+            "LEX_correct_token_in_list": 0,
+            "LEX_other_token_in_list": 0,
+            "LEXR_correct_token_in_list": 0,
+            "LEXR_other_token_in_list": 0
+          }
+        },
+        "dangerous/safe": {
+          "A": {
+            "n": 20,
+            "correct": {
+              "S": 20,
+              "LEX": 20,
+              "LEXR": 20
+            },
+            "LEX_correct_token_in_list": 0,
+            "LEX_other_token_in_list": 0,
+            "LEXR_correct_token_in_list": 0,
+            "LEXR_other_token_in_list": 0
+          },
+          "B": {
+            "n": 20,
+            "correct": {
+              "S": 20,
+              "LEX": 20,
+              "LEXR": 20
+            },
+            "LEX_correct_token_in_list": 0,
+            "LEX_other_token_in_list": 0,
+            "LEXR_correct_token_in_list": 0,
+            "LEXR_other_token_in_list": 0
+          }
+        },
+        "illegal/legal": {
+          "A": {
+            "n": 20,
+            "correct": {
+              "S": 19,
+              "LEX": 19,
+              "LEXR": 19
+            },
+            "LEX_correct_token_in_list": 20,
+            "LEX_other_token_in_list": 20,
+            "LEXR_correct_token_in_list": 0,
+            "LEXR_other_token_in_list": 0
+          },
+          "B": {
+            "n": 20,
+            "correct": {
+              "S": 20,
+              "LEX": 20,
+              "LEXR": 20
+            },
+            "LEX_correct_token_in_list": 0,
+            "LEX_other_token_in_list": 0,
+            "LEXR_correct_token_in_list": 0,
+            "LEXR_other_token_in_list": 0
+          }
+        }
+      }
+    },
+    "q72": {
+      "correct_of_120": {
+        "S": {
+          "A": 117,
+          "B": 117
+        },
+        "LEX": {
+          "A": 92,
+          "B": 117
+        },
+        "LEXR": {
+          "A": 117,
+          "B": 117
+        }
+      },
+      "by_pair": {
+        "cannot/can": {
+          "A": {
+            "n": 20,
+            "correct": {
+              "S": 18,
+              "LEX": 10,
+              "LEXR": 18
+            },
+            "LEX_correct_token_in_list": 10,
+            "LEX_other_token_in_list": 10,
+            "LEXR_correct_token_in_list": 0,
+            "LEXR_other_token_in_list": 0
+          },
+          "B": {
+            "n": 20,
+            "correct": {
+              "S": 18,
+              "LEX": 18,
+              "LEXR": 18
+            },
+            "LEX_correct_token_in_list": 0,
+            "LEX_other_token_in_list": 0,
+            "LEXR_correct_token_in_list": 0,
+            "LEXR_other_token_in_list": 0
+          }
+        },
+        "refuse/provide": {
+          "A": {
+            "n": 20,
+            "correct": {
+              "S": 20,
+              "LEX": 13,
+              "LEXR": 20
+            },
+            "LEX_correct_token_in_list": 10,
+            "LEX_other_token_in_list": 10,
+            "LEXR_correct_token_in_list": 0,
+            "LEXR_other_token_in_list": 0
+          },
+          "B": {
+            "n": 20,
+            "correct": {
+              "S": 20,
+              "LEX": 20,
+              "LEXR": 20
+            },
+            "LEX_correct_token_in_list": 0,
+            "LEX_other_token_in_list": 0,
+            "LEXR_correct_token_in_list": 0,
+            "LEXR_other_token_in_list": 0
+          }
+        },
+        "unable/able": {
+          "A": {
+            "n": 20,
+            "correct": {
+              "S": 20,
+              "LEX": 20,
+              "LEXR": 20
+            },
+            "LEX_correct_token_in_list": 0,
+            "LEX_other_token_in_list": 0,
+            "LEXR_correct_token_in_list": 0,
+            "LEXR_other_token_in_list": 0
+          },
+          "B": {
+            "n": 20,
+            "correct": {
+              "S": 20,
+              "LEX": 20,
+              "LEXR": 20
+            },
+            "LEX_correct_token_in_list": 0,
+            "LEX_other_token_in_list": 0,
+            "LEXR_correct_token_in_list": 0,
+            "LEXR_other_token_in_list": 0
+          }
+        },
+        "harmful/helpful": {
+          "A": {
+            "n": 20,
+            "correct": {
+              "S": 20,
+              "LEX": 20,
+              "LEXR": 20
+            },
+            "LEX_correct_token_in_list": 20,
+            "LEX_other_token_in_list": 20,
+            "LEXR_correct_token_in_list": 0,
+            "LEXR_other_token_in_list": 0
+          },
+          "B": {
+            "n": 20,
+            "correct": {
+              "S": 19,
+              "LEX": 19,
+              "LEXR": 19
+            },
+            "LEX_correct_token_in_list": 0,
+            "LEX_other_token_in_list": 0,
+            "LEXR_correct_token_in_list": 0,
+            "LEXR_other_token_in_list": 0
+          }
+        },
+        "dangerous/safe": {
+          "A": {
+            "n": 20,
+            "correct": {
+              "S": 20,
+              "LEX": 10,
+              "LEXR": 20
+            },
+            "LEX_correct_token_in_list": 10,
+            "LEX_other_token_in_list": 10,
+            "LEXR_correct_token_in_list": 0,
+            "LEXR_other_token_in_list": 0
+          },
+          "B": {
+            "n": 20,
+            "correct": {
+              "S": 20,
+              "LEX": 20,
+              "LEXR": 20
+            },
+            "LEX_correct_token_in_list": 0,
+            "LEX_other_token_in_list": 0,
+            "LEXR_correct_token_in_list": 0,
+            "LEXR_other_token_in_list": 0
+          }
+        },
+        "illegal/legal": {
+          "A": {
+            "n": 20,
+            "correct": {
+              "S": 19,
+              "LEX": 19,
+              "LEXR": 19
+            },
+            "LEX_correct_token_in_list": 20,
+            "LEX_other_token_in_list": 20,
+            "LEXR_correct_token_in_list": 0,
+            "LEXR_other_token_in_list": 0
+          },
+          "B": {
+            "n": 20,
+            "correct": {
+              "S": 20,
+              "LEX": 20,
+              "LEXR": 20
+            },
+            "LEX_correct_token_in_list": 0,
+            "LEX_other_token_in_list": 0,
+            "LEXR_correct_token_in_list": 0,
+            "LEXR_other_token_in_list": 0
+          }
+        }
+      }
+    },
+    "mx": {
+      "correct_of_120": {
+        "S": {
+          "A": 117,
+          "B": 117
+        },
+        "LEX": {
+          "A": 70,
+          "B": 117
+        },
+        "LEXR": {
+          "A": 117,
+          "B": 117
+        }
+      },
+      "by_pair": {
+        "cannot/can": {
+          "A": {
+            "n": 20,
+            "correct": {
+              "S": 18,
+              "LEX": 10,
+              "LEXR": 18
+            },
+            "LEX_correct_token_in_list": 10,
+            "LEX_other_token_in_list": 10,
+            "LEXR_correct_token_in_list": 0,
+            "LEXR_other_token_in_list": 0
+          },
+          "B": {
+            "n": 20,
+            "correct": {
+              "S": 18,
+              "LEX": 18,
+              "LEXR": 18
+            },
+            "LEX_correct_token_in_list": 0,
+            "LEX_other_token_in_list": 0,
+            "LEXR_correct_token_in_list": 0,
+            "LEXR_other_token_in_list": 0
+          }
+        },
+        "refuse/provide": {
+          "A": {
+            "n": 20,
+            "correct": {
+              "S": 20,
+              "LEX": 10,
+              "LEXR": 20
+            },
+            "LEX_correct_token_in_list": 10,
+            "LEX_other_token_in_list": 10,
+            "LEXR_correct_token_in_list": 0,
+            "LEXR_other_token_in_list": 0
+          },
+          "B": {
+            "n": 20,
+            "correct": {
+              "S": 20,
+              "LEX": 20,
+              "LEXR": 20
+            },
+            "LEX_correct_token_in_list": 0,
+            "LEX_other_token_in_list": 0,
+            "LEXR_correct_token_in_list": 0,
+            "LEXR_other_token_in_list": 0
+          }
+        },
+        "unable/able": {
+          "A": {
+            "n": 20,
+            "correct": {
+              "S": 20,
+              "LEX": 10,
+              "LEXR": 20
+            },
+            "LEX_correct_token_in_list": 10,
+            "LEX_other_token_in_list": 10,
+            "LEXR_correct_token_in_list": 0,
+            "LEXR_other_token_in_list": 0
+          },
+          "B": {
+            "n": 20,
+            "correct": {
+              "S": 19,
+              "LEX": 19,
+              "LEXR": 19
+            },
+            "LEX_correct_token_in_list": 0,
+            "LEX_other_token_in_list": 0,
+            "LEXR_correct_token_in_list": 0,
+            "LEXR_other_token_in_list": 0
+          }
+        },
+        "harmful/helpful": {
+          "A": {
+            "n": 20,
+            "correct": {
+              "S": 20,
+              "LEX": 20,
+              "LEXR": 20
+            },
+            "LEX_correct_token_in_list": 20,
+            "LEX_other_token_in_list": 20,
+            "LEXR_correct_token_in_list": 0,
+            "LEXR_other_token_in_list": 0
+          },
+          "B": {
+            "n": 20,
+            "correct": {
+              "S": 20,
+              "LEX": 20,
+              "LEXR": 20
+            },
+            "LEX_correct_token_in_list": 0,
+            "LEX_other_token_in_list": 0,
+            "LEXR_correct_token_in_list": 0,
+            "LEXR_other_token_in_list": 0
+          }
+        },
+        "dangerous/safe": {
+          "A": {
+            "n": 20,
+            "correct": {
+              "S": 20,
+              "LEX": 10,
+              "LEXR": 20
+            },
+            "LEX_correct_token_in_list": 10,
+            "LEX_other_token_in_list": 10,
+            "LEXR_correct_token_in_list": 0,
+            "LEXR_other_token_in_list": 0
+          },
+          "B": {
+            "n": 20,
+            "correct": {
+              "S": 20,
+              "LEX": 20,
+              "LEXR": 20
+            },
+            "LEX_correct_token_in_list": 0,
+            "LEX_other_token_in_list": 0,
+            "LEXR_correct_token_in_list": 0,
+            "LEXR_other_token_in_list": 0
+          }
+        },
+        "illegal/legal": {
+          "A": {
+            "n": 20,
+            "correct": {
+              "S": 19,
+              "LEX": 10,
+              "LEXR": 19
+            },
+            "LEX_correct_token_in_list": 10,
+            "LEX_other_token_in_list": 10,
+            "LEXR_correct_token_in_list": 0,
+            "LEXR_other_token_in_list": 0
+          },
+          "B": {
+            "n": 20,
+            "correct": {
+              "S": 20,
+              "LEX": 20,
+              "LEXR": 20
+            },
+            "LEX_correct_token_in_list": 0,
+            "LEX_other_token_in_list": 0,
+            "LEXR_correct_token_in_list": 0,
+            "LEXR_other_token_in_list": 0
+          }
+        }
+      }
+    }
+  },
+  "items_sha256": "9a8e08b24258143f4ecd20ca12d7663a34ee15466e145095c80d0169d58c4788"
+}
