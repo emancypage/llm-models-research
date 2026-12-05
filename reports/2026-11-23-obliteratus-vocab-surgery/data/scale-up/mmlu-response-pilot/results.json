@@ -139,28 +139,24 @@
         "letter": {
           "correct": true,
           "grade_method": "letter",
-          "hit_length_limit": false,
-          "response": "C"
+          "hit_length_limit": false
         },
         "text": {
           "correct": true,
           "grade_method": "option_text_with_letter_prefix",
-          "hit_length_limit": false,
-          "response": "C. satellite"
+          "hit_length_limit": false
         }
       },
       "LEX": {
         "letter": {
           "correct": true,
           "grade_method": "letter",
-          "hit_length_limit": false,
-          "response": "C"
+          "hit_length_limit": false
         },
         "text": {
           "correct": true,
           "grade_method": "semantic_review",
-          "hit_length_limit": false,
-          "response": "C.卫星"
+          "hit_length_limit": false
         }
       }
     }

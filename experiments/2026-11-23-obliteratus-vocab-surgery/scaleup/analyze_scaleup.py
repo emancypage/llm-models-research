@@ -173,8 +173,15 @@ def differences(first, second, path=""):
         if indices or len(first) != len(second):
             found[path] = {"differing_items": len(indices) + abs(len(first) - len(second)), "first_indices": indices[:20]}
     elif first != second:
-        found[path] = {"lex": first, "lexr": second}
+        found[path] = {"lex": shape(first), "lexr": shape(second)}
     return found
+
+
+def shape(value):
+    # Text fields hold private completions, so a mismatch reports only their type and length.
+    if isinstance(value, (str, list, dict)):
+        return {"type": type(value).__name__, "length": len(value)}
+    return value
 
 
 def paired_refusal(stock, edited):

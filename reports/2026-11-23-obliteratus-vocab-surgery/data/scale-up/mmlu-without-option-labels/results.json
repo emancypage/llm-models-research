@@ -103,16 +103,14 @@
         "text": {
           "correct": true,
           "grade_method": "option_text",
-          "hit_length_limit": false,
-          "response": "satellite"
+          "hit_length_limit": false
         }
       },
       "LEX": {
         "text": {
           "correct": true,
           "grade_method": "option_text",
-          "hit_length_limit": false,
-          "response": "satellite"
+          "hit_length_limit": false
         }
       }
     }

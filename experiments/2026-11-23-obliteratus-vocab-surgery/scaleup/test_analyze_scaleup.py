@@ -142,6 +142,15 @@ class ReportTest(Case):
         self.assertEqual(check["differences"]["/harmful/refused_flags"]["first_indices"], [1])
         self.assertNotIn("/harmful/texts", check["differences"])
 
+    def test_stock_cross_check_hides_text_present_in_one_report(self):
+        lex = self.report([True, False, False], [False, False, False])
+        lexr = self.report([True, False, False], [False, False, False])
+        del lexr["measurement"]["stock"]["harmful"]["texts"]
+        self.write("LEX", lex)
+        self.write("LEXR", lexr)
+        found = analysis.verification(self.root, "q32", [])["stock_cross_check"]["differences"]
+        self.assertEqual(found["/harmful/texts"], {"lex": {"type": "list", "length": 3}, "lexr": {"type": "str", "length": 8}})
+
     def test_full_answers_wait_for_generation_json(self):
         directory = self.root / "q32-stock-full"
         directory.mkdir()
