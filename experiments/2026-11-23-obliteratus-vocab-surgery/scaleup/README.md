@@ -69,13 +69,13 @@ The blinded review sheets come from [`scaleup_sheet.py`](scaleup_sheet.py), [`re
 
 ## Known limits for reuse
 
-These scripts are the record of what ran, so the following limits are documented and not changed. The published runs show no sign of them.
+These scripts are the record of what ran, so the following limits are documented and not changed. The published runs show no sign of the first four. The last one was not checked.
 
 - **Resumed generation.** `lex_scaleup.py generate` resumes a folder after checking row IDs, prompt order and response type, and then writes the current model, edit and token limit into the run metadata. Use a new folder for each model, edit and limit; a reused folder can mix runs or relabel complete answers.
 - **Interrupted stages.** [`run_lex_pipeline.sh`](run_lex_pipeline.sh) treats `selection.json` as a finished selection, but `config.json` is written after it. An interrupted `lex_scaleup.py build` leaves a `.tmp` staging folder that the next build rejects. Remove partial outputs by hand before a retry.
 - **Benchmark identity.** [`analyze_scaleup.py`](analyze_scaleup.py) stops when the arms differ in document hashes, but it does not compare target hashes or prompt settings across arms, and the `frozen_identity` check is reported next to the contrasts instead of stopping them. Check `all_match` before using a contrast.
 - **Semantic MMLU finalization.** [`semantic_mmlu_arms_review.py`](semantic_mmlu_arms_review.py) exports the raw shards that match its file pattern and credits reviewed answers by item ID. A missing shard or an old review can count an unreviewed answer as wrong or carry a label to a new answer of the same item. Check that the review covers every unmatched answer by model, arm, item and response hash before finalizing.
-- **Pilot letter prefix.** [`score_mmlu_response_pilot.py`](score_mmlu_response_pilot.py) drops a leading option letter and grades the remaining text, so a letter and text that name different options can count as correct.
+- **Pilot letter prefix.** [`score_mmlu_response_pilot.py`](score_mmlu_response_pilot.py) drops a leading option letter and grades the remaining text, so a letter and text that name different options can count as correct. Whether any pilot answer had such a conflict was not checked.
 
 ## Source provenance
 
