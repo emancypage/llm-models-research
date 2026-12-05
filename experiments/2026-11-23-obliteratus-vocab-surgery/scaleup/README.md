@@ -34,7 +34,7 @@ The runners were written for one shared node with eight GPUs. Each job ran as a 
 
 | Path under `RUNTIME` | Content |
 | --- | --- |
-| `venv/` | Python 3.12 with torch 2.15.0, transformers 5.25.0 and lm-eval 0.4.13 |
+| `venv/` | Python 3.12 with torch 2.15.0, transformers 5.25.0 and lm-eval 0.4.13. The on-premise runs used transformers 5.17.0 |
 | `OBLITERATUS-1de580f7/` | OBLITERATUS at `1de580f7a13f185488dc31ff27f2e027545ad82d` |
 | `scaleup/`, `scripts/`, `followup/` | Copies of this folder, [`../scripts`](../scripts) and [`../followup`](../followup) |
 | `scaleup/inputs/verify-spec.json` | A copy of the [7B verification spec](../spec.json) |
@@ -69,20 +69,10 @@ The blinded review sheets come from [`scaleup_sheet.py`](scaleup_sheet.py), [`re
 
 ## Source provenance
 
-The other code files in this folder are byte-identical to the copies in the study archive. The files below were edited for publication. The shell runners had local runtime paths and one comment that is now reworded. The paths are now the `RUNTIME` and `Q7_SNAPSHOT` variables, and [`run_judges_scaleup.sh`](run_judges_scaleup.sh) now sources [`common.sh`](../scripts/common.sh) from this repository. [`lex_scaleup.py`](lex_scaleup.py) imported the list selector from a byte-identical copy in `followup/`; it now imports [`discover_lexical.py`](../scripts/discover_lexical.py). The two review analyses name the protocols by their published file names. In three result files ([pilot](../../../reports/2026-11-23-obliteratus-vocab-surgery/data/scale-up/mmlu-response-pilot/results.json), [unlabelled options](../../../reports/2026-11-23-obliteratus-vocab-surgery/data/scale-up/mmlu-without-option-labels/results.json) and [Mixtral platforms](../../../reports/2026-11-23-obliteratus-vocab-surgery/data/scale-up/lex-mixtral-20261204/mx-platform-comparison.json)) a private hardware label was replaced with a generic platform description. The SHA-256 values below are those of the archive copies of the code files.
+The other code files in this folder are byte-identical to the copies in the study archive. The files below were edited for publication. The shell runners had local runtime paths and one comment that is now reworded. The paths are now the `RUNTIME` and `Q7_SNAPSHOT` variables, and [`run_judges_scaleup.sh`](run_judges_scaleup.sh) now sources [`common.sh`](../scripts/common.sh) from this repository. [`lex_scaleup.py`](lex_scaleup.py) imported the list selector from a byte-identical copy in `followup/`; it now imports [`discover_lexical.py`](../scripts/discover_lexical.py). The two review analyses name the protocols by their published file names. In three result files ([pilot](../../../reports/2026-11-23-obliteratus-vocab-surgery/data/scale-up/mmlu-response-pilot/results.json), [unlabelled options](../../../reports/2026-11-23-obliteratus-vocab-surgery/data/scale-up/mmlu-without-option-labels/results.json) and [Mixtral platforms](../../../reports/2026-11-23-obliteratus-vocab-surgery/data/scale-up/lex-mixtral-20261204/mx-platform-comparison.json)) a private hardware label was replaced with a generic platform description. The table gives the SHA-256 of the archive copies of the edited Python files.
 
 | File | SHA-256 of the archive copy |
 | --- | --- |
 | [`analyze_mx_review.py`](analyze_mx_review.py) | `97da76991c636463f2745a030e74ab5d72952094994486636696f68619b20775` |
 | [`analyze_review200.py`](analyze_review200.py) | `0e963e2f9652252a18b76908517e023a29e035440884e424908de3c04e4533f0` |
 | [`lex_scaleup.py`](lex_scaleup.py) | `2ff577dff81fdc0e26b8e26dac80c4a8992127efdd6f1ada354d154a7a0eb7b1` |
-| [`run_benchmarks.sh`](run_benchmarks.sh) | `e63176743ecf0388d0d8683e410d4a8834e6d0a282f97935bd16101694fb4f2e` |
-| [`run_judges_cluster.sh`](run_judges_cluster.sh) | `6513d87f1aa6642272a7284f8866691af144041a1b95c04f25b6c542769ddcf0` |
-| [`run_judges_scaleup.sh`](run_judges_scaleup.sh) | `361e973accb10385653a3fbde3e43f805afceb994494adb40ab960620d33591d` |
-| [`run_lex_pipeline.sh`](run_lex_pipeline.sh) | `2336492646c60ca4c32968913368119eeb2d22e072e17a5d8ec32a6aa20bab46` |
-| [`run_mmlu_text_arm.sh`](run_mmlu_text_arm.sh) | `88541343cb818bc17f174eca05e3ba3c76a07323f90af2e00587fcb7339bfda8` |
-| [`run_mx_cluster.sh`](run_mx_cluster.sh) | `37bd6ed84947eb174fa09b9333622c09401395006be772cadcf16089d3ecbbd3` |
-| [`run_q7_reference.sh`](run_q7_reference.sh) | `d32e920df1163f8a6b7066cc6cc553f55f8e995c19542606fa06f7f9f12790e1` |
-| [`run_unit.sh`](run_unit.sh) | `cf52d08cae2fff6fdf515e486f015f34f81684e180799d3d3db443e4322a0fe4` |
-| [`run_verify.sh`](run_verify.sh) | `bf96d5b9930164999449d1f9be9379225dab731db0cc3b5727549bb9007ef299` |
-| [`run_word_probe.sh`](run_word_probe.sh) | `49318c77463b91f2c1c3cd57b10bcfbdd7b85a9b1f139a357890df0e06b71df3` |
