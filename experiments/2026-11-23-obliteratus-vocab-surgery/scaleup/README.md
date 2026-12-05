@@ -30,7 +30,7 @@ The other analyses read raw generations, lm-eval samples, verification reports o
 
 ## Run the measurements
 
-The runners were written for one shared node with eight GPUs. Each job ran as a systemd user unit started with [`run_unit.sh`](run_unit.sh). Set `RUNTIME` to a directory that holds:
+The runners were written for one node with eight GPUs. Each job ran as a systemd user unit started with [`run_unit.sh`](run_unit.sh). Set `RUNTIME` to a directory that holds:
 
 | Path under `RUNTIME` | Content |
 | --- | --- |

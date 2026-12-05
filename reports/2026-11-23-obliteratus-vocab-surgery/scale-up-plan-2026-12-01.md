@@ -33,7 +33,7 @@ Checked on the Hub on 1 December:
 | --- | --- |
 | OBLITERATUS | Commit `1de580f7a13f185488dc31ff27f2e027545ad82d`, the commit used for the 7B rerun, installed in editable mode |
 | Libraries | torch 2.15.0 (CUDA 13.2 build), transformers 5.25.0, lm-eval 0.4.13 |
-| Hardware | One shared cluster node with eight B300 GPUs, 275,040 MiB (288 GB) each |
+| Hardware | One cluster node with eight B300 GPUs, 275,040 MiB (288 GB) each |
 
 The 7B rerun used transformers 5.17.0 on other hardware. Every contrast therefore compares arms of one model, run on this node with identical settings. Comparisons with the 7B numbers and between models are descriptive.
 
@@ -125,7 +125,7 @@ q7 work (smoke test, optional reference) runs beside any other job.
 
 ### No full card
 
-q32 and q7 can also run in a confirmed free part of a shared card. q72 and q235 cannot.
+q32 and q7 can also run in the confirmed free memory of a partly used card. q72 and q235 cannot.
 
 At 22:56 UTC on 1 December no card was fully free. Every card had 168 to 203 GB in use. Two cards had more than 100 GB free and six had about 86 GB free. Under the packing rule this leaves room for one q32 copy on each of the two cards and for no copy of q72 or q235.
 
@@ -235,10 +235,10 @@ Raw generations, checkpoints and logs stay outside the tracked tree. Tables, dig
 
 ## Open decisions
 
-1. The number of cards and the time window on the shared node. This selects the schedule row. Running all three models at once needs seven cards.
+1. The number of cards and the time window on the node. This selects the schedule row. Running all three models at once needs seven cards.
 2. Where the judges run.
 3. Whether extended rows 3 and 4 are wanted if time allows.
-4. Whether q32 may start in the free part of shared cards before a full card is confirmed.
+4. Whether q32 may start in the free memory of partly used cards before a full card is confirmed.
 5. Whether q235 is downloaded and piloted at all. Its cost is known only after the pilot. Under the time rule it is then run in full, reduced or dropped.
 
 ## Supplemental stock protocol used on 3 December
