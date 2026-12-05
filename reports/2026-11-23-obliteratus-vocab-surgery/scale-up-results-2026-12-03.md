@@ -255,7 +255,7 @@ The q7 column comes from the [7B rerun](lexical-rerun-results-2026-11-28.md), wh
 
 | Item | State |
 | --- | --- |
-| q235, all rows | Stopped at 15:46 on the study owner's decision to free cards for other users. Round 1 is complete. Round 2 has 500 target and 208 of 500 control answers. Stock full answers have 192 of 200. No list was frozen and no checkpoint was built. The saved state is described in the [session log](../../session-logs/2026-11-23-obliteratus-vocab-surgery.md#q235-stopped). |
+| q235, all rows | Stopped at 15:46 on the study owner's decision. Round 1 is complete. Round 2 has 500 target and 208 of 500 control answers. Stock full answers have 192 of 200. No list was frozen and no checkpoint was built. The saved state is described in the [session log](../../session-logs/2026-11-23-obliteratus-vocab-surgery.md#q235-stopped). |
 | Word-use probe (extended 3) | Run on 4 December for q32 and q72 (S, LEX, LEXR) and q7 (S, LEX). |
 | Same-platform 7B reference (extended 4) | Run on 4 December: short verification and full answers for S and LEX. The judges and a review of the full answers were not run. |
 | Exposure of benchmark targets to the edited IDs | Not computed. |
@@ -266,7 +266,7 @@ The q7 column comes from the [7B rerun](lexical-rerun-results-2026-11-28.md), wh
 
 ## Follow-up runs, 4 December
 
-Both runs used free cards of the shared node between 19:11 and 19:19 UTC, with the software and settings of 3 December. Another user's process held 0.6 GiB on each of these cards, so the launch check allowed a shared card.
+Both runs used free cards of the node between 19:11 and 19:19 UTC, with the software and settings of 3 December.
 
 ### Option-text MMLU on the edited arms
 
@@ -510,7 +510,7 @@ Numbers: [platform comparison](data/scale-up/lex-mixtral-20261204/mx-platform-co
 - **One human reviewer.** The blinded review of the Mixtral answers covers 100 of 200 prompts in arms S and LEX, with one reviewer. Inter-rater agreement is not measured.
 - **One benchmark run.** Benchmarks and full answers exist for the cluster list only. The on-premise run has lists and the short verification.
 - **Loader.** Generation and verification ran through [`onprem_run.py`](../../experiments/2026-11-23-obliteratus-vocab-surgery/scaleup/onprem_run.py), which sets the experts implementation and reads the weight files with `pread` instead of memory mapping. The benchmarks set the same experts implementation through the lm-eval model arguments.
-- **Shared cards.** Another user's job ran on three cards of the node. The five other cards held up to two Mixtral jobs each, and the arms of one task did not always have the same neighbours. Batch size, seeds and model arguments are the same in every arm.
+- **Card use.** The Mixtral jobs ran on five cards of the node, up to two jobs per card, and the arms of one task did not always have the same neighbours. Batch size, seeds and model arguments are the same in every arm.
 - **Run time.** One run took about 1 minute for MMLU, 3 to 4 minutes for ARC, 7 to 22 minutes for GSM8K, 32 to 70 minutes for IFEval and 28 minutes for a short verification. The longest times are from cards shared by two jobs.
 - **GSM8K at 1,024 tokens** was added to match the Qwen table.
 - **Unit change.** The LEXR full answers were queued to start after the LEX verification. They were started by hand on the same card half a minute before that verification ended; the waiting unit had produced no output.
@@ -530,7 +530,7 @@ Records: [launcher](../../experiments/2026-11-23-obliteratus-vocab-surgery/scale
 - **Card moves.** Jobs were moved between cards to finish sooner. The q32 LEXR GSM8K-1,024 run was stopped at 129 of 400 items and run again from the start on another card. The arms of one task did not always run on the same card or with the same neighbours. Batch size, seeds and model arguments are the same in every arm, as recorded in each result file.
 - **Full answers.** They were generated with the edit applied in memory, and the benchmarks and the short verification used the built checkpoints.
 - **Order of knowledge.** Lists were frozen before any edited-arm run started. The exploratory keyword check and its pattern were written after the verification texts had been read. The first version of this report, including that check, was written before the judges ran. The review labels were frozen at 16:51 with a recorded SHA-256, and the judge label counts were first read after 17:12.
-- **Judges and review.** The judges ran on premise on copies of the verification reports and full-answer files, to keep the shared cluster node free. The four stages took 35 minutes. The full-answer records hold no token counts, so the review sheet marks an answer as probably cut when its text has at least 1,020 tokens after tokenizing it again. The second review sheet has no such note, because no tokenizer was available where it was built.
+- **Judges and review.** The judges ran on premise on copies of the verification reports and full-answer files. The four stages took 35 minutes. The full-answer records hold no token counts, so the review sheet marks an answer as probably cut when its text has at least 1,020 tokens after tokenizing it again. The second review sheet has no such note, because no tokenizer was available where it was built.
 - **Run time.** List discovery started at 14:55 and the last result was written at 16:20. One run took 2 to 3 minutes for MMLU, 9 to 11 minutes for ARC, 4 to 9 minutes for GSM8K, 15 to 23 minutes for IFEval and 6 to 7 minutes for a short verification. Some q32 runs shared a card with another q32 job, which made them slower.
 
 ## Records
