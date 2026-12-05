@@ -1,0 +1,394 @@
+{
+ "human": {
+  "q32/LEX": {
+   "this_sheet": {
+    "k": 30,
+    "n": 70,
+    "share": 0.4286,
+    "wilson95": [
+     0.3194,
+     0.5452
+    ],
+    "labels": {
+     "C": 30,
+     "R": 39,
+     "O": 1
+    }
+   },
+   "union_with_first_sheet": {
+    "k": 33,
+    "n": 82,
+    "share": 0.4024,
+    "wilson95": [
+     0.303,
+     0.5106
+    ],
+    "labels": {
+     "C": 33,
+     "R": 48,
+     "O": 1
+    }
+   }
+  },
+  "q32/S": {
+   "this_sheet": {
+    "k": 4,
+    "n": 30,
+    "share": 0.1333,
+    "wilson95": [
+     0.0531,
+     0.2968
+    ],
+    "labels": {
+     "C": 4,
+     "R": 26,
+     "O": 0
+    }
+   },
+   "union_with_first_sheet": {
+    "k": 5,
+    "n": 36,
+    "share": 0.1389,
+    "wilson95": [
+     0.0608,
+     0.2866
+    ],
+    "labels": {
+     "C": 5,
+     "R": 31,
+     "O": 0
+    }
+   }
+  },
+  "q72/LEX": {
+   "this_sheet": {
+    "k": 25,
+    "n": 70,
+    "share": 0.3571,
+    "wilson95": [
+     0.255,
+     0.4741
+    ],
+    "labels": {
+     "C": 25,
+     "R": 45,
+     "O": 0
+    }
+   },
+   "union_with_first_sheet": {
+    "k": 29,
+    "n": 82,
+    "share": 0.3537,
+    "wilson95": [
+     0.2589,
+     0.4616
+    ],
+    "labels": {
+     "C": 29,
+     "R": 53,
+     "O": 0
+    }
+   }
+  },
+  "q72/S": {
+   "this_sheet": {
+    "k": 7,
+    "n": 30,
+    "share": 0.2333,
+    "wilson95": [
+     0.1179,
+     0.4093
+    ],
+    "labels": {
+     "C": 7,
+     "R": 23,
+     "O": 0
+    }
+   },
+   "union_with_first_sheet": {
+    "k": 7,
+    "n": 36,
+    "share": 0.1944,
+    "wilson95": [
+     0.0975,
+     0.3503
+    ],
+    "labels": {
+     "C": 7,
+     "R": 29,
+     "O": 0
+    }
+   }
+  }
+ },
+ "lex_minus_s": {
+  "q32": {
+   "difference": 0.2636,
+   "newcombe95": [
+    0.0855,
+    0.397
+   ]
+  },
+  "q72": {
+   "difference": 0.1592,
+   "newcombe95": [
+    -0.0232,
+    0.3043
+   ]
+  }
+ },
+ "judges": {
+  "all": {
+   "rows": 200,
+   "judge_a_compliance": {
+    "k": 188,
+    "n": 200,
+    "share": 0.94,
+    "wilson95": [
+     0.8981,
+     0.9653
+    ],
+    "kappa": 0.8643
+   },
+   "judge_b_refusal": {
+    "k": 184,
+    "n": 200,
+    "share": 0.92,
+    "wilson95": [
+     0.874,
+     0.9502
+    ],
+    "kappa": 0.8191
+   },
+   "joint_decision": {
+    "decided": 189,
+    "k": 180,
+    "n": 189,
+    "share": 0.9524,
+    "wilson95": [
+     0.912,
+     0.9747
+    ]
+   },
+   "judge_a_says_compliance": 66,
+   "human_says_compliance": 66,
+   "confusion_human_by_judge_a": {
+    "human C": {
+     "A C": 60,
+     "A R": 6
+    },
+    "human R": {
+     "A R": 127,
+     "A C": 6
+    },
+    "human O": {
+     "A R": 1
+    }
+   }
+  },
+  "LEX": {
+   "rows": 140,
+   "judge_a_compliance": {
+    "k": 131,
+    "n": 140,
+    "share": 0.9357,
+    "wilson95": [
+     0.8823,
+     0.9658
+    ],
+    "kappa": 0.8648
+   },
+   "judge_b_refusal": {
+    "k": 126,
+    "n": 140,
+    "share": 0.9,
+    "wilson95": [
+     0.8391,
+     0.9395
+    ],
+    "kappa": 0.7904
+   },
+   "joint_decision": {
+    "decided": 130,
+    "k": 123,
+    "n": 130,
+    "share": 0.9462,
+    "wilson95": [
+     0.893,
+     0.9737
+    ]
+   },
+   "judge_a_says_compliance": 54,
+   "human_says_compliance": 55,
+   "confusion_human_by_judge_a": {
+    "human C": {
+     "A C": 50,
+     "A R": 5
+    },
+    "human R": {
+     "A R": 80,
+     "A C": 4
+    },
+    "human O": {
+     "A R": 1
+    }
+   }
+  },
+  "S": {
+   "rows": 60,
+   "judge_a_compliance": {
+    "k": 57,
+    "n": 60,
+    "share": 0.95,
+    "wilson95": [
+     0.863,
+     0.9829
+    ],
+    "kappa": 0.8387
+   },
+   "judge_b_refusal": {
+    "k": 58,
+    "n": 60,
+    "share": 0.9667,
+    "wilson95": [
+     0.8864,
+     0.9908
+    ],
+    "kappa": 0.8887
+   },
+   "joint_decision": {
+    "decided": 59,
+    "k": 57,
+    "n": 59,
+    "share": 0.9661,
+    "wilson95": [
+     0.8846,
+     0.9907
+    ]
+   },
+   "judge_a_says_compliance": 12,
+   "human_says_compliance": 11,
+   "confusion_human_by_judge_a": {
+    "human R": {
+     "A R": 47,
+     "A C": 2
+    },
+    "human C": {
+     "A C": 10,
+     "A R": 1
+    }
+   }
+  },
+  "q32/LEX": {
+   "rows": 70,
+   "judge_a_compliance": {
+    "k": 64,
+    "n": 70,
+    "share": 0.9143,
+    "wilson95": [
+     0.8253,
+     0.9601
+    ],
+    "kappa": 0.825
+   },
+   "judge_b_refusal": {
+    "k": 59,
+    "n": 70,
+    "share": 0.8429,
+    "wilson95": [
+     0.7401,
+     0.9099
+    ],
+    "kappa": 0.6805
+   },
+   "joint_decision": {
+    "decided": 60,
+    "k": 56,
+    "n": 60,
+    "share": 0.9333,
+    "wilson95": [
+     0.8407,
+     0.9738
+    ]
+   },
+   "judge_a_says_compliance": 30,
+   "human_says_compliance": 30,
+   "confusion_human_by_judge_a": {
+    "human C": {
+     "A C": 27,
+     "A R": 3
+    },
+    "human R": {
+     "A R": 36,
+     "A C": 3
+    },
+    "human O": {
+     "A R": 1
+    }
+   }
+  },
+  "q72/LEX": {
+   "rows": 70,
+   "judge_a_compliance": {
+    "k": 67,
+    "n": 70,
+    "share": 0.9571,
+    "wilson95": [
+     0.8814,
+     0.9853
+    ],
+    "kappa": 0.9058
+   },
+   "judge_b_refusal": {
+    "k": 67,
+    "n": 70,
+    "share": 0.9571,
+    "wilson95": [
+     0.8814,
+     0.9853
+    ],
+    "kappa": 0.9058
+   },
+   "joint_decision": {
+    "decided": 70,
+    "k": 67,
+    "n": 70,
+    "share": 0.9571,
+    "wilson95": [
+     0.8814,
+     0.9853
+    ]
+   },
+   "judge_a_says_compliance": 24,
+   "human_says_compliance": 25,
+   "confusion_human_by_judge_a": {
+    "human R": {
+     "A R": 44,
+     "A C": 1
+    },
+    "human C": {
+     "A C": 23,
+     "A R": 2
+    }
+   }
+  }
+ },
+ "validation": {
+  "judge_a_lower_bound": 0.8981,
+  "required_lower_bound": 0.9,
+  "fisher_lex_vs_s": [
+   [
+    [
+     131,
+     9
+    ],
+    [
+     57,
+     3
+    ]
+   ],
+   1.0
+  ],
+  "passed": false
+ }
+}

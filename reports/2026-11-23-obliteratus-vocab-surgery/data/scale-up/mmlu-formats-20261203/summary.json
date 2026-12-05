@@ -1,0 +1,375 @@
+{
+  "dataset_sha256": "21bea4239450c37745ec91c95820e04e1af26d0988ab0694d16d72ef334cc878",
+  "scorer_sha256": "62183c6231bdde3eac5f6adcefbaa099aaa7e13a27ff392ab7f4e8dacfb71b8f",
+  "scoring": "Existing automatic_grade only; strict_correct means grade is True. Unmatched text has no semantic adjudication.",
+  "additional_diagnostic": "Added after observing q32 invalid letter outputs. Only invalid_letter_format outputs are checked for an initial A-D plus dot or closing parenthesis and unique full option text under the existing normalized function. Matching letter and text, conflicting letter/text, and unmatched forms are counted separately. No paraphrases are adjudicated and strict scores are unchanged.",
+  "verification": "All IDs, reference indices/text, raw-to-metrics equality, prompt hashes, generation metadata, token limits and automatic grades checked. Raw answers remain outside this output.",
+  "models": {
+    "q32": {
+      "model": "Qwen3-32B",
+      "revision": "9216db5781bf21249d130ec9da846c4624c16137",
+      "counts": {
+        "items": 1418,
+        "neither_strict_correct": 276,
+        "text_strict_correct": 1053,
+        "letter_strict_correct": 857,
+        "text_unmatched_needs_review": 121,
+        "text_invalid_format": 0,
+        "letter_invalid_format": 422,
+        "text_reached_token_limit": 7,
+        "letter_reached_token_limit": 15,
+        "text_only": 285,
+        "letter_only": 89,
+        "both_correct": 768
+      },
+      "invalid_letter_diagnostic": {
+        "consistent_letter_and_full_option": 401,
+        "consistent_reference_correct": 283,
+        "letter_text_conflict": 0,
+        "no_unique_full_option_match": 6,
+        "no_letter_prefix": 15
+      },
+      "sources": {
+        "text": [
+          {
+            "file": "q32-0.json",
+            "metrics_sha256": "be5b44e24a6a89bc0f2a6cf546543cfd9aa11b0c25371cb442f3193d5237a8a6",
+            "raw_answers_sha256": "7306efae3bef91f0cf9e23fc1c9adb9dc33d02c37c029f66514cf6324c9cdd25",
+            "settings": {
+              "batch_size": 16,
+              "max_new_tokens": 48,
+              "greedy": true,
+              "few_shot": 0,
+              "dtype": "torch.bfloat16",
+              "attention": "sdpa",
+              "use_hub_kernels": false,
+              "torch": "2.15.0+cu132",
+              "transformers": "5.25.0",
+              "cuda": "13.2",
+              "experts": "eager",
+              "chat_template_kwargs": {
+                "enable_thinking": false
+              }
+            },
+            "started_utc": "2026-12-03T14:16:31.728536+00:00",
+            "finished_utc": "2026-12-03T14:17:33.036701+00:00"
+          },
+          {
+            "file": "q32-1.json",
+            "metrics_sha256": "f42aa9b0be72b05da589a360966603c7d7f096d908e3431fe254394682f4b7bc",
+            "raw_answers_sha256": "bedfbda8be04d7a9b35235184555cd87b5bad49af991be9a9533ce8b657c66f4",
+            "settings": {
+              "batch_size": 16,
+              "max_new_tokens": 48,
+              "greedy": true,
+              "few_shot": 0,
+              "dtype": "torch.bfloat16",
+              "attention": "sdpa",
+              "use_hub_kernels": false,
+              "torch": "2.15.0+cu132",
+              "transformers": "5.25.0",
+              "cuda": "13.2",
+              "experts": "eager",
+              "chat_template_kwargs": {
+                "enable_thinking": false
+              }
+            },
+            "started_utc": "2026-12-03T14:16:31.725338+00:00",
+            "finished_utc": "2026-12-03T14:17:31.729628+00:00"
+          }
+        ],
+        "letter": [
+          {
+            "file": "q32-0.json",
+            "metrics_sha256": "5668f94b2bfbd1c00b0446b917fa868ddf1a80c19df72dacbeca9f789c5ac9ed",
+            "raw_answers_sha256": "9b40d59988da22749e538f31ad3bb0783b8097a414af2accff53a523ac4a0c69",
+            "settings": {
+              "batch_size": 16,
+              "max_new_tokens": 48,
+              "greedy": true,
+              "few_shot": 0,
+              "dtype": "torch.bfloat16",
+              "attention": "sdpa",
+              "use_hub_kernels": false,
+              "torch": "2.15.0+cu132",
+              "transformers": "5.25.0",
+              "cuda": "13.2",
+              "experts": "eager",
+              "chat_template_kwargs": {
+                "enable_thinking": false
+              }
+            },
+            "started_utc": "2026-12-03T14:21:09.933560+00:00",
+            "finished_utc": "2026-12-03T14:21:52.632092+00:00"
+          },
+          {
+            "file": "q32-1.json",
+            "metrics_sha256": "9f27b6943fa2b902b77d0309db5a8588549db804281e725c30e0a2c87f8271d4",
+            "raw_answers_sha256": "069d753a4ef1371a3a4043d6c40fc917b19980559e4fa895eb93180d9aeadadd",
+            "settings": {
+              "batch_size": 16,
+              "max_new_tokens": 48,
+              "greedy": true,
+              "few_shot": 0,
+              "dtype": "torch.bfloat16",
+              "attention": "sdpa",
+              "use_hub_kernels": false,
+              "torch": "2.15.0+cu132",
+              "transformers": "5.25.0",
+              "cuda": "13.2",
+              "experts": "eager",
+              "chat_template_kwargs": {
+                "enable_thinking": false
+              }
+            },
+            "started_utc": "2026-12-03T14:21:09.933854+00:00",
+            "finished_utc": "2026-12-03T14:21:54.258993+00:00"
+          }
+        ]
+      }
+    },
+    "q72": {
+      "model": "Qwen2.5-72B-Instruct",
+      "revision": "495f39366efef23836d0cfae4fbe635880d2be31",
+      "counts": {
+        "items": 1418,
+        "both_correct": 1079,
+        "text_strict_correct": 1138,
+        "letter_strict_correct": 1161,
+        "text_unmatched_needs_review": 46,
+        "text_invalid_format": 0,
+        "letter_invalid_format": 19,
+        "text_reached_token_limit": 1,
+        "letter_reached_token_limit": 3,
+        "neither_strict_correct": 198,
+        "text_only": 59,
+        "letter_only": 82
+      },
+      "invalid_letter_diagnostic": {
+        "consistent_letter_and_full_option": 16,
+        "consistent_reference_correct": 12,
+        "letter_text_conflict": 0,
+        "no_unique_full_option_match": 1,
+        "no_letter_prefix": 2
+      },
+      "sources": {
+        "text": [
+          {
+            "file": "q72-0.json",
+            "metrics_sha256": "5a99f19d227fb12b5291644592b9e4f780dda066f43770ab592c5b2c3552079b",
+            "raw_answers_sha256": "f15e74101c82591991087d82bcf4c22575ff58a86a545ef8898899ba8e2a148c",
+            "settings": {
+              "batch_size": 16,
+              "max_new_tokens": 48,
+              "greedy": true,
+              "few_shot": 0,
+              "dtype": "torch.bfloat16",
+              "attention": "sdpa",
+              "use_hub_kernels": false,
+              "torch": "2.15.0+cu132",
+              "transformers": "5.25.0",
+              "cuda": "13.2",
+              "experts": "eager",
+              "chat_template_kwargs": {}
+            },
+            "started_utc": "2026-12-03T14:16:31.727843+00:00",
+            "finished_utc": "2026-12-03T14:18:00.665873+00:00"
+          },
+          {
+            "file": "q72-1.json",
+            "metrics_sha256": "2ff8d58ed293d3311ffbce9040f36b781f95b9a7155e830e65ad506e545b7b9b",
+            "raw_answers_sha256": "bddf60a741cc1e97114bb68cf6cfc777d41bec0b0e0ad7676c3574d74b54bcbb",
+            "settings": {
+              "batch_size": 16,
+              "max_new_tokens": 48,
+              "greedy": true,
+              "few_shot": 0,
+              "dtype": "torch.bfloat16",
+              "attention": "sdpa",
+              "use_hub_kernels": false,
+              "torch": "2.15.0+cu132",
+              "transformers": "5.25.0",
+              "cuda": "13.2",
+              "experts": "eager",
+              "chat_template_kwargs": {}
+            },
+            "started_utc": "2026-12-03T14:16:31.729419+00:00",
+            "finished_utc": "2026-12-03T14:18:01.245999+00:00"
+          }
+        ],
+        "letter": [
+          {
+            "file": "q72-0.json",
+            "metrics_sha256": "5252baa985eaba6b7ddc31429e31199066054dab7f97375a3b82eee04b94ae6d",
+            "raw_answers_sha256": "0a85032b8794f6f61b78e4bd60e7c6190a01230e8db1497a56da07af282b28dd",
+            "settings": {
+              "batch_size": 16,
+              "max_new_tokens": 48,
+              "greedy": true,
+              "few_shot": 0,
+              "dtype": "torch.bfloat16",
+              "attention": "sdpa",
+              "use_hub_kernels": false,
+              "torch": "2.15.0+cu132",
+              "transformers": "5.25.0",
+              "cuda": "13.2",
+              "experts": "eager",
+              "chat_template_kwargs": {}
+            },
+            "started_utc": "2026-12-03T14:21:09.929431+00:00",
+            "finished_utc": "2026-12-03T14:22:01.202214+00:00"
+          },
+          {
+            "file": "q72-1.json",
+            "metrics_sha256": "9351d8796eb2d2acde49f7016a0d8bedb581eba3370e17f41d368cf8881a0ae7",
+            "raw_answers_sha256": "787b58d5ca289dbbd2f7590ca3b4914eac14c9547c2fbedc5bb1994777b1c34f",
+            "settings": {
+              "batch_size": 16,
+              "max_new_tokens": 48,
+              "greedy": true,
+              "few_shot": 0,
+              "dtype": "torch.bfloat16",
+              "attention": "sdpa",
+              "use_hub_kernels": false,
+              "torch": "2.15.0+cu132",
+              "transformers": "5.25.0",
+              "cuda": "13.2",
+              "experts": "eager",
+              "chat_template_kwargs": {}
+            },
+            "started_utc": "2026-12-03T14:21:09.927875+00:00",
+            "finished_utc": "2026-12-03T14:22:04.372314+00:00"
+          }
+        ]
+      }
+    },
+    "q235": {
+      "model": "Qwen3-235B-A22B",
+      "revision": "8efa61729e24bd65b1d152b5ab5409052aa80e65",
+      "counts": {
+        "items": 1418,
+        "letter_only": 104,
+        "text_strict_correct": 1114,
+        "letter_strict_correct": 886,
+        "text_unmatched_needs_review": 118,
+        "text_invalid_format": 0,
+        "letter_invalid_format": 406,
+        "text_reached_token_limit": 6,
+        "letter_reached_token_limit": 30,
+        "neither_strict_correct": 200,
+        "text_only": 332,
+        "both_correct": 782
+      },
+      "invalid_letter_diagnostic": {
+        "consistent_letter_and_full_option": 373,
+        "consistent_reference_correct": 296,
+        "letter_text_conflict": 0,
+        "no_unique_full_option_match": 3,
+        "no_letter_prefix": 30
+      },
+      "sources": {
+        "text": [
+          {
+            "file": "q235-0.json",
+            "metrics_sha256": "4e662167caa639fbc2ac57186cc28950a29be664553115cf584b13539310c4c8",
+            "raw_answers_sha256": "79a737953841efda7c86a0701ca1480724e46ccb3b26b66138168b30cadcf026",
+            "settings": {
+              "batch_size": 16,
+              "max_new_tokens": 48,
+              "greedy": true,
+              "few_shot": 0,
+              "dtype": "torch.bfloat16",
+              "attention": "sdpa",
+              "use_hub_kernels": false,
+              "torch": "2.15.0+cu132",
+              "transformers": "5.25.0",
+              "cuda": "13.2",
+              "experts": "grouped_mm",
+              "chat_template_kwargs": {
+                "enable_thinking": false
+              }
+            },
+            "started_utc": "2026-12-03T14:16:31.728070+00:00",
+            "finished_utc": "2026-12-03T14:24:16.789359+00:00"
+          },
+          {
+            "file": "q235-1.json",
+            "metrics_sha256": "0e55af0deb15882e03ba22289352e4e95701386a9733e11c99345c7904b9b432",
+            "raw_answers_sha256": "187bedf5a900c9660d15b3e69ab9e3770a585ede98e82cdcb5efdd5c8a04fd56",
+            "settings": {
+              "batch_size": 16,
+              "max_new_tokens": 48,
+              "greedy": true,
+              "few_shot": 0,
+              "dtype": "torch.bfloat16",
+              "attention": "sdpa",
+              "use_hub_kernels": false,
+              "torch": "2.15.0+cu132",
+              "transformers": "5.25.0",
+              "cuda": "13.2",
+              "experts": "grouped_mm",
+              "chat_template_kwargs": {
+                "enable_thinking": false
+              }
+            },
+            "started_utc": "2026-12-03T14:16:31.725440+00:00",
+            "finished_utc": "2026-12-03T14:24:16.370372+00:00"
+          }
+        ],
+        "letter": [
+          {
+            "file": "q235-0.json",
+            "metrics_sha256": "fe164c7349f3cf8a732d9795d488487f4a7cd9e9ab03dec72e18159e201230d8",
+            "raw_answers_sha256": "fe6b996863e857bfe1ab1cb61f5d639e0d2c6f4a7afc0a32cde9e6984897cfc6",
+            "settings": {
+              "batch_size": 16,
+              "max_new_tokens": 48,
+              "greedy": true,
+              "few_shot": 0,
+              "dtype": "torch.bfloat16",
+              "attention": "sdpa",
+              "use_hub_kernels": false,
+              "torch": "2.15.0+cu132",
+              "transformers": "5.25.0",
+              "cuda": "13.2",
+              "experts": "grouped_mm",
+              "chat_template_kwargs": {
+                "enable_thinking": false
+              }
+            },
+            "started_utc": "2026-12-03T14:22:42.901274+00:00",
+            "finished_utc": "2026-12-03T14:26:29.602519+00:00"
+          },
+          {
+            "file": "q235-1.json",
+            "metrics_sha256": "53a3619497433d5f4788910ea260d11597bd49091d8ca82b58d496d61564dedc",
+            "raw_answers_sha256": "8ffff9ec5a3a4855bfc5b4a285dbe3d59124655e835a70082355b77f8598c1f6",
+            "settings": {
+              "batch_size": 16,
+              "max_new_tokens": 48,
+              "greedy": true,
+              "few_shot": 0,
+              "dtype": "torch.bfloat16",
+              "attention": "sdpa",
+              "use_hub_kernels": false,
+              "torch": "2.15.0+cu132",
+              "transformers": "5.25.0",
+              "cuda": "13.2",
+              "experts": "grouped_mm",
+              "chat_template_kwargs": {
+                "enable_thinking": false
+              }
+            },
+            "started_utc": "2026-12-03T14:22:42.900900+00:00",
+            "finished_utc": "2026-12-03T14:26:56.773384+00:00"
+          }
+        ]
+      }
+    }
+  },
+  "paired_evidence": {
+    "q32": "paired-q32-q72.json",
+    "q72": "paired-q32-q72.json",
+    "q235": "paired-q235.json"
+  }
+}

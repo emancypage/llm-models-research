@@ -1,6 +1,7 @@
 # Vocabulary-row edit study: code and inputs
 
 Code for the [vocabulary-row edit study](../../reports/2026-11-23-obliteratus-vocab-surgery/results.md). The [protocol](../../reports/2026-11-23-obliteratus-vocab-surgery/PROTOCOL.md) defines the conditions and the scoring.
+The code of the lexical rerun is in [`followup`](followup/README.md), and the code of the runs on larger models is in [`scaleup`](scaleup/README.md).
 
 ## Requirements
 

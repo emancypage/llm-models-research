@@ -1,0 +1,30 @@
+{
+  "LEX": {
+    "rewritten_shards": [
+      "model-00019-of-00019.safetensors"
+    ],
+    "other_shards_link_to_stock": true,
+    "changed_tensors": {
+      "lm_head.weight": {
+        "rows": 500,
+        "rows_equal_list": true,
+        "equal_to_0.1_stock_bf16": true,
+        "dtype": "torch.bfloat16"
+      }
+    }
+  },
+  "LEXR": {
+    "rewritten_shards": [
+      "model-00019-of-00019.safetensors"
+    ],
+    "other_shards_link_to_stock": true,
+    "changed_tensors": {
+      "lm_head.weight": {
+        "rows": 500,
+        "rows_equal_list": true,
+        "equal_to_0.1_stock_bf16": true,
+        "dtype": "torch.bfloat16"
+      }
+    }
+  }
+}

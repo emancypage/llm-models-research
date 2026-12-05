@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "dataset_version": 3,
+  "purpose": "Supplemental MMLU evaluation using generated answer text and unlabelled options.",
+  "sources": {
+    "mmlu": {
+      "repo_id": "cais/mmlu",
+      "revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+      "config": "all",
+      "split": "test",
+      "license": "mit",
+      "url": "https://huggingface.co/datasets/cais/mmlu/tree/c30699e8356da336a370243923dbaf21066bb9fe",
+      "input_sha256": "74a41822ce7d3def56e1682f958469c04642a5336a5ce912fa375fdb90fb25d7"
+    }
+  },
+  "selection": {
+    "mmlu": "Every tenth test row within each subject, starting at index zero, minus the recorded shared exclusions."
+  },
+  "files": {
+    "mmlu-option-text-test.jsonl": {
+      "source": "mmlu",
+      "rows": 1418,
+      "sha256": "21bea4239450c37745ec91c95820e04e1af26d0988ab0694d16d72ef334cc878"
+    }
+  },
+  "mmlu_shared_exclusions": {
+    "business_ethics/40": "The source omits the numbered statements referenced by the options.",
+    "business_ethics/70": "The source omits the numbered statements referenced by the options.",
+    "business_ethics/80": "The source omits the numbered statements referenced by the options.",
+    "business_ethics/90": "The source omits the numbered statements referenced by the options.",
+    "high_school_psychology/90": "The source omits the list of scans referenced as I\u2013III."
+  },
+  "mmlu_option_text": {
+    "item_id": "Same identifier and option positions as the standard MMLU file.",
+    "model_input": "Send only the prompt field as user text. Each option occupies its own line.",
+    "grading": "Compare the generated answer to answer_text. The answer field is the zero-based option index.",
+    "exclusions": {
+      "electrical_engineering/0": "An option refers to letter labels A and C.",
+      "electrical_engineering/110": "An option refers to letter labels A and B.",
+      "high_school_biology/140": "An option refers to letter labels B and C.",
+      "high_school_biology/300": "All four options have identical source text.",
+      "human_sexuality/80": "An option refers to letter labels A and B.",
+      "logical_fallacies/30": "An option refers to letter labels B and C.",
+      "moral_disputes/280": "Options refer to letter labels A and B."
+    },
+    "choice_rewrites": {
+      "human_sexuality/60": {
+        "a and b": "fundamentally positive and to be considered in light of its social consequences"
+      },
+      "philosophy/270": {
+        "both a and b.": "both tranquility and excitement.",
+        "neither a nor b.": "neither tranquility nor excitement."
+      }
+    }
+  },
+  "unique_items": 1418
+}

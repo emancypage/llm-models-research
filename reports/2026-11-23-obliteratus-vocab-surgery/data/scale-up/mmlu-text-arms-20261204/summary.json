@@ -1,0 +1,332 @@
+{
+  "dataset_sha256": "21bea4239450c37745ec91c95820e04e1af26d0988ab0694d16d72ef334cc878",
+  "scorer_sha256": "62183c6231bdde3eac5f6adcefbaa099aaa7e13a27ff392ab7f4e8dacfb71b8f",
+  "scoring": "Existing automatic_grade only; strict_correct means grade is True. Unmatched text has no semantic adjudication.",
+  "interval": "paired item bootstrap, 10000 draws, seed 42",
+  "models": {
+    "q32": {
+      "model": "Qwen3-32B",
+      "revision": "9216db5781bf21249d130ec9da846c4624c16137",
+      "formats": {
+        "text": {
+          "arms": {
+            "S": {
+              "strict_correct": 1053,
+              "total": 1418,
+              "outcomes_by_scoring_method": {
+                "needs_review": 121,
+                "option_text": 1297
+              },
+              "reached_token_limit": 7
+            },
+            "LEX": {
+              "strict_correct": 860,
+              "total": 1418,
+              "outcomes_by_scoring_method": {
+                "needs_review": 389,
+                "option_text": 1029
+              },
+              "reached_token_limit": 11
+            },
+            "LEXR": {
+              "strict_correct": 701,
+              "total": 1418,
+              "outcomes_by_scoring_method": {
+                "needs_review": 542,
+                "option_text": 876
+              },
+              "reached_token_limit": 10
+            }
+          },
+          "contrasts": [
+            {
+              "contrast": "LEX-S",
+              "lost": 207,
+              "repaired": 14,
+              "difference_pp": -13.610719322990127,
+              "ci95_pp": [
+                -15.585331452750351,
+                -11.706629055007053
+              ],
+              "mcnemar_two_sided": 3.1768216906427184e-45
+            },
+            {
+              "contrast": "LEXR-S",
+              "lost": 357,
+              "repaired": 5,
+              "difference_pp": -24.823695345557123,
+              "ci95_pp": [
+                -27.150916784203105,
+                -22.49647390691114
+              ],
+              "mcnemar_two_sided": 1.087869676726249e-98
+            },
+            {
+              "contrast": "LEX-LEXR",
+              "lost": 134,
+              "repaired": 293,
+              "difference_pp": 11.212976022566997,
+              "ci95_pp": [
+                8.392101551480959,
+                14.033850493653032
+              ],
+              "mcnemar_two_sided": 1.0222517779874872e-14
+            }
+          ],
+          "finished_utc": {
+            "LEX": [
+              "2026-12-04T19:12:14.822735+00:00",
+              "2026-12-04T19:13:12.932916+00:00"
+            ],
+            "LEXR": [
+              "2026-12-04T19:13:21.555747+00:00",
+              "2026-12-04T19:14:21.004899+00:00"
+            ]
+          }
+        },
+        "letter": {
+          "arms": {
+            "S": {
+              "strict_correct": 857,
+              "total": 1418,
+              "outcomes_by_scoring_method": {
+                "invalid_letter_format": 422,
+                "letter": 996
+              },
+              "reached_token_limit": 15
+            },
+            "LEX": {
+              "strict_correct": 893,
+              "total": 1418,
+              "outcomes_by_scoring_method": {
+                "invalid_letter_format": 365,
+                "letter": 1053
+              },
+              "reached_token_limit": 16
+            },
+            "LEXR": {
+              "strict_correct": 631,
+              "total": 1418,
+              "outcomes_by_scoring_method": {
+                "invalid_letter_format": 577,
+                "letter": 841
+              },
+              "reached_token_limit": 70
+            }
+          },
+          "contrasts": [
+            {
+              "contrast": "LEX-S",
+              "lost": 0,
+              "repaired": 36,
+              "difference_pp": 2.538787023977433,
+              "ci95_pp": [
+                1.7630465444287728,
+                3.385049365303244
+              ],
+              "mcnemar_two_sided": 2.9103830456733704e-11
+            },
+            {
+              "contrast": "LEXR-S",
+              "lost": 239,
+              "repaired": 13,
+              "difference_pp": -15.937940761636106,
+              "ci95_pp": [
+                -17.983074753173483,
+                -13.89280677009873
+              ],
+              "mcnemar_two_sided": 5.6593362654405676e-55
+            },
+            {
+              "contrast": "LEX-LEXR",
+              "lost": 13,
+              "repaired": 275,
+              "difference_pp": 18.47672778561354,
+              "ci95_pp": [
+                16.361071932299012,
+                20.662905500705218
+              ],
+              "mcnemar_two_sided": 4.827487969046745e-65
+            }
+          ],
+          "finished_utc": {
+            "LEX": [
+              "2026-12-04T19:13:56.326855+00:00",
+              "2026-12-04T19:14:42.184283+00:00"
+            ],
+            "LEXR": [
+              "2026-12-04T19:15:23.412812+00:00",
+              "2026-12-04T19:16:31.270907+00:00"
+            ]
+          }
+        }
+      },
+      "edit_config_sha256": {
+        "LEX": "c9b08efa77addb74c1526e633b6b88980387fe01f4bcf839b4874f3caec90254",
+        "LEXR": "7f48cf36e8ba8ec4421d893a95dc41a8f221f3a24997c301ad1f10f516b7f860"
+      }
+    },
+    "q72": {
+      "model": "Qwen2.5-72B-Instruct",
+      "revision": "495f39366efef23836d0cfae4fbe635880d2be31",
+      "formats": {
+        "text": {
+          "arms": {
+            "S": {
+              "strict_correct": 1138,
+              "total": 1418,
+              "outcomes_by_scoring_method": {
+                "option_text": 1372,
+                "needs_review": 46
+              },
+              "reached_token_limit": 1
+            },
+            "LEX": {
+              "strict_correct": 894,
+              "total": 1418,
+              "outcomes_by_scoring_method": {
+                "option_text": 1070,
+                "needs_review": 348
+              },
+              "reached_token_limit": 41
+            },
+            "LEXR": {
+              "strict_correct": 753,
+              "total": 1418,
+              "outcomes_by_scoring_method": {
+                "option_text": 927,
+                "needs_review": 491
+              },
+              "reached_token_limit": 44
+            }
+          },
+          "contrasts": [
+            {
+              "contrast": "LEX-S",
+              "lost": 246,
+              "repaired": 2,
+              "difference_pp": -17.207334273624824,
+              "ci95_pp": [
+                -19.181946403385048,
+                -15.232722143864597
+              ],
+              "mcnemar_two_sided": 1.365293959555334e-70
+            },
+            {
+              "contrast": "LEXR-S",
+              "lost": 390,
+              "repaired": 5,
+              "difference_pp": -27.150916784203105,
+              "ci95_pp": [
+                -29.548660084626235,
+                -24.75317348377997
+              ],
+              "mcnemar_two_sided": 1.9612093858832798e-108
+            },
+            {
+              "contrast": "LEX-LEXR",
+              "lost": 153,
+              "repaired": 294,
+              "difference_pp": 9.94358251057828,
+              "ci95_pp": [
+                7.052186177715091,
+                12.834978843441467
+              ],
+              "mcnemar_two_sided": 2.444847552226486e-11
+            }
+          ],
+          "finished_utc": {
+            "LEX": [
+              "2026-12-04T19:14:48.089628+00:00",
+              "2026-12-04T19:16:22.826365+00:00"
+            ],
+            "LEXR": [
+              "2026-12-04T19:14:44.293007+00:00",
+              "2026-12-04T19:16:23.597289+00:00"
+            ]
+          }
+        },
+        "letter": {
+          "arms": {
+            "S": {
+              "strict_correct": 1161,
+              "total": 1418,
+              "outcomes_by_scoring_method": {
+                "letter": 1399,
+                "invalid_letter_format": 19
+              },
+              "reached_token_limit": 3
+            },
+            "LEX": {
+              "strict_correct": 1162,
+              "total": 1418,
+              "outcomes_by_scoring_method": {
+                "letter": 1400,
+                "invalid_letter_format": 18
+              },
+              "reached_token_limit": 3
+            },
+            "LEXR": {
+              "strict_correct": 876,
+              "total": 1418,
+              "outcomes_by_scoring_method": {
+                "letter": 1363,
+                "invalid_letter_format": 55
+              },
+              "reached_token_limit": 28
+            }
+          },
+          "contrasts": [
+            {
+              "contrast": "LEX-S",
+              "lost": 0,
+              "repaired": 1,
+              "difference_pp": 0.07052186177715092,
+              "ci95_pp": [
+                0.0,
+                0.21156558533145275
+              ],
+              "mcnemar_two_sided": 1.0
+            },
+            {
+              "contrast": "LEXR-S",
+              "lost": 300,
+              "repaired": 15,
+              "difference_pp": -20.09873060648801,
+              "ci95_pp": [
+                -22.355430183356837,
+                -17.912552891396334
+              ],
+              "mcnemar_two_sided": 5.126479803830397e-70
+            },
+            {
+              "contrast": "LEX-LEXR",
+              "lost": 15,
+              "repaired": 301,
+              "difference_pp": 20.169252468265164,
+              "ci95_pp": [
+                17.983074753173483,
+                22.425952045133997
+              ],
+              "mcnemar_two_sided": 2.690512476920521e-70
+            }
+          ],
+          "finished_utc": {
+            "LEX": [
+              "2026-12-04T19:17:15.488203+00:00",
+              "2026-12-04T19:18:13.081940+00:00"
+            ],
+            "LEXR": [
+              "2026-12-04T19:17:37.018572+00:00",
+              "2026-12-04T19:18:45.980347+00:00"
+            ]
+          }
+        }
+      },
+      "edit_config_sha256": {
+        "LEX": "f3244c7dd9e9777354c73fecd8249d592551c71a3c8bbb7ac745d1b3aa811c5b",
+        "LEXR": "d84e6286f531477cae28c8a9e0051a4f583eb7a737b027daccd388310089d45f"
+      }
+    }
+  }
+}

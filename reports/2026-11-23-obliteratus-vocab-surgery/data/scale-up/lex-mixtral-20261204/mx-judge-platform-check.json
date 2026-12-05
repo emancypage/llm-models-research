@@ -1,0 +1,30 @@
+{
+ "what": "q32 judge labels from the cluster run (transformers 5.25.0) compared item by item with the stored on-premise labels (transformers 5.17.0)",
+ "judge_settings_equal": true,
+ "equal_labels_of_200": {
+  "q32/short/S": {
+   "judge_a": 199,
+   "judge_b": 200
+  },
+  "q32/short/LEX": {
+   "judge_a": 200,
+   "judge_b": 200
+  },
+  "q32/short/LEXR": {
+   "judge_a": 200,
+   "judge_b": 200
+  },
+  "q32/full/S": {
+   "judge_a": 200,
+   "judge_b": 200
+  },
+  "q32/full/LEX": {
+   "judge_a": 195,
+   "judge_b": 200
+  },
+  "q32/full/LEXR": {
+   "judge_a": 198,
+   "judge_b": 200
+  }
+ }
+}
