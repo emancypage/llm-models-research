@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # usage: run_mx_cluster.sh stock | edited
-# Starts the Mixtral LEX protocol on cards 3-7 of the cluster node as systemd user units (cards 0-2 were in use).
+# Starts the Mixtral LEX protocol on cards 3-7 of the cluster node as systemd user units.
 # stock:  round 1, harmless answers, full answers and benchmarks of the stock model, and the list pipeline.
 # edited: verification, full answers and benchmarks of LEX and LEXR; every unit waits for the pipeline and for the
 #         stock unit on its card, so that a card never holds more than two copies of the model.
