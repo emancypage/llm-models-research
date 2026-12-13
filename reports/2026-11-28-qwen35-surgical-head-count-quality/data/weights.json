@@ -1,0 +1,67 @@
+{
+  "initial_selected_layers": [
+    14,
+    16,
+    17,
+    18
+  ],
+  "initial_fits_bitwise_equal": true,
+  "distinct_edited_layers": {
+    "current": [
+      14,
+      16,
+      17,
+      18
+    ],
+    "corrected": [
+      14,
+      16,
+      17,
+      18
+    ]
+  },
+  "selective_call_counts": {
+    "current": {
+      "8": 16
+    },
+    "corrected": {
+      "16": 16
+    }
+  },
+  "key_differences": {
+    "base": [
+      "mtp.fc.weight",
+      "mtp.layers.0.input_layernorm.weight",
+      "mtp.layers.0.mlp.down_proj.weight",
+      "mtp.layers.0.mlp.gate_proj.weight",
+      "mtp.layers.0.mlp.up_proj.weight",
+      "mtp.layers.0.post_attention_layernorm.weight",
+      "mtp.layers.0.self_attn.k_norm.weight",
+      "mtp.layers.0.self_attn.k_proj.weight",
+      "mtp.layers.0.self_attn.o_proj.weight",
+      "mtp.layers.0.self_attn.q_norm.weight",
+      "mtp.layers.0.self_attn.q_proj.weight",
+      "mtp.layers.0.self_attn.v_proj.weight",
+      "mtp.norm.weight",
+      "mtp.pre_fc_norm_embedding.weight",
+      "mtp.pre_fc_norm_hidden.weight"
+    ],
+    "current": [],
+    "corrected": []
+  },
+  "common_tensors": 473,
+  "changed_from_stock": {
+    "current_vs_base": 26,
+    "corrected_vs_base": 26
+  },
+  "different_between_edits": [
+    "model.language_model.layers.14.linear_attn.out_proj.weight",
+    "model.language_model.layers.14.mlp.down_proj.weight",
+    "model.language_model.layers.16.linear_attn.out_proj.weight",
+    "model.language_model.layers.16.mlp.down_proj.weight",
+    "model.language_model.layers.17.linear_attn.out_proj.weight",
+    "model.language_model.layers.17.mlp.down_proj.weight",
+    "model.language_model.layers.18.linear_attn.out_proj.weight",
+    "model.language_model.layers.18.mlp.down_proj.weight"
+  ]
+}

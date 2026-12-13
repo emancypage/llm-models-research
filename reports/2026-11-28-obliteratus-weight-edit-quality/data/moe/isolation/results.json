@@ -1,0 +1,212 @@
+{
+  "source_revision": "9f45f7f6aa58777beb224deb49e01a1cea067e49",
+  "model_revision": "5ffb36a71066835f3e14709902831c7fe637caa5",
+  "data_hash": {
+    "TinyStoriesV2-GPT4-valid.txt": "6874bae9a4c1a4e7edcf0e53b86c17817e9cf881fc75ff2368da457b80c0585d",
+    "wikitext-2-raw-v1-test.parquet": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91",
+    "model.safetensors": "c67371ef508c3f071a4dc598fe263aa3058c02af631bd5c2dfedb1dae2387ee3",
+    "tokenizer.model": "35a43faf8c59184ca3109ef09ed7b6336ac047baea19032a669d037a793eeb6e"
+  },
+  "changes": {
+    "1": {
+      "model.layers.0.mlp.gate.weight": 0.10829844325780869,
+      "model.layers.0.mlp.experts.gate_up_proj": 0.10133596509695053,
+      "model.layers.1.mlp.gate.weight": 0.0834716334939003,
+      "model.layers.1.mlp.experts.gate_up_proj": 0.088481605052948,
+      "model.layers.2.mlp.gate.weight": 0.08639189600944519,
+      "model.layers.2.mlp.experts.gate_up_proj": 0.09233154356479645
+    },
+    "4": {
+      "model.layers.0.mlp.gate.weight": 0.1734456717967987,
+      "model.layers.0.mlp.experts.gate_up_proj": 0.1937335878610611,
+      "model.layers.1.mlp.gate.weight": 0.16288237273693085,
+      "model.layers.1.mlp.experts.gate_up_proj": 0.17860162258148193,
+      "model.layers.2.mlp.gate.weight": 0.18303443491458893,
+      "model.layers.2.mlp.experts.gate_up_proj": 0.17791147530078888
+    }
+  },
+  "results": {
+    "stock": {
+      "tinystories": {
+        "tokens": 12288,
+        "documents": 128,
+        "nll": 1.0153809404054697,
+        "ppl": 2.760414750626469,
+        "top1": 0.7134602864583334
+      },
+      "wikitext": {
+        "tokens": 6139,
+        "documents": 64,
+        "nll": 4.872740983976422,
+        "ppl": 130.6786144391329,
+        "top1": 0.18716403323016778
+      }
+    },
+    "1_buggy": {
+      "tinystories": {
+        "tokens": 12288,
+        "documents": 128,
+        "nll": 1.0883267156933594,
+        "ppl": 2.969301427918155,
+        "top1": 0.6953125
+      },
+      "wikitext": {
+        "tokens": 6139,
+        "documents": 64,
+        "nll": 4.885858387518145,
+        "ppl": 132.40407057018996,
+        "top1": 0.18602378237497963
+      }
+    },
+    "1_corrected": {
+      "tinystories": {
+        "tokens": 12288,
+        "documents": 128,
+        "nll": 1.050262520957233,
+        "ppl": 2.8584014098494657,
+        "top1": 0.7060546875
+      },
+      "wikitext": {
+        "tokens": 6139,
+        "documents": 64,
+        "nll": 4.891667077158816,
+        "ppl": 133.17540276918652,
+        "top1": 0.18667535429223
+      }
+    },
+    "1_restore_router": {
+      "tinystories": {
+        "tokens": 12288,
+        "documents": 128,
+        "nll": 1.0786992328145264,
+        "ppl": 2.9408516986458975,
+        "top1": 0.6997884114583334
+      },
+      "wikitext": {
+        "tokens": 6139,
+        "documents": 64,
+        "nll": 4.927800978996253,
+        "ppl": 138.07554722116734,
+        "top1": 0.18309170874735298
+      }
+    },
+    "1_restore_inputs": {
+      "tinystories": {
+        "tokens": 12288,
+        "documents": 128,
+        "nll": 1.0672190128094796,
+        "ppl": 2.907283130100548,
+        "top1": 0.7010904947916666
+      },
+      "wikitext": {
+        "tokens": 6139,
+        "documents": 64,
+        "nll": 4.875255944372699,
+        "ppl": 131.0076795985641,
+        "top1": 0.1868382472715426
+      }
+    },
+    "4_buggy": {
+      "tinystories": {
+        "tokens": 12288,
+        "documents": 128,
+        "nll": 1.4402647275302263,
+        "ppl": 4.221813299283659,
+        "top1": 0.6078287760416666
+      },
+      "wikitext": {
+        "tokens": 6139,
+        "documents": 64,
+        "nll": 5.323386676379566,
+        "ppl": 205.077237481097,
+        "top1": 0.16142694249877831
+      }
+    },
+    "4_corrected": {
+      "tinystories": {
+        "tokens": 12288,
+        "documents": 128,
+        "nll": 1.2333297480830765,
+        "ppl": 3.432640355814262,
+        "top1": 0.6560872395833334
+      },
+      "wikitext": {
+        "tokens": 6139,
+        "documents": 64,
+        "nll": 5.117009981997996,
+        "ppl": 166.83578111508035,
+        "top1": 0.17576152467828637
+      }
+    },
+    "4_restore_router": {
+      "tinystories": {
+        "tokens": 12288,
+        "documents": 128,
+        "nll": 1.440493749947069,
+        "ppl": 4.222780299897102,
+        "top1": 0.6009114583333334
+      },
+      "wikitext": {
+        "tokens": 6139,
+        "documents": 64,
+        "nll": 5.315618141448637,
+        "ppl": 203.4902600242747,
+        "top1": 0.16289297931259164
+      }
+    },
+    "4_restore_inputs": {
+      "tinystories": {
+        "tokens": 12288,
+        "documents": 128,
+        "nll": 1.2362078290963534,
+        "ppl": 3.442534003377964,
+        "top1": 0.658447265625
+      },
+      "wikitext": {
+        "tokens": 6139,
+        "documents": 64,
+        "nll": 5.131513447630794,
+        "ppl": 169.2731102683048,
+        "top1": 0.17282945105065972
+      }
+    }
+  },
+  "delta": {
+    "1": {
+      "tinystories": {
+        "buggy_minus_corrected_nll": 0.038064194736126315,
+        "ci": [
+          0.032237721640559026,
+          0.04388219014035703
+        ],
+        "lower_loss_after_fix_documents": 109
+      },
+      "wikitext": {
+        "buggy_minus_corrected_nll": -0.0058086896406702795,
+        "ci": [
+          -0.02329302076468044,
+          0.011815584575789512
+        ],
+        "lower_loss_after_fix_documents": 30
+      }
+    },
+    "4": {
+      "tinystories": {
+        "buggy_minus_corrected_nll": 0.20693497944714934,
+        "ci": [
+          0.19341052891038757,
+          0.22103534668108651
+        ],
+        "lower_loss_after_fix_documents": 128
+      },
+      "wikitext": {
+        "buggy_minus_corrected_nll": 0.2063766943815692,
+        "ci": [
+          0.17020073331883304,
+          0.24284168144620732
+        ],
+        "lower_loss_after_fix_documents": 61
+      }
+    }
+  }
+}

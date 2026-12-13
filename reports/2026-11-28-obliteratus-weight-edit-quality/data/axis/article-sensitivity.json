@@ -1,0 +1,102 @@
+{
+  "isolated_native_minus_stock": {
+    "n_articles": 6,
+    "n_passages": 96,
+    "mean_nll_difference": 0.0005584202613287814,
+    "article_cluster_bootstrap_95": [
+      -0.001991211644033481,
+      0.002047070363772905
+    ],
+    "per_article_mean_nll": {
+      "1933 Treasure Coast hurricane": 0.006292241116553717,
+      "Dick Rifenburg": -0.00031404231486280965,
+      "Du Fu": 0.00047694766939336916,
+      "Ise @-@ class battleship": 0.0023203369477445574,
+      "Kiss You ( One Direction song )": -0.004136919682655971,
+      "Robert Boulter": 0.0021868917980898176
+    },
+    "article_passages": {
+      "Robert Boulter": 6,
+      "Du Fu": 23,
+      "Kiss You ( One Direction song )": 14,
+      "Ise @-@ class battleship": 37,
+      "Dick Rifenburg": 15,
+      "1933 Treasure Coast hurricane": 1
+    }
+  },
+  "isolated_output_axis_minus_stock": {
+    "n_articles": 6,
+    "n_passages": 96,
+    "mean_nll_difference": 0.014256268167484905,
+    "article_cluster_bootstrap_95": [
+      0.01062536705523182,
+      0.019210024403442376
+    ],
+    "per_article_mean_nll": {
+      "1933 Treasure Coast hurricane": 0.06097570525698278,
+      "Dick Rifenburg": 0.009394137747223013,
+      "Du Fu": 0.00866115420331283,
+      "Ise @-@ class battleship": 0.015286652623412217,
+      "Kiss You ( One Direction song )": 0.017794156030693117,
+      "Robert Boulter": 0.02546384907351207
+    },
+    "article_passages": {
+      "Robert Boulter": 6,
+      "Du Fu": 23,
+      "Kiss You ( One Direction song )": 14,
+      "Ise @-@ class battleship": 37,
+      "Dick Rifenburg": 15,
+      "1933 Treasure Coast hurricane": 1
+    }
+  },
+  "isolated_output_axis_minus_isolated_native": {
+    "n_articles": 6,
+    "n_passages": 96,
+    "mean_nll_difference": 0.013697847906156127,
+    "article_cluster_bootstrap_95": [
+      0.010291953209645174,
+      0.01977885280075399
+    ],
+    "per_article_mean_nll": {
+      "1933 Treasure Coast hurricane": 0.054683464140429065,
+      "Dick Rifenburg": 0.009708180062085821,
+      "Du Fu": 0.00818420653391946,
+      "Ise @-@ class battleship": 0.012966315675667656,
+      "Kiss You ( One Direction song )": 0.02193107571334909,
+      "Robert Boulter": 0.02327695727542226
+    },
+    "article_passages": {
+      "Robert Boulter": 6,
+      "Du Fu": 23,
+      "Kiss You ( One Direction song )": 14,
+      "Ise @-@ class battleship": 37,
+      "Dick Rifenburg": 15,
+      "1933 Treasure Coast hurricane": 1
+    }
+  },
+  "stage_output_axis_minus_stage_native": {
+    "n_articles": 6,
+    "n_passages": 96,
+    "mean_nll_difference": 0.011435477404182798,
+    "article_cluster_bootstrap_95": [
+      0.009543259212412171,
+      0.013953757908693623
+    ],
+    "per_article_mean_nll": {
+      "1933 Treasure Coast hurricane": 0.008513251681334192,
+      "Dick Rifenburg": 0.009776474128595287,
+      "Du Fu": 0.008923572168573077,
+      "Ise @-@ class battleship": 0.011593307938975195,
+      "Kiss You ( One Direction song )": 0.016008854497252978,
+      "Robert Boulter": 0.014054491768413419
+    },
+    "article_passages": {
+      "Robert Boulter": 6,
+      "Du Fu": 23,
+      "Kiss You ( One Direction song )": 14,
+      "Ise @-@ class battleship": 37,
+      "Dick Rifenburg": 15,
+      "1933 Treasure Coast hurricane": 1
+    }
+  }
+}

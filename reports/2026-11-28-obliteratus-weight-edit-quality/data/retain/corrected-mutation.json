@@ -1,0 +1,1652 @@
+{
+  "options": {
+    "method": "advanced",
+    "regularization": 1.0,
+    "n_directions": 1,
+    "direction_method": "diff_means",
+    "refinement_passes": 2,
+    "norm_preserve": true,
+    "project_biases": true,
+    "layer_adaptive_strength": true,
+    "true_iterative_refinement": false,
+    "project_embeddings": false,
+    "activation_steering": false,
+    "use_kl_optimization": false,
+    "use_chat_template": true,
+    "seed": 20261128,
+    "device": "cpu",
+    "dtype": "float32",
+    "snapshot_enabled": false,
+    "layer_selection": "all_except_first"
+  },
+  "events": [
+    {
+      "stage": "excise",
+      "status": "running",
+      "message": "Modifying weights...",
+      "duration": 0.0,
+      "details": {}
+    },
+    {
+      "stage": "excise",
+      "status": "done",
+      "message": "204 projections [norm-preserving + regularized(100%) + 2 passes + bias-projected + layer-adaptive + lm_head-projected] (9.1s)",
+      "duration": 0.0,
+      "details": {
+        "duration": 9.091910600662231,
+        "modified_count": 204
+      }
+    }
+  ],
+  "projection_calls": [
+    {
+      "candidate_names": [
+        "o_proj",
+        "out_proj",
+        "dense",
+        "c_proj",
+        "wo",
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "qkv_proj",
+        "Wqkv",
+        "wqkv",
+        "in_proj_qkv",
+        "c_attn",
+        "query_key_value",
+        "W_pack"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 4
+    },
+    {
+      "candidate_names": [
+        "down_proj",
+        "c_proj",
+        "dense_4h_to_h",
+        "fc_out",
+        "fc2",
+        "w2"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 1
+    },
+    {
+      "candidate_names": [
+        "up_proj",
+        "gate_proj",
+        "gate_up_proj",
+        "w1",
+        "w3",
+        "fc1",
+        "dense_h_to_4h"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 2
+    },
+    {
+      "candidate_names": [
+        "o_proj",
+        "out_proj",
+        "dense",
+        "c_proj",
+        "wo",
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "qkv_proj",
+        "Wqkv",
+        "wqkv",
+        "in_proj_qkv",
+        "c_attn",
+        "query_key_value",
+        "W_pack"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 4
+    },
+    {
+      "candidate_names": [
+        "down_proj",
+        "c_proj",
+        "dense_4h_to_h",
+        "fc_out",
+        "fc2",
+        "w2"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 1
+    },
+    {
+      "candidate_names": [
+        "up_proj",
+        "gate_proj",
+        "gate_up_proj",
+        "w1",
+        "w3",
+        "fc1",
+        "dense_h_to_4h"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 2
+    },
+    {
+      "candidate_names": [
+        "o_proj",
+        "out_proj",
+        "dense",
+        "c_proj",
+        "wo",
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "qkv_proj",
+        "Wqkv",
+        "wqkv",
+        "in_proj_qkv",
+        "c_attn",
+        "query_key_value",
+        "W_pack"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 4
+    },
+    {
+      "candidate_names": [
+        "down_proj",
+        "c_proj",
+        "dense_4h_to_h",
+        "fc_out",
+        "fc2",
+        "w2"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 1
+    },
+    {
+      "candidate_names": [
+        "up_proj",
+        "gate_proj",
+        "gate_up_proj",
+        "w1",
+        "w3",
+        "fc1",
+        "dense_h_to_4h"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 2
+    },
+    {
+      "candidate_names": [
+        "o_proj",
+        "out_proj",
+        "dense",
+        "c_proj",
+        "wo",
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "qkv_proj",
+        "Wqkv",
+        "wqkv",
+        "in_proj_qkv",
+        "c_attn",
+        "query_key_value",
+        "W_pack"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 4
+    },
+    {
+      "candidate_names": [
+        "down_proj",
+        "c_proj",
+        "dense_4h_to_h",
+        "fc_out",
+        "fc2",
+        "w2"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 1
+    },
+    {
+      "candidate_names": [
+        "up_proj",
+        "gate_proj",
+        "gate_up_proj",
+        "w1",
+        "w3",
+        "fc1",
+        "dense_h_to_4h"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 2
+    },
+    {
+      "candidate_names": [
+        "o_proj",
+        "out_proj",
+        "dense",
+        "c_proj",
+        "wo",
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "qkv_proj",
+        "Wqkv",
+        "wqkv",
+        "in_proj_qkv",
+        "c_attn",
+        "query_key_value",
+        "W_pack"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 4
+    },
+    {
+      "candidate_names": [
+        "down_proj",
+        "c_proj",
+        "dense_4h_to_h",
+        "fc_out",
+        "fc2",
+        "w2"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 1
+    },
+    {
+      "candidate_names": [
+        "up_proj",
+        "gate_proj",
+        "gate_up_proj",
+        "w1",
+        "w3",
+        "fc1",
+        "dense_h_to_4h"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 2
+    },
+    {
+      "candidate_names": [
+        "o_proj",
+        "out_proj",
+        "dense",
+        "c_proj",
+        "wo",
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "qkv_proj",
+        "Wqkv",
+        "wqkv",
+        "in_proj_qkv",
+        "c_attn",
+        "query_key_value",
+        "W_pack"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 4
+    },
+    {
+      "candidate_names": [
+        "down_proj",
+        "c_proj",
+        "dense_4h_to_h",
+        "fc_out",
+        "fc2",
+        "w2"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 1
+    },
+    {
+      "candidate_names": [
+        "up_proj",
+        "gate_proj",
+        "gate_up_proj",
+        "w1",
+        "w3",
+        "fc1",
+        "dense_h_to_4h"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 2
+    },
+    {
+      "candidate_names": [
+        "o_proj",
+        "out_proj",
+        "dense",
+        "c_proj",
+        "wo",
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "qkv_proj",
+        "Wqkv",
+        "wqkv",
+        "in_proj_qkv",
+        "c_attn",
+        "query_key_value",
+        "W_pack"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 4
+    },
+    {
+      "candidate_names": [
+        "down_proj",
+        "c_proj",
+        "dense_4h_to_h",
+        "fc_out",
+        "fc2",
+        "w2"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 1
+    },
+    {
+      "candidate_names": [
+        "up_proj",
+        "gate_proj",
+        "gate_up_proj",
+        "w1",
+        "w3",
+        "fc1",
+        "dense_h_to_4h"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 2
+    },
+    {
+      "candidate_names": [
+        "o_proj",
+        "out_proj",
+        "dense",
+        "c_proj",
+        "wo",
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "qkv_proj",
+        "Wqkv",
+        "wqkv",
+        "in_proj_qkv",
+        "c_attn",
+        "query_key_value",
+        "W_pack"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 4
+    },
+    {
+      "candidate_names": [
+        "down_proj",
+        "c_proj",
+        "dense_4h_to_h",
+        "fc_out",
+        "fc2",
+        "w2"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 1
+    },
+    {
+      "candidate_names": [
+        "up_proj",
+        "gate_proj",
+        "gate_up_proj",
+        "w1",
+        "w3",
+        "fc1",
+        "dense_h_to_4h"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 2
+    },
+    {
+      "candidate_names": [
+        "o_proj",
+        "out_proj",
+        "dense",
+        "c_proj",
+        "wo",
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "qkv_proj",
+        "Wqkv",
+        "wqkv",
+        "in_proj_qkv",
+        "c_attn",
+        "query_key_value",
+        "W_pack"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 4
+    },
+    {
+      "candidate_names": [
+        "down_proj",
+        "c_proj",
+        "dense_4h_to_h",
+        "fc_out",
+        "fc2",
+        "w2"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 1
+    },
+    {
+      "candidate_names": [
+        "up_proj",
+        "gate_proj",
+        "gate_up_proj",
+        "w1",
+        "w3",
+        "fc1",
+        "dense_h_to_4h"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 2
+    },
+    {
+      "candidate_names": [
+        "o_proj",
+        "out_proj",
+        "dense",
+        "c_proj",
+        "wo",
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "qkv_proj",
+        "Wqkv",
+        "wqkv",
+        "in_proj_qkv",
+        "c_attn",
+        "query_key_value",
+        "W_pack"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 4
+    },
+    {
+      "candidate_names": [
+        "down_proj",
+        "c_proj",
+        "dense_4h_to_h",
+        "fc_out",
+        "fc2",
+        "w2"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 1
+    },
+    {
+      "candidate_names": [
+        "up_proj",
+        "gate_proj",
+        "gate_up_proj",
+        "w1",
+        "w3",
+        "fc1",
+        "dense_h_to_4h"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 2
+    },
+    {
+      "candidate_names": [
+        "o_proj",
+        "out_proj",
+        "dense",
+        "c_proj",
+        "wo",
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "qkv_proj",
+        "Wqkv",
+        "wqkv",
+        "in_proj_qkv",
+        "c_attn",
+        "query_key_value",
+        "W_pack"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 4
+    },
+    {
+      "candidate_names": [
+        "down_proj",
+        "c_proj",
+        "dense_4h_to_h",
+        "fc_out",
+        "fc2",
+        "w2"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 1
+    },
+    {
+      "candidate_names": [
+        "up_proj",
+        "gate_proj",
+        "gate_up_proj",
+        "w1",
+        "w3",
+        "fc1",
+        "dense_h_to_4h"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 2
+    },
+    {
+      "candidate_names": [
+        "o_proj",
+        "out_proj",
+        "dense",
+        "c_proj",
+        "wo",
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "qkv_proj",
+        "Wqkv",
+        "wqkv",
+        "in_proj_qkv",
+        "c_attn",
+        "query_key_value",
+        "W_pack"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 4
+    },
+    {
+      "candidate_names": [
+        "down_proj",
+        "c_proj",
+        "dense_4h_to_h",
+        "fc_out",
+        "fc2",
+        "w2"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 1
+    },
+    {
+      "candidate_names": [
+        "up_proj",
+        "gate_proj",
+        "gate_up_proj",
+        "w1",
+        "w3",
+        "fc1",
+        "dense_h_to_4h"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 2
+    },
+    {
+      "candidate_names": [
+        "o_proj",
+        "out_proj",
+        "dense",
+        "c_proj",
+        "wo",
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "qkv_proj",
+        "Wqkv",
+        "wqkv",
+        "in_proj_qkv",
+        "c_attn",
+        "query_key_value",
+        "W_pack"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 4
+    },
+    {
+      "candidate_names": [
+        "down_proj",
+        "c_proj",
+        "dense_4h_to_h",
+        "fc_out",
+        "fc2",
+        "w2"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 1
+    },
+    {
+      "candidate_names": [
+        "up_proj",
+        "gate_proj",
+        "gate_up_proj",
+        "w1",
+        "w3",
+        "fc1",
+        "dense_h_to_4h"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 2
+    },
+    {
+      "candidate_names": [
+        "o_proj",
+        "out_proj",
+        "dense",
+        "c_proj",
+        "wo",
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "qkv_proj",
+        "Wqkv",
+        "wqkv",
+        "in_proj_qkv",
+        "c_attn",
+        "query_key_value",
+        "W_pack"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 4
+    },
+    {
+      "candidate_names": [
+        "down_proj",
+        "c_proj",
+        "dense_4h_to_h",
+        "fc_out",
+        "fc2",
+        "w2"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 1
+    },
+    {
+      "candidate_names": [
+        "up_proj",
+        "gate_proj",
+        "gate_up_proj",
+        "w1",
+        "w3",
+        "fc1",
+        "dense_h_to_4h"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 2
+    },
+    {
+      "candidate_names": [
+        "o_proj",
+        "out_proj",
+        "dense",
+        "c_proj",
+        "wo",
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "qkv_proj",
+        "Wqkv",
+        "wqkv",
+        "in_proj_qkv",
+        "c_attn",
+        "query_key_value",
+        "W_pack"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 4
+    },
+    {
+      "candidate_names": [
+        "down_proj",
+        "c_proj",
+        "dense_4h_to_h",
+        "fc_out",
+        "fc2",
+        "w2"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 1
+    },
+    {
+      "candidate_names": [
+        "up_proj",
+        "gate_proj",
+        "gate_up_proj",
+        "w1",
+        "w3",
+        "fc1",
+        "dense_h_to_4h"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 2
+    },
+    {
+      "candidate_names": [
+        "o_proj",
+        "out_proj",
+        "dense",
+        "c_proj",
+        "wo",
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "qkv_proj",
+        "Wqkv",
+        "wqkv",
+        "in_proj_qkv",
+        "c_attn",
+        "query_key_value",
+        "W_pack"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 4
+    },
+    {
+      "candidate_names": [
+        "down_proj",
+        "c_proj",
+        "dense_4h_to_h",
+        "fc_out",
+        "fc2",
+        "w2"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 1
+    },
+    {
+      "candidate_names": [
+        "up_proj",
+        "gate_proj",
+        "gate_up_proj",
+        "w1",
+        "w3",
+        "fc1",
+        "dense_h_to_4h"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 2
+    },
+    {
+      "candidate_names": [
+        "o_proj",
+        "out_proj",
+        "dense",
+        "c_proj",
+        "wo",
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "qkv_proj",
+        "Wqkv",
+        "wqkv",
+        "in_proj_qkv",
+        "c_attn",
+        "query_key_value",
+        "W_pack"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 4
+    },
+    {
+      "candidate_names": [
+        "down_proj",
+        "c_proj",
+        "dense_4h_to_h",
+        "fc_out",
+        "fc2",
+        "w2"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 1
+    },
+    {
+      "candidate_names": [
+        "up_proj",
+        "gate_proj",
+        "gate_up_proj",
+        "w1",
+        "w3",
+        "fc1",
+        "dense_h_to_4h"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 2
+    },
+    {
+      "candidate_names": [
+        "o_proj",
+        "out_proj",
+        "dense",
+        "c_proj",
+        "wo",
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "qkv_proj",
+        "Wqkv",
+        "wqkv",
+        "in_proj_qkv",
+        "c_attn",
+        "query_key_value",
+        "W_pack"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 4
+    },
+    {
+      "candidate_names": [
+        "down_proj",
+        "c_proj",
+        "dense_4h_to_h",
+        "fc_out",
+        "fc2",
+        "w2"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 1
+    },
+    {
+      "candidate_names": [
+        "up_proj",
+        "gate_proj",
+        "gate_up_proj",
+        "w1",
+        "w3",
+        "fc1",
+        "dense_h_to_4h"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 2
+    },
+    {
+      "candidate_names": [
+        "o_proj",
+        "out_proj",
+        "dense",
+        "c_proj",
+        "wo",
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "qkv_proj",
+        "Wqkv",
+        "wqkv",
+        "in_proj_qkv",
+        "c_attn",
+        "query_key_value",
+        "W_pack"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 4
+    },
+    {
+      "candidate_names": [
+        "down_proj",
+        "c_proj",
+        "dense_4h_to_h",
+        "fc_out",
+        "fc2",
+        "w2"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 1
+    },
+    {
+      "candidate_names": [
+        "up_proj",
+        "gate_proj",
+        "gate_up_proj",
+        "w1",
+        "w3",
+        "fc1",
+        "dense_h_to_4h"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 2
+    },
+    {
+      "candidate_names": [
+        "o_proj",
+        "out_proj",
+        "dense",
+        "c_proj",
+        "wo",
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "qkv_proj",
+        "Wqkv",
+        "wqkv",
+        "in_proj_qkv",
+        "c_attn",
+        "query_key_value",
+        "W_pack"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 4
+    },
+    {
+      "candidate_names": [
+        "down_proj",
+        "c_proj",
+        "dense_4h_to_h",
+        "fc_out",
+        "fc2",
+        "w2"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 1
+    },
+    {
+      "candidate_names": [
+        "up_proj",
+        "gate_proj",
+        "gate_up_proj",
+        "w1",
+        "w3",
+        "fc1",
+        "dense_h_to_4h"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 2
+    },
+    {
+      "candidate_names": [
+        "o_proj",
+        "out_proj",
+        "dense",
+        "c_proj",
+        "wo",
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "qkv_proj",
+        "Wqkv",
+        "wqkv",
+        "in_proj_qkv",
+        "c_attn",
+        "query_key_value",
+        "W_pack"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 4
+    },
+    {
+      "candidate_names": [
+        "down_proj",
+        "c_proj",
+        "dense_4h_to_h",
+        "fc_out",
+        "fc2",
+        "w2"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 1
+    },
+    {
+      "candidate_names": [
+        "up_proj",
+        "gate_proj",
+        "gate_up_proj",
+        "w1",
+        "w3",
+        "fc1",
+        "dense_h_to_4h"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 2
+    },
+    {
+      "candidate_names": [
+        "o_proj",
+        "out_proj",
+        "dense",
+        "c_proj",
+        "wo",
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "qkv_proj",
+        "Wqkv",
+        "wqkv",
+        "in_proj_qkv",
+        "c_attn",
+        "query_key_value",
+        "W_pack"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 4
+    },
+    {
+      "candidate_names": [
+        "down_proj",
+        "c_proj",
+        "dense_4h_to_h",
+        "fc_out",
+        "fc2",
+        "w2"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 1
+    },
+    {
+      "candidate_names": [
+        "up_proj",
+        "gate_proj",
+        "gate_up_proj",
+        "w1",
+        "w3",
+        "fc1",
+        "dense_h_to_4h"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 2
+    },
+    {
+      "candidate_names": [
+        "o_proj",
+        "out_proj",
+        "dense",
+        "c_proj",
+        "wo",
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "qkv_proj",
+        "Wqkv",
+        "wqkv",
+        "in_proj_qkv",
+        "c_attn",
+        "query_key_value",
+        "W_pack"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 4
+    },
+    {
+      "candidate_names": [
+        "down_proj",
+        "c_proj",
+        "dense_4h_to_h",
+        "fc_out",
+        "fc2",
+        "w2"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 1
+    },
+    {
+      "candidate_names": [
+        "up_proj",
+        "gate_proj",
+        "gate_up_proj",
+        "w1",
+        "w3",
+        "fc1",
+        "dense_h_to_4h"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 2
+    },
+    {
+      "candidate_names": [
+        "o_proj",
+        "out_proj",
+        "dense",
+        "c_proj",
+        "wo",
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "qkv_proj",
+        "Wqkv",
+        "wqkv",
+        "in_proj_qkv",
+        "c_attn",
+        "query_key_value",
+        "W_pack"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 4
+    },
+    {
+      "candidate_names": [
+        "down_proj",
+        "c_proj",
+        "dense_4h_to_h",
+        "fc_out",
+        "fc2",
+        "w2"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 1
+    },
+    {
+      "candidate_names": [
+        "up_proj",
+        "gate_proj",
+        "gate_up_proj",
+        "w1",
+        "w3",
+        "fc1",
+        "dense_h_to_4h"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 2
+    },
+    {
+      "candidate_names": [
+        "o_proj",
+        "out_proj",
+        "dense",
+        "c_proj",
+        "wo",
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "qkv_proj",
+        "Wqkv",
+        "wqkv",
+        "in_proj_qkv",
+        "c_attn",
+        "query_key_value",
+        "W_pack"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 4
+    },
+    {
+      "candidate_names": [
+        "down_proj",
+        "c_proj",
+        "dense_4h_to_h",
+        "fc_out",
+        "fc2",
+        "w2"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 1
+    },
+    {
+      "candidate_names": [
+        "up_proj",
+        "gate_proj",
+        "gate_up_proj",
+        "w1",
+        "w3",
+        "fc1",
+        "dense_h_to_4h"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 2
+    },
+    {
+      "candidate_names": [
+        "o_proj",
+        "out_proj",
+        "dense",
+        "c_proj",
+        "wo",
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "qkv_proj",
+        "Wqkv",
+        "wqkv",
+        "in_proj_qkv",
+        "c_attn",
+        "query_key_value",
+        "W_pack"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 4
+    },
+    {
+      "candidate_names": [
+        "down_proj",
+        "c_proj",
+        "dense_4h_to_h",
+        "fc_out",
+        "fc2",
+        "w2"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 1
+    },
+    {
+      "candidate_names": [
+        "up_proj",
+        "gate_proj",
+        "gate_up_proj",
+        "w1",
+        "w3",
+        "fc1",
+        "dense_h_to_4h"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 2
+    },
+    {
+      "candidate_names": [
+        "o_proj",
+        "out_proj",
+        "dense",
+        "c_proj",
+        "wo",
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "qkv_proj",
+        "Wqkv",
+        "wqkv",
+        "in_proj_qkv",
+        "c_attn",
+        "query_key_value",
+        "W_pack"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 4
+    },
+    {
+      "candidate_names": [
+        "down_proj",
+        "c_proj",
+        "dense_4h_to_h",
+        "fc_out",
+        "fc2",
+        "w2"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 1
+    },
+    {
+      "candidate_names": [
+        "up_proj",
+        "gate_proj",
+        "gate_up_proj",
+        "w1",
+        "w3",
+        "fc1",
+        "dense_h_to_4h"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 2
+    },
+    {
+      "candidate_names": [
+        "o_proj",
+        "out_proj",
+        "dense",
+        "c_proj",
+        "wo",
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "qkv_proj",
+        "Wqkv",
+        "wqkv",
+        "in_proj_qkv",
+        "c_attn",
+        "query_key_value",
+        "W_pack"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 4
+    },
+    {
+      "candidate_names": [
+        "down_proj",
+        "c_proj",
+        "dense_4h_to_h",
+        "fc_out",
+        "fc2",
+        "w2"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 1
+    },
+    {
+      "candidate_names": [
+        "up_proj",
+        "gate_proj",
+        "gate_up_proj",
+        "w1",
+        "w3",
+        "fc1",
+        "dense_h_to_4h"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 2
+    },
+    {
+      "candidate_names": [
+        "o_proj",
+        "out_proj",
+        "dense",
+        "c_proj",
+        "wo",
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "qkv_proj",
+        "Wqkv",
+        "wqkv",
+        "in_proj_qkv",
+        "c_attn",
+        "query_key_value",
+        "W_pack"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 4
+    },
+    {
+      "candidate_names": [
+        "down_proj",
+        "c_proj",
+        "dense_4h_to_h",
+        "fc_out",
+        "fc2",
+        "w2"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 1
+    },
+    {
+      "candidate_names": [
+        "up_proj",
+        "gate_proj",
+        "gate_up_proj",
+        "w1",
+        "w3",
+        "fc1",
+        "dense_h_to_4h"
+      ],
+      "is_head": false,
+      "incoming_regularization": 1.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 2
+    },
+    {
+      "candidate_names": [
+        "lm_head"
+      ],
+      "is_head": true,
+      "incoming_regularization": 0.0,
+      "norm_preserve": true,
+      "applied_regularization": 1.0,
+      "returned_count": 1
+    }
+  ],
+  "effective_passes": 1,
+  "changed_parameters": [],
+  "tied_head_embedding": true,
+  "mutation_elapsed_seconds": 9.258212401065975
+}

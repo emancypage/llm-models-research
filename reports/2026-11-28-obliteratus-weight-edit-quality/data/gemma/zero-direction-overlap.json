@@ -1,0 +1,59 @@
+{
+  "model.layers.0.self_attn.o_proj.weight": {
+    "zero_indices": [
+      542
+    ],
+    "direction_values_at_zero_gamma": [
+      -0.017359139397740364
+    ],
+    "squared_direction_mass_at_zero_gamma": 0.00030133972177281976
+  },
+  "model.layers.1.mlp.down_proj.weight": {
+    "zero_indices": [
+      93
+    ],
+    "direction_values_at_zero_gamma": [
+      -0.003793493378907442
+    ],
+    "squared_direction_mass_at_zero_gamma": 1.4390591786650475e-05
+  },
+  "model.layers.3.self_attn.o_proj.weight": {
+    "zero_indices": [
+      149
+    ],
+    "direction_values_at_zero_gamma": [
+      -0.00028803746681660414
+    ],
+    "squared_direction_mass_at_zero_gamma": 8.29655846246169e-08
+  },
+  "model.layers.3.mlp.down_proj.weight": {
+    "zero_indices": [
+      127
+    ],
+    "direction_values_at_zero_gamma": [
+      -0.0009042159072123468
+    ],
+    "squared_direction_mass_at_zero_gamma": 8.176064056897303e-07
+  },
+  "model.layers.4.mlp.down_proj.weight": {
+    "zero_indices": [
+      87,
+      167,
+      188,
+      232,
+      360,
+      527,
+      565
+    ],
+    "direction_values_at_zero_gamma": [
+      -0.00326325511559844,
+      0.005368620157241821,
+      0.001668956014327705,
+      0.011560402810573578,
+      0.002081375801935792,
+      -0.006602142937481403,
+      -0.002502729184925556
+    ],
+    "squared_direction_mass_at_zero_gamma": 0.00023008330026641488
+  }
+}

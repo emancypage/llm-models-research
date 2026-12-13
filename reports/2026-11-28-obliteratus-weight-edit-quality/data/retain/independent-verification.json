@@ -1,0 +1,11 @@
+{
+  "json_counts_recomputed": true,
+  "all_corrected_losses_identical": true,
+  "all_corrected_tensors_identical": true,
+  "primary_target_count": 10546,
+  "supplemental_token_weighted_passage_bootstrap_95_ci": [
+    0.011823534264125987,
+    0.021229836730191565
+  ],
+  "bootstrap_note": "Post-run supplemental aggregation; same passage resamples and seed as declared, token-weighted instead of passage-mean statistic. Paragraph dependence not modeled."
+}

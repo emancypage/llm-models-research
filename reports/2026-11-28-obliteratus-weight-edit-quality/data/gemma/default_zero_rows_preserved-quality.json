@@ -1,0 +1,3788 @@
+{
+  "arm": "default_zero_rows_preserved",
+  "passages": [
+    {
+      "source_index": 3,
+      "article_ordinal": 0,
+      "target_count": 128,
+      "nll_sum": 428.5442577421345,
+      "nll_mean": 3.348002013610426,
+      "correct_top1": 52,
+      "accuracy": 0.40625,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 14401.944424472611,
+          "pre_elements": 82560,
+          "post_sum_squares": 77335748.56121485,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1267.6745994283242,
+          "pre_elements": 82560,
+          "post_sum_squares": 234170952.91802114,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 138017.8121649876,
+          "pre_elements": 82560,
+          "post_sum_squares": 1045066408.9110713,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 2108.981431719186,
+          "pre_elements": 82560,
+          "post_sum_squares": 1502972410.3980925,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 175991.70453080174,
+          "pre_elements": 82560,
+          "post_sum_squares": 1529188526.445397,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2249.7252531276736,
+          "pre_elements": 82560,
+          "post_sum_squares": 1209753253.5693097,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 202634.15876573688,
+          "pre_elements": 82560,
+          "post_sum_squares": 1495846228.2177975,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 562.5410566099985,
+          "pre_elements": 82560,
+          "post_sum_squares": 2846148687.894257,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 4,
+      "article_ordinal": 0,
+      "target_count": 128,
+      "nll_sum": 510.5440849505758,
+      "nll_mean": 3.9886256636763733,
+      "correct_top1": 54,
+      "accuracy": 0.421875,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 14449.845727304883,
+          "pre_elements": 82560,
+          "post_sum_squares": 73095706.55529913,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1292.599958051841,
+          "pre_elements": 82560,
+          "post_sum_squares": 241355550.09921062,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 127080.3796147682,
+          "pre_elements": 82560,
+          "post_sum_squares": 951098470.3265777,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 2232.4251649448706,
+          "pre_elements": 82560,
+          "post_sum_squares": 1574979915.086493,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 182386.85602362355,
+          "pre_elements": 82560,
+          "post_sum_squares": 1489939725.9365487,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2070.527544531284,
+          "pre_elements": 82560,
+          "post_sum_squares": 1466272155.0570502,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 199896.68387152208,
+          "pre_elements": 82560,
+          "post_sum_squares": 1455954644.506609,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 622.5177034352294,
+          "pre_elements": 82560,
+          "post_sum_squares": 2941788860.2180533,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 11,
+      "article_ordinal": 0,
+      "target_count": 128,
+      "nll_sum": 494.0646296555933,
+      "nll_mean": 3.8598799191843227,
+      "correct_top1": 42,
+      "accuracy": 0.328125,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 14062.367111031916,
+          "pre_elements": 82560,
+          "post_sum_squares": 73951848.14695539,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1261.9417193202582,
+          "pre_elements": 82560,
+          "post_sum_squares": 238293819.95201638,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 108439.04796974713,
+          "pre_elements": 82560,
+          "post_sum_squares": 928829821.4497533,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 2263.4320988836494,
+          "pre_elements": 82560,
+          "post_sum_squares": 1319539633.3001575,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 182152.26534362824,
+          "pre_elements": 82560,
+          "post_sum_squares": 1425709726.4921465,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2696.661473901662,
+          "pre_elements": 82560,
+          "post_sum_squares": 1061463453.9883399,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 185658.42817046263,
+          "pre_elements": 82560,
+          "post_sum_squares": 1442458592.9082327,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 583.4044048922266,
+          "pre_elements": 82560,
+          "post_sum_squares": 2626847340.2749257,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 12,
+      "article_ordinal": 0,
+      "target_count": 128,
+      "nll_sum": 522.5455102053238,
+      "nll_mean": 4.082386798479092,
+      "correct_top1": 44,
+      "accuracy": 0.34375,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 14092.229875836574,
+          "pre_elements": 82560,
+          "post_sum_squares": 76911304.77597901,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1293.1865094860743,
+          "pre_elements": 82560,
+          "post_sum_squares": 244655566.5803495,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 128671.59863380657,
+          "pre_elements": 82560,
+          "post_sum_squares": 873199345.7451558,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 2407.5362186880957,
+          "pre_elements": 82560,
+          "post_sum_squares": 1507342674.8838487,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 183195.3877379328,
+          "pre_elements": 82560,
+          "post_sum_squares": 1362874331.0866938,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2257.2828066097404,
+          "pre_elements": 82560,
+          "post_sum_squares": 1291915788.9869566,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 213713.4081118715,
+          "pre_elements": 82560,
+          "post_sum_squares": 1322935045.9936588,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 595.7617711602352,
+          "pre_elements": 82560,
+          "post_sum_squares": 2806845610.5043254,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 16,
+      "article_ordinal": 0,
+      "target_count": 128,
+      "nll_sum": 555.7081649687607,
+      "nll_mean": 4.341470038818443,
+      "correct_top1": 42,
+      "accuracy": 0.328125,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 13550.81136102699,
+          "pre_elements": 82560,
+          "post_sum_squares": 78951555.41433859,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1216.2593630508832,
+          "pre_elements": 82560,
+          "post_sum_squares": 245893843.4906566,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 91050.65387700214,
+          "pre_elements": 82560,
+          "post_sum_squares": 1335870179.1465666,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 2281.444364045535,
+          "pre_elements": 82560,
+          "post_sum_squares": 1275465038.6070635,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 167228.68122221978,
+          "pre_elements": 82560,
+          "post_sum_squares": 1520248527.338181,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2565.229841434144,
+          "pre_elements": 82560,
+          "post_sum_squares": 1144664937.9345627,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 202562.85003661545,
+          "pre_elements": 82560,
+          "post_sum_squares": 1565690452.1855102,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 598.4427072877212,
+          "pre_elements": 82560,
+          "post_sum_squares": 2534182703.578008,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 17,
+      "article_ordinal": 0,
+      "target_count": 128,
+      "nll_sum": 602.8899365080288,
+      "nll_mean": 4.710077628968975,
+      "correct_top1": 43,
+      "accuracy": 0.3359375,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 14225.62344523978,
+          "pre_elements": 82560,
+          "post_sum_squares": 84661532.894418,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1299.5804013353973,
+          "pre_elements": 82560,
+          "post_sum_squares": 249090110.34035146,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 127278.2324658586,
+          "pre_elements": 82560,
+          "post_sum_squares": 826121514.908897,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 2446.4145867434017,
+          "pre_elements": 82560,
+          "post_sum_squares": 1351185801.2130141,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 141026.21540967026,
+          "pre_elements": 82560,
+          "post_sum_squares": 1726002397.6972332,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2339.3531552506656,
+          "pre_elements": 82560,
+          "post_sum_squares": 1267280750.3366838,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 186737.39373840325,
+          "pre_elements": 82560,
+          "post_sum_squares": 1556017014.6121192,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 672.6627887971715,
+          "pre_elements": 82560,
+          "post_sum_squares": 2382980197.8841143,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 34,
+      "article_ordinal": 1,
+      "target_count": 119,
+      "nll_sum": 412.4315116275102,
+      "nll_mean": 3.4658110220799174,
+      "correct_top1": 38,
+      "accuracy": 0.31932773109243695,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 13405.044609377044,
+          "pre_elements": 76800,
+          "post_sum_squares": 76777259.64299071,
+          "post_elements": 76800
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1122.2668478060077,
+          "pre_elements": 76800,
+          "post_sum_squares": 233467361.07075006,
+          "post_elements": 76800
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 148854.45002122084,
+          "pre_elements": 76800,
+          "post_sum_squares": 899022676.660359,
+          "post_elements": 76800
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 2001.2392914585498,
+          "pre_elements": 76800,
+          "post_sum_squares": 1388292329.4351287,
+          "post_elements": 76800
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 156932.03542283195,
+          "pre_elements": 76800,
+          "post_sum_squares": 1542765213.2749457,
+          "post_elements": 76800
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2050.4769819118546,
+          "pre_elements": 76800,
+          "post_sum_squares": 1022133935.6804864,
+          "post_elements": 76800
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 168150.66544324084,
+          "pre_elements": 76800,
+          "post_sum_squares": 1323626803.068028,
+          "post_elements": 76800
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 462.368415210114,
+          "pre_elements": 76800,
+          "post_sum_squares": 2519717737.771897,
+          "post_elements": 76800
+        }
+      }
+    },
+    {
+      "source_index": 35,
+      "article_ordinal": 1,
+      "target_count": 117,
+      "nll_sum": 521.2697997526266,
+      "nll_mean": 4.455297433783133,
+      "correct_top1": 33,
+      "accuracy": 0.28205128205128205,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 13187.982395659588,
+          "pre_elements": 75520,
+          "post_sum_squares": 72860270.6675578,
+          "post_elements": 75520
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1137.098136580557,
+          "pre_elements": 75520,
+          "post_sum_squares": 236946205.25816786,
+          "post_elements": 75520
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 123601.12497121454,
+          "pre_elements": 75520,
+          "post_sum_squares": 567796467.4352196,
+          "post_elements": 75520
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 2207.8386648756714,
+          "pre_elements": 75520,
+          "post_sum_squares": 1049783834.6585896,
+          "post_elements": 75520
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 115489.88466153134,
+          "pre_elements": 75520,
+          "post_sum_squares": 1816740016.3749163,
+          "post_elements": 75520
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2868.5292660708096,
+          "pre_elements": 75520,
+          "post_sum_squares": 717341932.3264107,
+          "post_elements": 75520
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 140203.57286347245,
+          "pre_elements": 75520,
+          "post_sum_squares": 1655942481.3850799,
+          "post_elements": 75520
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 543.2626670112813,
+          "pre_elements": 75520,
+          "post_sum_squares": 2170973764.71888,
+          "post_elements": 75520
+        }
+      }
+    },
+    {
+      "source_index": 39,
+      "article_ordinal": 1,
+      "target_count": 128,
+      "nll_sum": 625.2857568711042,
+      "nll_mean": 4.885044975555502,
+      "correct_top1": 31,
+      "accuracy": 0.2421875,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 13902.359095804251,
+          "pre_elements": 82560,
+          "post_sum_squares": 85787475.85569647,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1066.8953800222012,
+          "pre_elements": 82560,
+          "post_sum_squares": 241215610.27472556,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 116906.03587434269,
+          "pre_elements": 82560,
+          "post_sum_squares": 758909020.3831639,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 2170.7561143810017,
+          "pre_elements": 82560,
+          "post_sum_squares": 1047964076.6394,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 139758.87246955273,
+          "pre_elements": 82560,
+          "post_sum_squares": 1550395582.9927573,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2554.2832051095693,
+          "pre_elements": 82560,
+          "post_sum_squares": 734216419.0649393,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 141104.62936211762,
+          "pre_elements": 82560,
+          "post_sum_squares": 1795357216.2308266,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 581.1790337136389,
+          "pre_elements": 82560,
+          "post_sum_squares": 2149566152.7163086,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 43,
+      "article_ordinal": 1,
+      "target_count": 99,
+      "nll_sum": 382.0962262577377,
+      "nll_mean": 3.8595578409872497,
+      "correct_top1": 27,
+      "accuracy": 0.2727272727272727,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 11401.569698913732,
+          "pre_elements": 64000,
+          "post_sum_squares": 57576186.946892366,
+          "post_elements": 64000
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 928.918329344932,
+          "pre_elements": 64000,
+          "post_sum_squares": 225867948.76780176,
+          "post_elements": 64000
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 87572.73595501494,
+          "pre_elements": 64000,
+          "post_sum_squares": 682469269.2328314,
+          "post_elements": 64000
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 1782.8312210804224,
+          "pre_elements": 64000,
+          "post_sum_squares": 1005042490.4725885,
+          "post_elements": 64000
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 126602.53429750114,
+          "pre_elements": 64000,
+          "post_sum_squares": 1192565995.7788677,
+          "post_elements": 64000
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 1706.2391024659719,
+          "pre_elements": 64000,
+          "post_sum_squares": 758669152.8773699,
+          "post_elements": 64000
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 140237.6731975329,
+          "pre_elements": 64000,
+          "post_sum_squares": 1307334239.8033924,
+          "post_elements": 64000
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 431.85941726492047,
+          "pre_elements": 64000,
+          "post_sum_squares": 1915142651.5578668,
+          "post_elements": 64000
+        }
+      }
+    },
+    {
+      "source_index": 46,
+      "article_ordinal": 1,
+      "target_count": 128,
+      "nll_sum": 557.2615443933755,
+      "nll_mean": 4.353605815573246,
+      "correct_top1": 31,
+      "accuracy": 0.2421875,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 13216.95148024893,
+          "pre_elements": 82560,
+          "post_sum_squares": 82575288.73296589,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1092.596285667872,
+          "pre_elements": 82560,
+          "post_sum_squares": 252799736.45127624,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 110609.9054382419,
+          "pre_elements": 82560,
+          "post_sum_squares": 881865120.5156535,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 1924.9446038463775,
+          "pre_elements": 82560,
+          "post_sum_squares": 1209667268.8694768,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 153457.59254883789,
+          "pre_elements": 82560,
+          "post_sum_squares": 1662916116.100741,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2186.8709338962044,
+          "pre_elements": 82560,
+          "post_sum_squares": 811279316.2642255,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 159460.07360874314,
+          "pre_elements": 82560,
+          "post_sum_squares": 1380473706.321138,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 487.6310561062278,
+          "pre_elements": 82560,
+          "post_sum_squares": 2317346562.4506774,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 47,
+      "article_ordinal": 1,
+      "target_count": 69,
+      "nll_sum": 258.72847368288785,
+      "nll_mean": 3.749688024389679,
+      "correct_top1": 21,
+      "accuracy": 0.30434782608695654,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 7209.649038414346,
+          "pre_elements": 44800,
+          "post_sum_squares": 39872891.54774639,
+          "post_elements": 44800
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 630.7668467815436,
+          "pre_elements": 44800,
+          "post_sum_squares": 212770931.5349945,
+          "post_elements": 44800
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 55601.840854062524,
+          "pre_elements": 44800,
+          "post_sum_squares": 393080714.249632,
+          "post_elements": 44800
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 988.1504989875332,
+          "pre_elements": 44800,
+          "post_sum_squares": 725788253.885346,
+          "post_elements": 44800
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 98899.87174548602,
+          "pre_elements": 44800,
+          "post_sum_squares": 778094057.8806643,
+          "post_elements": 44800
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 1092.2188948261805,
+          "pre_elements": 44800,
+          "post_sum_squares": 483969997.9993138,
+          "post_elements": 44800
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 89804.63665400678,
+          "pre_elements": 44800,
+          "post_sum_squares": 917525436.3622476,
+          "post_elements": 44800
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 258.7848547870392,
+          "pre_elements": 44800,
+          "post_sum_squares": 1285843422.7512279,
+          "post_elements": 44800
+        }
+      }
+    },
+    {
+      "source_index": 48,
+      "article_ordinal": 1,
+      "target_count": 128,
+      "nll_sum": 570.9517669919878,
+      "nll_mean": 4.460560679624905,
+      "correct_top1": 35,
+      "accuracy": 0.2734375,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 12866.088831290404,
+          "pre_elements": 82560,
+          "post_sum_squares": 86243967.65009148,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1102.4976697538673,
+          "pre_elements": 82560,
+          "post_sum_squares": 247914600.38968676,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 123033.1742292966,
+          "pre_elements": 82560,
+          "post_sum_squares": 759399102.9906331,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 2280.8062597745757,
+          "pre_elements": 82560,
+          "post_sum_squares": 1137983271.2126975,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 195461.07322217023,
+          "pre_elements": 82560,
+          "post_sum_squares": 1416504847.8758612,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2540.1114421802818,
+          "pre_elements": 82560,
+          "post_sum_squares": 774316308.9203398,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 153702.37927376592,
+          "pre_elements": 82560,
+          "post_sum_squares": 1632762931.1958127,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 542.9337266200444,
+          "pre_elements": 82560,
+          "post_sum_squares": 2092052782.3370495,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 49,
+      "article_ordinal": 1,
+      "target_count": 128,
+      "nll_sum": 390.2133095157333,
+      "nll_mean": 3.048541480591666,
+      "correct_top1": 49,
+      "accuracy": 0.3828125,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 14272.023597564837,
+          "pre_elements": 82560,
+          "post_sum_squares": 73834100.6060878,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1182.1844099817795,
+          "pre_elements": 82560,
+          "post_sum_squares": 244438639.94889697,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 98173.8974265981,
+          "pre_elements": 82560,
+          "post_sum_squares": 1389218038.8773336,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 1603.9768865526748,
+          "pre_elements": 82560,
+          "post_sum_squares": 1374261967.290681,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 192230.71833953165,
+          "pre_elements": 82560,
+          "post_sum_squares": 1419407999.515163,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2161.602661114981,
+          "pre_elements": 82560,
+          "post_sum_squares": 951377134.605173,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 165360.8184835213,
+          "pre_elements": 82560,
+          "post_sum_squares": 1487967246.2595253,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 492.6712282065696,
+          "pre_elements": 82560,
+          "post_sum_squares": 2194090327.270377,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 50,
+      "article_ordinal": 1,
+      "target_count": 69,
+      "nll_sum": 281.3118998259306,
+      "nll_mean": 4.0769840554482695,
+      "correct_top1": 15,
+      "accuracy": 0.21739130434782608,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 7514.844660956129,
+          "pre_elements": 44800,
+          "post_sum_squares": 39650851.88212262,
+          "post_elements": 44800
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 598.5111514581743,
+          "pre_elements": 44800,
+          "post_sum_squares": 213518012.22098228,
+          "post_elements": 44800
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 47621.79647219947,
+          "pre_elements": 44800,
+          "post_sum_squares": 476541646.66743046,
+          "post_elements": 44800
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 940.4595044198078,
+          "pre_elements": 44800,
+          "post_sum_squares": 638423736.4171906,
+          "post_elements": 44800
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 108360.76571373336,
+          "pre_elements": 44800,
+          "post_sum_squares": 756678598.1805055,
+          "post_elements": 44800
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 1129.3438028384562,
+          "pre_elements": 44800,
+          "post_sum_squares": 442706066.6861775,
+          "post_elements": 44800
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 92113.68662937709,
+          "pre_elements": 44800,
+          "post_sum_squares": 969987760.1167674,
+          "post_elements": 44800
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 275.1850943504102,
+          "pre_elements": 44800,
+          "post_sum_squares": 1266169400.399135,
+          "post_elements": 44800
+        }
+      }
+    },
+    {
+      "source_index": 54,
+      "article_ordinal": 1,
+      "target_count": 128,
+      "nll_sum": 577.3175594902714,
+      "nll_mean": 4.510293433517745,
+      "correct_top1": 35,
+      "accuracy": 0.2734375,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 13354.52909241907,
+          "pre_elements": 82560,
+          "post_sum_squares": 79546685.10906497,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1167.8337965458531,
+          "pre_elements": 82560,
+          "post_sum_squares": 243501077.1591365,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 122276.33838559115,
+          "pre_elements": 82560,
+          "post_sum_squares": 791660133.990144,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 1912.1787845840336,
+          "pre_elements": 82560,
+          "post_sum_squares": 1211177230.951346,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 156569.3374007668,
+          "pre_elements": 82560,
+          "post_sum_squares": 1650209174.6992774,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2132.2537708565533,
+          "pre_elements": 82560,
+          "post_sum_squares": 979159628.2406607,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 145434.21647761352,
+          "pre_elements": 82560,
+          "post_sum_squares": 1602392683.3637433,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 501.25612477254094,
+          "pre_elements": 82560,
+          "post_sum_squares": 2338016393.2321444,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 56,
+      "article_ordinal": 1,
+      "target_count": 102,
+      "nll_sum": 359.1047480425332,
+      "nll_mean": 3.5206347847307176,
+      "correct_top1": 34,
+      "accuracy": 0.3333333333333333,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 10676.409155877467,
+          "pre_elements": 65920,
+          "post_sum_squares": 58990240.62159797,
+          "post_elements": 65920
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 952.1912392383224,
+          "pre_elements": 65920,
+          "post_sum_squares": 227767765.74742532,
+          "post_elements": 65920
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 93243.30332801989,
+          "pre_elements": 65920,
+          "post_sum_squares": 861905471.6523187,
+          "post_elements": 65920
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 1681.8749977289908,
+          "pre_elements": 65920,
+          "post_sum_squares": 1093272453.8855283,
+          "post_elements": 65920
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 135155.4869896399,
+          "pre_elements": 65920,
+          "post_sum_squares": 1328494023.919252,
+          "post_elements": 65920
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 1645.9417717534325,
+          "pre_elements": 65920,
+          "post_sum_squares": 756361186.0576558,
+          "post_elements": 65920
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 144685.19536624438,
+          "pre_elements": 65920,
+          "post_sum_squares": 1312853910.0036135,
+          "post_elements": 65920
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 396.06270909535334,
+          "pre_elements": 65920,
+          "post_sum_squares": 2114253668.463089,
+          "post_elements": 65920
+        }
+      }
+    },
+    {
+      "source_index": 57,
+      "article_ordinal": 1,
+      "target_count": 128,
+      "nll_sum": 537.6010393883334,
+      "nll_mean": 4.200008120221355,
+      "correct_top1": 38,
+      "accuracy": 0.296875,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 12489.856186085815,
+          "pre_elements": 82560,
+          "post_sum_squares": 76538416.12479872,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1117.0426797618898,
+          "pre_elements": 82560,
+          "post_sum_squares": 246544001.12136427,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 97598.46908114443,
+          "pre_elements": 82560,
+          "post_sum_squares": 965542233.6572946,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 1870.1184853870777,
+          "pre_elements": 82560,
+          "post_sum_squares": 1189098124.4192789,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 171430.97526737704,
+          "pre_elements": 82560,
+          "post_sum_squares": 1561339960.0238457,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2237.114488723413,
+          "pre_elements": 82560,
+          "post_sum_squares": 836921309.3128105,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 162899.05378182072,
+          "pre_elements": 82560,
+          "post_sum_squares": 1583074439.0286126,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 513.3813955579585,
+          "pre_elements": 82560,
+          "post_sum_squares": 2216126097.7068324,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 63,
+      "article_ordinal": 1,
+      "target_count": 128,
+      "nll_sum": 503.6986409877427,
+      "nll_mean": 3.93514563271674,
+      "correct_top1": 37,
+      "accuracy": 0.2890625,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 13459.057703882816,
+          "pre_elements": 82560,
+          "post_sum_squares": 76254391.67757729,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1162.933825282611,
+          "pre_elements": 82560,
+          "post_sum_squares": 238111243.3197481,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 106573.75309485491,
+          "pre_elements": 82560,
+          "post_sum_squares": 1037797684.7400367,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 2015.948639688373,
+          "pre_elements": 82560,
+          "post_sum_squares": 1270165475.2451668,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 175577.05703700904,
+          "pre_elements": 82560,
+          "post_sum_squares": 1529993045.6203825,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2009.3305787428249,
+          "pre_elements": 82560,
+          "post_sum_squares": 981414264.6866689,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 168390.6753103528,
+          "pre_elements": 82560,
+          "post_sum_squares": 1330451007.0086594,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 550.5936505315248,
+          "pre_elements": 82560,
+          "post_sum_squares": 2379408248.5598726,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 67,
+      "article_ordinal": 1,
+      "target_count": 128,
+      "nll_sum": 521.039595564449,
+      "nll_mean": 4.070621840347258,
+      "correct_top1": 39,
+      "accuracy": 0.3046875,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 13345.590110132585,
+          "pre_elements": 82560,
+          "post_sum_squares": 80028924.35087746,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1216.10038111033,
+          "pre_elements": 82560,
+          "post_sum_squares": 239994447.39426965,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 120742.93198841978,
+          "pre_elements": 82560,
+          "post_sum_squares": 988350582.9911509,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 1819.9324125727703,
+          "pre_elements": 82560,
+          "post_sum_squares": 1380326312.854993,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 150144.0606486937,
+          "pre_elements": 82560,
+          "post_sum_squares": 1724754775.9405966,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 1953.4195147100559,
+          "pre_elements": 82560,
+          "post_sum_squares": 1091769133.0615888,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 159348.0205242131,
+          "pre_elements": 82560,
+          "post_sum_squares": 1503966513.1594024,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 455.2365555978169,
+          "pre_elements": 82560,
+          "post_sum_squares": 2608579823.0454144,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 68,
+      "article_ordinal": 1,
+      "target_count": 95,
+      "nll_sum": 362.4395194798708,
+      "nll_mean": 3.8151528366302188,
+      "correct_top1": 26,
+      "accuracy": 0.2736842105263158,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 10104.626261932306,
+          "pre_elements": 61440,
+          "post_sum_squares": 55490342.368007034,
+          "post_elements": 61440
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 831.4026879551673,
+          "pre_elements": 61440,
+          "post_sum_squares": 223232057.61420643,
+          "post_elements": 61440
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 66730.86257553595,
+          "pre_elements": 61440,
+          "post_sum_squares": 832517242.2943964,
+          "post_elements": 61440
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 1279.9934386399846,
+          "pre_elements": 61440,
+          "post_sum_squares": 1031426967.697176,
+          "post_elements": 61440
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 122968.96847422581,
+          "pre_elements": 61440,
+          "post_sum_squares": 1105855291.7537103,
+          "post_elements": 61440
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 1344.5863199805835,
+          "pre_elements": 61440,
+          "post_sum_squares": 761698215.9644309,
+          "post_elements": 61440
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 121753.61485937369,
+          "pre_elements": 61440,
+          "post_sum_squares": 853130088.6457648,
+          "post_elements": 61440
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 384.2695408695985,
+          "pre_elements": 61440,
+          "post_sum_squares": 2068231923.2335608,
+          "post_elements": 61440
+        }
+      }
+    },
+    {
+      "source_index": 78,
+      "article_ordinal": 1,
+      "target_count": 110,
+      "nll_sum": 479.98600970208645,
+      "nll_mean": 4.363509179109877,
+      "correct_top1": 37,
+      "accuracy": 0.33636363636363636,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 11611.731083921208,
+          "pre_elements": 71040,
+          "post_sum_squares": 78662098.7627456,
+          "post_elements": 71040
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 922.7245270301636,
+          "pre_elements": 71040,
+          "post_sum_squares": 232125738.8230685,
+          "post_elements": 71040
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 117706.17510370785,
+          "pre_elements": 71040,
+          "post_sum_squares": 639502963.8421991,
+          "post_elements": 71040
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 1900.809616761056,
+          "pre_elements": 71040,
+          "post_sum_squares": 929568845.2508149,
+          "post_elements": 71040
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 134482.64562407177,
+          "pre_elements": 71040,
+          "post_sum_squares": 1464771935.8198693,
+          "post_elements": 71040
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2057.217243125427,
+          "pre_elements": 71040,
+          "post_sum_squares": 604530401.6679053,
+          "post_elements": 71040
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 130926.04451440627,
+          "pre_elements": 71040,
+          "post_sum_squares": 1695681235.428283,
+          "post_elements": 71040
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 485.29905304298484,
+          "pre_elements": 71040,
+          "post_sum_squares": 1754927386.9416962,
+          "post_elements": 71040
+        }
+      }
+    },
+    {
+      "source_index": 79,
+      "article_ordinal": 1,
+      "target_count": 70,
+      "nll_sum": 333.1742430063896,
+      "nll_mean": 4.7596320429484225,
+      "correct_top1": 21,
+      "accuracy": 0.3,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 7518.190021558225,
+          "pre_elements": 45440,
+          "post_sum_squares": 49343745.02178119,
+          "post_elements": 45440
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 596.8505081106807,
+          "pre_elements": 45440,
+          "post_sum_squares": 216819670.1199855,
+          "post_elements": 45440
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 43513.21315151292,
+          "pre_elements": 45440,
+          "post_sum_squares": 437373343.41514784,
+          "post_elements": 45440
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 963.4659362745363,
+          "pre_elements": 45440,
+          "post_sum_squares": 671879324.3645267,
+          "post_elements": 45440
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 113458.63038609407,
+          "pre_elements": 45440,
+          "post_sum_squares": 735317805.8601115,
+          "post_elements": 45440
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 1146.837875949204,
+          "pre_elements": 45440,
+          "post_sum_squares": 433161449.3178244,
+          "post_elements": 45440
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 86260.30255734391,
+          "pre_elements": 45440,
+          "post_sum_squares": 814305970.8299681,
+          "post_elements": 45440
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 322.3046704582091,
+          "pre_elements": 45440,
+          "post_sum_squares": 1145940607.2111342,
+          "post_elements": 45440
+        }
+      }
+    },
+    {
+      "source_index": 83,
+      "article_ordinal": 1,
+      "target_count": 107,
+      "nll_sum": 539.1304433431651,
+      "nll_mean": 5.0386022742351875,
+      "correct_top1": 29,
+      "accuracy": 0.27102803738317754,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 10699.175244530854,
+          "pre_elements": 69120,
+          "post_sum_squares": 80644171.20923425,
+          "post_elements": 69120
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 973.1862344275818,
+          "pre_elements": 69120,
+          "post_sum_squares": 230257211.26174405,
+          "post_elements": 69120
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 130343.57510047035,
+          "pre_elements": 69120,
+          "post_sum_squares": 576723564.7086508,
+          "post_elements": 69120
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 1867.5722043759492,
+          "pre_elements": 69120,
+          "post_sum_squares": 1015299790.9753543,
+          "post_elements": 69120
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 177305.02340421965,
+          "pre_elements": 69120,
+          "post_sum_squares": 1160124725.2089922,
+          "post_elements": 69120
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2019.1526150862342,
+          "pre_elements": 69120,
+          "post_sum_squares": 793157640.714165,
+          "post_elements": 69120
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 139700.80287215777,
+          "pre_elements": 69120,
+          "post_sum_squares": 1434246388.2980144,
+          "post_elements": 69120
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 513.2878318368968,
+          "pre_elements": 69120,
+          "post_sum_squares": 1972421290.3392925,
+          "post_elements": 69120
+        }
+      }
+    },
+    {
+      "source_index": 84,
+      "article_ordinal": 1,
+      "target_count": 73,
+      "nll_sum": 439.8689678083174,
+      "nll_mean": 6.025602298744074,
+      "correct_top1": 16,
+      "accuracy": 0.2191780821917808,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 7261.227147734666,
+          "pre_elements": 47360,
+          "post_sum_squares": 55159693.324160725,
+          "post_elements": 47360
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 607.8011132934208,
+          "pre_elements": 47360,
+          "post_sum_squares": 225240801.22742206,
+          "post_elements": 47360
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 69676.82255320242,
+          "pre_elements": 47360,
+          "post_sum_squares": 339230022.8357241,
+          "post_elements": 47360
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 1088.2890729151832,
+          "pre_elements": 47360,
+          "post_sum_squares": 643592656.726337,
+          "post_elements": 47360
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 92867.28133126449,
+          "pre_elements": 47360,
+          "post_sum_squares": 892796716.3918309,
+          "post_elements": 47360
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 1394.341994927773,
+          "pre_elements": 47360,
+          "post_sum_squares": 394925088.9865041,
+          "post_elements": 47360
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 83463.11206395485,
+          "pre_elements": 47360,
+          "post_sum_squares": 1044744094.3916403,
+          "post_elements": 47360
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 316.7784141264235,
+          "pre_elements": 47360,
+          "post_sum_squares": 1174872662.2377741,
+          "post_elements": 47360
+        }
+      }
+    },
+    {
+      "source_index": 85,
+      "article_ordinal": 1,
+      "target_count": 79,
+      "nll_sum": 360.24191035842523,
+      "nll_mean": 4.560024181752218,
+      "correct_top1": 21,
+      "accuracy": 0.26582278481012656,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 8234.117339449129,
+          "pre_elements": 51200,
+          "post_sum_squares": 50718285.00772989,
+          "post_elements": 51200
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 696.0949584100558,
+          "pre_elements": 51200,
+          "post_sum_squares": 219946810.21502504,
+          "post_elements": 51200
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 96794.36710810356,
+          "pre_elements": 51200,
+          "post_sum_squares": 322687120.6595708,
+          "post_elements": 51200
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 1388.1047047208485,
+          "pre_elements": 51200,
+          "post_sum_squares": 620746490.7783961,
+          "post_elements": 51200
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 104072.27251671592,
+          "pre_elements": 51200,
+          "post_sum_squares": 1007758994.5436295,
+          "post_elements": 51200
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 1457.54834039853,
+          "pre_elements": 51200,
+          "post_sum_squares": 406107406.91285706,
+          "post_elements": 51200
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 95435.93578387436,
+          "pre_elements": 51200,
+          "post_sum_squares": 1161227540.786752,
+          "post_elements": 51200
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 395.1545286460825,
+          "pre_elements": 51200,
+          "post_sum_squares": 1200791887.3819573,
+          "post_elements": 51200
+        }
+      }
+    },
+    {
+      "source_index": 89,
+      "article_ordinal": 1,
+      "target_count": 128,
+      "nll_sum": 604.4297129861079,
+      "nll_mean": 4.722107132703968,
+      "correct_top1": 37,
+      "accuracy": 0.2890625,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 13074.874727326685,
+          "pre_elements": 82560,
+          "post_sum_squares": 91439578.47762212,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1176.957239484742,
+          "pre_elements": 82560,
+          "post_sum_squares": 244468562.90388578,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 149077.88141105,
+          "pre_elements": 82560,
+          "post_sum_squares": 636810289.0188919,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 2398.523620743679,
+          "pre_elements": 82560,
+          "post_sum_squares": 1158470354.710743,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 180462.7578545912,
+          "pre_elements": 82560,
+          "post_sum_squares": 1422063007.2214684,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2676.726998753278,
+          "pre_elements": 82560,
+          "post_sum_squares": 815388348.093332,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 151551.79749318035,
+          "pre_elements": 82560,
+          "post_sum_squares": 1689959854.5390573,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 628.9622243756662,
+          "pre_elements": 82560,
+          "post_sum_squares": 2145690118.302806,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 90,
+      "article_ordinal": 1,
+      "target_count": 112,
+      "nll_sum": 579.347913319245,
+      "nll_mean": 5.1727492260646875,
+      "correct_top1": 21,
+      "accuracy": 0.1875,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 11219.065464907977,
+          "pre_elements": 72320,
+          "post_sum_squares": 79315358.75469805,
+          "post_elements": 72320
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 930.471586709453,
+          "pre_elements": 72320,
+          "post_sum_squares": 243153465.53016764,
+          "post_elements": 72320
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 69252.24070026555,
+          "pre_elements": 72320,
+          "post_sum_squares": 733725434.5892365,
+          "post_elements": 72320
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 1789.1528114077464,
+          "pre_elements": 72320,
+          "post_sum_squares": 943722855.028138,
+          "post_elements": 72320
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 127770.78921642272,
+          "pre_elements": 72320,
+          "post_sum_squares": 1393688726.3814933,
+          "post_elements": 72320
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2305.0891546467174,
+          "pre_elements": 72320,
+          "post_sum_squares": 662244155.9039266,
+          "post_elements": 72320
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 137544.26254729897,
+          "pre_elements": 72320,
+          "post_sum_squares": 1429134106.2226624,
+          "post_elements": 72320
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 474.693797498388,
+          "pre_elements": 72320,
+          "post_sum_squares": 1944810536.7798705,
+          "post_elements": 72320
+        }
+      }
+    },
+    {
+      "source_index": 92,
+      "article_ordinal": 1,
+      "target_count": 84,
+      "nll_sum": 422.84917175909504,
+      "nll_mean": 5.033918711417798,
+      "correct_top1": 24,
+      "accuracy": 0.2857142857142857,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 8736.97013974234,
+          "pre_elements": 54400,
+          "post_sum_squares": 57472112.72111543,
+          "post_elements": 54400
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 730.7031001518259,
+          "pre_elements": 54400,
+          "post_sum_squares": 230774512.29082856,
+          "post_elements": 54400
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 63936.98747310863,
+          "pre_elements": 54400,
+          "post_sum_squares": 413792032.8488542,
+          "post_elements": 54400
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 1344.7452907343093,
+          "pre_elements": 54400,
+          "post_sum_squares": 759862779.0716974,
+          "post_elements": 54400
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 117131.01010693723,
+          "pre_elements": 54400,
+          "post_sum_squares": 1021452937.4694809,
+          "post_elements": 54400
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 1572.7651028343714,
+          "pre_elements": 54400,
+          "post_sum_squares": 458886004.0778179,
+          "post_elements": 54400
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 100811.72045647049,
+          "pre_elements": 54400,
+          "post_sum_squares": 1027426965.1140095,
+          "post_elements": 54400
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 355.3627930189346,
+          "pre_elements": 54400,
+          "post_sum_squares": 1407398249.6876812,
+          "post_elements": 54400
+        }
+      }
+    },
+    {
+      "source_index": 96,
+      "article_ordinal": 1,
+      "target_count": 71,
+      "nll_sum": 307.18547364813276,
+      "nll_mean": 4.32655596687511,
+      "correct_top1": 21,
+      "accuracy": 0.29577464788732394,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 8610.267436381699,
+          "pre_elements": 46080,
+          "post_sum_squares": 38652335.80678496,
+          "post_elements": 46080
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 640.1600922729372,
+          "pre_elements": 46080,
+          "post_sum_squares": 210829427.9113774,
+          "post_elements": 46080
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 72533.98279747844,
+          "pre_elements": 46080,
+          "post_sum_squares": 312329379.9708638,
+          "post_elements": 46080
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 1029.3797796217045,
+          "pre_elements": 46080,
+          "post_sum_squares": 685496692.3427248,
+          "post_elements": 46080
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 80716.70129418775,
+          "pre_elements": 46080,
+          "post_sum_squares": 920819057.2004104,
+          "post_elements": 46080
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 1422.2976035746049,
+          "pre_elements": 46080,
+          "post_sum_squares": 494288196.9585701,
+          "post_elements": 46080
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 95079.2717239664,
+          "pre_elements": 46080,
+          "post_sum_squares": 1013640388.7932673,
+          "post_elements": 46080
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 308.65060474635624,
+          "pre_elements": 46080,
+          "post_sum_squares": 1383392252.4380102,
+          "post_elements": 46080
+        }
+      }
+    },
+    {
+      "source_index": 97,
+      "article_ordinal": 1,
+      "target_count": 95,
+      "nll_sum": 392.47237425949425,
+      "nll_mean": 4.131288150099939,
+      "correct_top1": 23,
+      "accuracy": 0.24210526315789474,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 9931.338934611562,
+          "pre_elements": 61440,
+          "post_sum_squares": 59769035.00195356,
+          "post_elements": 61440
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 814.3332596740239,
+          "pre_elements": 61440,
+          "post_sum_squares": 229719680.1377974,
+          "post_elements": 61440
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 82020.96814690421,
+          "pre_elements": 61440,
+          "post_sum_squares": 448876592.5878784,
+          "post_elements": 61440
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 1454.0593143987512,
+          "pre_elements": 61440,
+          "post_sum_squares": 803819331.4209743,
+          "post_elements": 61440
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 105613.48592681912,
+          "pre_elements": 61440,
+          "post_sum_squares": 1317141842.1905289,
+          "post_elements": 61440
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 1844.2641796018538,
+          "pre_elements": 61440,
+          "post_sum_squares": 547260517.8794918,
+          "post_elements": 61440
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 109357.84071151755,
+          "pre_elements": 61440,
+          "post_sum_squares": 1237510007.6868265,
+          "post_elements": 61440
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 394.159511571193,
+          "pre_elements": 61440,
+          "post_sum_squares": 1773163625.3696733,
+          "post_elements": 61440
+        }
+      }
+    },
+    {
+      "source_index": 98,
+      "article_ordinal": 1,
+      "target_count": 128,
+      "nll_sum": 562.0473096251953,
+      "nll_mean": 4.390994606446839,
+      "correct_top1": 36,
+      "accuracy": 0.28125,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 12851.049773748953,
+          "pre_elements": 82560,
+          "post_sum_squares": 86949934.70047754,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1109.23606808754,
+          "pre_elements": 82560,
+          "post_sum_squares": 237029172.36486647,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 129855.3679958916,
+          "pre_elements": 82560,
+          "post_sum_squares": 821883628.9543471,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 2282.3530686658105,
+          "pre_elements": 82560,
+          "post_sum_squares": 1180956551.3689818,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 159525.63137524677,
+          "pre_elements": 82560,
+          "post_sum_squares": 1650874046.7814145,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2470.049605142379,
+          "pre_elements": 82560,
+          "post_sum_squares": 890445432.410672,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 161792.50108443515,
+          "pre_elements": 82560,
+          "post_sum_squares": 1558432761.3161607,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 588.6357138282438,
+          "pre_elements": 82560,
+          "post_sum_squares": 2119296567.8783789,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 99,
+      "article_ordinal": 1,
+      "target_count": 128,
+      "nll_sum": 559.8765061579761,
+      "nll_mean": 4.374035204359188,
+      "correct_top1": 39,
+      "accuracy": 0.3046875,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 13297.844277209191,
+          "pre_elements": 82560,
+          "post_sum_squares": 86597132.01004748,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1131.7241921043435,
+          "pre_elements": 82560,
+          "post_sum_squares": 243628275.1088998,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 110208.15158013631,
+          "pre_elements": 82560,
+          "post_sum_squares": 777473122.6632495,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 2228.1579093852697,
+          "pre_elements": 82560,
+          "post_sum_squares": 1216939921.6077151,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 195797.10824657674,
+          "pre_elements": 82560,
+          "post_sum_squares": 1512267294.714275,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2700.8738449698344,
+          "pre_elements": 82560,
+          "post_sum_squares": 912119168.9500608,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 157466.77111922705,
+          "pre_elements": 82560,
+          "post_sum_squares": 1592335914.076148,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 498.6737141341134,
+          "pre_elements": 82560,
+          "post_sum_squares": 2337631574.9278984,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 100,
+      "article_ordinal": 1,
+      "target_count": 128,
+      "nll_sum": 562.2003106698394,
+      "nll_mean": 4.39218992710812,
+      "correct_top1": 38,
+      "accuracy": 0.296875,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 12404.04334726596,
+          "pre_elements": 82560,
+          "post_sum_squares": 90838030.80512393,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1079.3360198039873,
+          "pre_elements": 82560,
+          "post_sum_squares": 248384352.82115144,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 125509.43133810032,
+          "pre_elements": 82560,
+          "post_sum_squares": 633087260.7701759,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 2218.9247673119335,
+          "pre_elements": 82560,
+          "post_sum_squares": 1299037052.3169115,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 153637.88821122563,
+          "pre_elements": 82560,
+          "post_sum_squares": 1598260956.4770045,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2496.757340681584,
+          "pre_elements": 82560,
+          "post_sum_squares": 911902979.2630931,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 144194.5723564011,
+          "pre_elements": 82560,
+          "post_sum_squares": 1766392639.5446162,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 543.2523187610051,
+          "pre_elements": 82560,
+          "post_sum_squares": 2367655379.616126,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 101,
+      "article_ordinal": 1,
+      "target_count": 72,
+      "nll_sum": 319.0052836202085,
+      "nll_mean": 4.430628939169562,
+      "correct_top1": 20,
+      "accuracy": 0.2777777777777778,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 8137.152070786288,
+          "pre_elements": 46720,
+          "post_sum_squares": 46284810.35668209,
+          "post_elements": 46720
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 682.1867364712541,
+          "pre_elements": 46720,
+          "post_sum_squares": 219292893.30497736,
+          "post_elements": 46720
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 55974.926210034784,
+          "pre_elements": 46720,
+          "post_sum_squares": 432997749.1979426,
+          "post_elements": 46720
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 1096.381950593865,
+          "pre_elements": 46720,
+          "post_sum_squares": 627532571.8054707,
+          "post_elements": 46720
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 87765.98976231841,
+          "pre_elements": 46720,
+          "post_sum_squares": 914509656.7446492,
+          "post_elements": 46720
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 1480.875778677011,
+          "pre_elements": 46720,
+          "post_sum_squares": 385616701.4941639,
+          "post_elements": 46720
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 84697.08865131701,
+          "pre_elements": 46720,
+          "post_sum_squares": 1153934340.3085334,
+          "post_elements": 46720
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 299.6824806948981,
+          "pre_elements": 46720,
+          "post_sum_squares": 1233342394.5263436,
+          "post_elements": 46720
+        }
+      }
+    },
+    {
+      "source_index": 105,
+      "article_ordinal": 1,
+      "target_count": 76,
+      "nll_sum": 341.40783188212663,
+      "nll_mean": 4.492208314238508,
+      "correct_top1": 19,
+      "accuracy": 0.25,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 8299.62566649346,
+          "pre_elements": 49280,
+          "post_sum_squares": 55757371.165832825,
+          "post_elements": 49280
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 705.1252137787095,
+          "pre_elements": 49280,
+          "post_sum_squares": 222595752.4381554,
+          "post_elements": 49280
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 127011.95870512012,
+          "pre_elements": 49280,
+          "post_sum_squares": 364800659.0485593,
+          "post_elements": 49280
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 1553.5920270293334,
+          "pre_elements": 49280,
+          "post_sum_squares": 755845530.4023211,
+          "post_elements": 49280
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 94403.64353311472,
+          "pre_elements": 49280,
+          "post_sum_squares": 1037092337.5378325,
+          "post_elements": 49280
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 1492.2978648879553,
+          "pre_elements": 49280,
+          "post_sum_squares": 580451914.7729547,
+          "post_elements": 49280
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 102003.95042641634,
+          "pre_elements": 49280,
+          "post_sum_squares": 1026944291.5030848,
+          "post_elements": 49280
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 362.67936134543163,
+          "pre_elements": 49280,
+          "post_sum_squares": 1415211728.9482865,
+          "post_elements": 49280
+        }
+      }
+    },
+    {
+      "source_index": 106,
+      "article_ordinal": 1,
+      "target_count": 128,
+      "nll_sum": 564.8084623375908,
+      "nll_mean": 4.412566112012428,
+      "correct_top1": 43,
+      "accuracy": 0.3359375,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 14140.633538166261,
+          "pre_elements": 82560,
+          "post_sum_squares": 84619070.8688125,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1196.5789019831407,
+          "pre_elements": 82560,
+          "post_sum_squares": 239404672.01879275,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 139262.25416684573,
+          "pre_elements": 82560,
+          "post_sum_squares": 717930633.4399533,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 2376.081723770021,
+          "pre_elements": 82560,
+          "post_sum_squares": 1397973625.6221066,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 170603.3547017078,
+          "pre_elements": 82560,
+          "post_sum_squares": 1456949818.8064134,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2147.7327996109625,
+          "pre_elements": 82560,
+          "post_sum_squares": 1217427729.0783505,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 167106.08728199173,
+          "pre_elements": 82560,
+          "post_sum_squares": 1528411693.6928585,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 538.7352359152958,
+          "pre_elements": 82560,
+          "post_sum_squares": 2656799873.3779655,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 107,
+      "article_ordinal": 1,
+      "target_count": 128,
+      "nll_sum": 725.7095634629368,
+      "nll_mean": 5.669605964554194,
+      "correct_top1": 29,
+      "accuracy": 0.2265625,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 13019.540991741262,
+          "pre_elements": 82560,
+          "post_sum_squares": 91098684.13733374,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1325.5077029340134,
+          "pre_elements": 82560,
+          "post_sum_squares": 250942905.86878797,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 176890.13843582186,
+          "pre_elements": 82560,
+          "post_sum_squares": 776095196.6354096,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 2793.545692418332,
+          "pre_elements": 82560,
+          "post_sum_squares": 1536546509.9010744,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 183796.35821096416,
+          "pre_elements": 82560,
+          "post_sum_squares": 1489417860.4189336,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2478.5393296150028,
+          "pre_elements": 82560,
+          "post_sum_squares": 1147130010.1133857,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 180873.83254939996,
+          "pre_elements": 82560,
+          "post_sum_squares": 1449140498.9760396,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 565.6885771342811,
+          "pre_elements": 82560,
+          "post_sum_squares": 2738737187.712637,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 111,
+      "article_ordinal": 1,
+      "target_count": 128,
+      "nll_sum": 598.3685845264699,
+      "nll_mean": 4.674754566613046,
+      "correct_top1": 39,
+      "accuracy": 0.3046875,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 13651.038439878925,
+          "pre_elements": 82560,
+          "post_sum_squares": 86580445.11192094,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1097.3363215578909,
+          "pre_elements": 82560,
+          "post_sum_squares": 239976755.918879,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 92339.61200403632,
+          "pre_elements": 82560,
+          "post_sum_squares": 888168607.2663448,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 1983.85991581436,
+          "pre_elements": 82560,
+          "post_sum_squares": 1183435864.2943969,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 148733.23143192806,
+          "pre_elements": 82560,
+          "post_sum_squares": 1608065811.1186628,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2335.779192989174,
+          "pre_elements": 82560,
+          "post_sum_squares": 782325044.3056345,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 162615.62644974003,
+          "pre_elements": 82560,
+          "post_sum_squares": 1476276959.0410154,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 562.0180891520024,
+          "pre_elements": 82560,
+          "post_sum_squares": 2122387784.489638,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 112,
+      "article_ordinal": 1,
+      "target_count": 119,
+      "nll_sum": 680.2913414831273,
+      "nll_mean": 5.716733962043087,
+      "correct_top1": 27,
+      "accuracy": 0.226890756302521,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 12393.910712982932,
+          "pre_elements": 76800,
+          "post_sum_squares": 86257345.15566176,
+          "post_elements": 76800
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1012.0020702423855,
+          "pre_elements": 76800,
+          "post_sum_squares": 245613983.03985387,
+          "post_elements": 76800
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 103246.06854218403,
+          "pre_elements": 76800,
+          "post_sum_squares": 854619210.1919682,
+          "post_elements": 76800
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 2281.610154250212,
+          "pre_elements": 76800,
+          "post_sum_squares": 1018869250.5042975,
+          "post_elements": 76800
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 128173.27982342606,
+          "pre_elements": 76800,
+          "post_sum_squares": 1827049230.3847976,
+          "post_elements": 76800
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2416.6202105993734,
+          "pre_elements": 76800,
+          "post_sum_squares": 860008791.358818,
+          "post_elements": 76800
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 159454.19852774183,
+          "pre_elements": 76800,
+          "post_sum_squares": 1569671501.2159986,
+          "post_elements": 76800
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 611.5458925895797,
+          "pre_elements": 76800,
+          "post_sum_squares": 1974644728.8051996,
+          "post_elements": 76800
+        }
+      }
+    },
+    {
+      "source_index": 118,
+      "article_ordinal": 2,
+      "target_count": 128,
+      "nll_sum": 517.8741913646809,
+      "nll_mean": 4.045892120036569,
+      "correct_top1": 37,
+      "accuracy": 0.2890625,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 14781.675914617057,
+          "pre_elements": 82560,
+          "post_sum_squares": 81421053.2617885,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1333.0993698036382,
+          "pre_elements": 82560,
+          "post_sum_squares": 238239140.292342,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 85117.41530716323,
+          "pre_elements": 82560,
+          "post_sum_squares": 1279091687.7528284,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 1998.6234134789283,
+          "pre_elements": 82560,
+          "post_sum_squares": 1377383973.9876792,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 191735.31360935603,
+          "pre_elements": 82560,
+          "post_sum_squares": 1324741209.7658474,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2151.948700556687,
+          "pre_elements": 82560,
+          "post_sum_squares": 1312842002.3608246,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 188625.87782760395,
+          "pre_elements": 82560,
+          "post_sum_squares": 1609392347.951644,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 484.81993057991724,
+          "pre_elements": 82560,
+          "post_sum_squares": 3013247252.2000737,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 119,
+      "article_ordinal": 2,
+      "target_count": 128,
+      "nll_sum": 474.6576783595374,
+      "nll_mean": 3.708263112183886,
+      "correct_top1": 45,
+      "accuracy": 0.3515625,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 15109.27754902173,
+          "pre_elements": 82560,
+          "post_sum_squares": 80325943.52438504,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1266.0297851326618,
+          "pre_elements": 82560,
+          "post_sum_squares": 238952946.01542103,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 90037.14417910507,
+          "pre_elements": 82560,
+          "post_sum_squares": 1346209016.9409218,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 1977.1066975640833,
+          "pre_elements": 82560,
+          "post_sum_squares": 1484799974.4554324,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 198579.3220450008,
+          "pre_elements": 82560,
+          "post_sum_squares": 1549763469.0358481,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2263.9927490849323,
+          "pre_elements": 82560,
+          "post_sum_squares": 1209002291.6568093,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 173622.9893092112,
+          "pre_elements": 82560,
+          "post_sum_squares": 1753795492.0393217,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 513.0687591776748,
+          "pre_elements": 82560,
+          "post_sum_squares": 2587344211.806184,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 120,
+      "article_ordinal": 2,
+      "target_count": 128,
+      "nll_sum": 533.2537322565913,
+      "nll_mean": 4.16604478325462,
+      "correct_top1": 44,
+      "accuracy": 0.34375,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 15043.125983264454,
+          "pre_elements": 82560,
+          "post_sum_squares": 80568038.59471324,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1208.215682781263,
+          "pre_elements": 82560,
+          "post_sum_squares": 237653159.2093531,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 136932.22268917918,
+          "pre_elements": 82560,
+          "post_sum_squares": 801652684.8263198,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 2072.4535816647376,
+          "pre_elements": 82560,
+          "post_sum_squares": 1277421019.7286255,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 127601.65215835089,
+          "pre_elements": 82560,
+          "post_sum_squares": 1852012265.5988975,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2255.7279957754417,
+          "pre_elements": 82560,
+          "post_sum_squares": 1119506779.6712365,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 159737.69743716664,
+          "pre_elements": 82560,
+          "post_sum_squares": 1795712384.7901983,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 468.48058808462906,
+          "pre_elements": 82560,
+          "post_sum_squares": 2882573521.705218,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 125,
+      "article_ordinal": 2,
+      "target_count": 128,
+      "nll_sum": 507.2239364378329,
+      "nll_mean": 3.9626870034205695,
+      "correct_top1": 45,
+      "accuracy": 0.3515625,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 13861.56172924186,
+          "pre_elements": 82560,
+          "post_sum_squares": 79708800.27910313,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1439.2446523186409,
+          "pre_elements": 82560,
+          "post_sum_squares": 247908000.71221548,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 85759.35356445311,
+          "pre_elements": 82560,
+          "post_sum_squares": 1143767433.4863744,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 2476.524881351352,
+          "pre_elements": 82560,
+          "post_sum_squares": 1378833270.0244188,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 161552.36408373577,
+          "pre_elements": 82560,
+          "post_sum_squares": 1590255939.1412804,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2372.551781759351,
+          "pre_elements": 82560,
+          "post_sum_squares": 1184425280.1265163,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 188633.7348285573,
+          "pre_elements": 82560,
+          "post_sum_squares": 1457147412.5979362,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 529.4827282065772,
+          "pre_elements": 82560,
+          "post_sum_squares": 2671205416.392044,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 126,
+      "article_ordinal": 2,
+      "target_count": 128,
+      "nll_sum": 403.6908719599014,
+      "nll_mean": 3.15383493718673,
+      "correct_top1": 50,
+      "accuracy": 0.390625,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 14340.302422690918,
+          "pre_elements": 82560,
+          "post_sum_squares": 80309191.53283298,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1183.1258664738675,
+          "pre_elements": 82560,
+          "post_sum_squares": 231044521.0127492,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 70666.139559392,
+          "pre_elements": 82560,
+          "post_sum_squares": 1647619542.8039885,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 1698.6365711730937,
+          "pre_elements": 82560,
+          "post_sum_squares": 1299794143.0590525,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 221840.31570687154,
+          "pre_elements": 82560,
+          "post_sum_squares": 1216505092.5909615,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2278.315157744491,
+          "pre_elements": 82560,
+          "post_sum_squares": 914788741.9068389,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 182470.02856271405,
+          "pre_elements": 82560,
+          "post_sum_squares": 1526281271.9623723,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 527.1014298631126,
+          "pre_elements": 82560,
+          "post_sum_squares": 2387764485.037854,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 130,
+      "article_ordinal": 2,
+      "target_count": 128,
+      "nll_sum": 543.5205380953848,
+      "nll_mean": 4.246254203870194,
+      "correct_top1": 36,
+      "accuracy": 0.28125,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 14476.086866025933,
+          "pre_elements": 82560,
+          "post_sum_squares": 86498789.48556271,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1170.1649035818257,
+          "pre_elements": 82560,
+          "post_sum_squares": 244926878.26856378,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 89745.9409818964,
+          "pre_elements": 82560,
+          "post_sum_squares": 1426717327.4445012,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 1544.977454635305,
+          "pre_elements": 82560,
+          "post_sum_squares": 1308143403.2805033,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 208076.64112939383,
+          "pre_elements": 82560,
+          "post_sum_squares": 1313131066.9088473,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 1744.707688344754,
+          "pre_elements": 82560,
+          "post_sum_squares": 1340092515.4991164,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 187832.67882232828,
+          "pre_elements": 82560,
+          "post_sum_squares": 1619493827.2083693,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 423.59119189960984,
+          "pre_elements": 82560,
+          "post_sum_squares": 2695887147.185314,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 131,
+      "article_ordinal": 2,
+      "target_count": 128,
+      "nll_sum": 570.596706163371,
+      "nll_mean": 4.457786766901336,
+      "correct_top1": 38,
+      "accuracy": 0.296875,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 14306.777013673967,
+          "pre_elements": 82560,
+          "post_sum_squares": 78719490.67263387,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1160.61149395364,
+          "pre_elements": 82560,
+          "post_sum_squares": 243399251.60576925,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 81619.91949274114,
+          "pre_elements": 82560,
+          "post_sum_squares": 1018811900.1932212,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 2130.055487058524,
+          "pre_elements": 82560,
+          "post_sum_squares": 1219355328.3884854,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 179378.8739716379,
+          "pre_elements": 82560,
+          "post_sum_squares": 1470899092.3094358,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2957.757349235959,
+          "pre_elements": 82560,
+          "post_sum_squares": 1078410512.3142505,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 172850.60096460365,
+          "pre_elements": 82560,
+          "post_sum_squares": 1782974331.173153,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 466.5026038882387,
+          "pre_elements": 82560,
+          "post_sum_squares": 2800115067.5504346,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 135,
+      "article_ordinal": 2,
+      "target_count": 128,
+      "nll_sum": 302.094991715232,
+      "nll_mean": 2.36011712277525,
+      "correct_top1": 69,
+      "accuracy": 0.5390625,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 16030.03488533702,
+          "pre_elements": 82560,
+          "post_sum_squares": 74439500.67568716,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1528.0579837959162,
+          "pre_elements": 82560,
+          "post_sum_squares": 226922434.45323333,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 58350.59516552945,
+          "pre_elements": 82560,
+          "post_sum_squares": 2377513823.801342,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 1309.2891488092087,
+          "pre_elements": 82560,
+          "post_sum_squares": 1708912818.3303227,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 251929.21101724455,
+          "pre_elements": 82560,
+          "post_sum_squares": 1148532482.3500013,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 1616.1482108724103,
+          "pre_elements": 82560,
+          "post_sum_squares": 1501296729.7537155,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 177051.94628005632,
+          "pre_elements": 82560,
+          "post_sum_squares": 1934674329.464665,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 558.241946953057,
+          "pre_elements": 82560,
+          "post_sum_squares": 2577409004.969628,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 136,
+      "article_ordinal": 2,
+      "target_count": 128,
+      "nll_sum": 409.51119905445375,
+      "nll_mean": 3.19930624261292,
+      "correct_top1": 51,
+      "accuracy": 0.3984375,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 16184.414422617567,
+          "pre_elements": 82560,
+          "post_sum_squares": 78170644.21067834,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1305.2059544688427,
+          "pre_elements": 82560,
+          "post_sum_squares": 234093357.08194107,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 93263.20910597965,
+          "pre_elements": 82560,
+          "post_sum_squares": 1490469682.8672614,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 1536.6839598105144,
+          "pre_elements": 82560,
+          "post_sum_squares": 1746944836.637939,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 233082.04599049408,
+          "pre_elements": 82560,
+          "post_sum_squares": 1297317971.5140204,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 1942.1876960233958,
+          "pre_elements": 82560,
+          "post_sum_squares": 1438052234.3231912,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 177022.87932580328,
+          "pre_elements": 82560,
+          "post_sum_squares": 1811961339.5230024,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 512.0377119998969,
+          "pre_elements": 82560,
+          "post_sum_squares": 2933711941.269004,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 140,
+      "article_ordinal": 2,
+      "target_count": 94,
+      "nll_sum": 400.47397793945856,
+      "nll_mean": 4.260361467441048,
+      "correct_top1": 25,
+      "accuracy": 0.26595744680851063,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 10876.04932561798,
+          "pre_elements": 60800,
+          "post_sum_squares": 63598286.17940824,
+          "post_elements": 60800
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 868.8540676362961,
+          "pre_elements": 60800,
+          "post_sum_squares": 223743043.87852263,
+          "post_elements": 60800
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 94803.96393873464,
+          "pre_elements": 60800,
+          "post_sum_squares": 614642377.1648433,
+          "post_elements": 60800
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 1583.4155011717567,
+          "pre_elements": 60800,
+          "post_sum_squares": 913827560.1982869,
+          "post_elements": 60800
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 99293.95725340696,
+          "pre_elements": 60800,
+          "post_sum_squares": 1420450979.8236165,
+          "post_elements": 60800
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 1761.496583604011,
+          "pre_elements": 60800,
+          "post_sum_squares": 716109449.8243713,
+          "post_elements": 60800
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 120834.48917107328,
+          "pre_elements": 60800,
+          "post_sum_squares": 1326170206.6236634,
+          "post_elements": 60800
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 350.75160527649075,
+          "pre_elements": 60800,
+          "post_sum_squares": 2120099246.3952734,
+          "post_elements": 60800
+        }
+      }
+    },
+    {
+      "source_index": 141,
+      "article_ordinal": 2,
+      "target_count": 128,
+      "nll_sum": 559.1438725086045,
+      "nll_mean": 4.368311503973473,
+      "correct_top1": 44,
+      "accuracy": 0.34375,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 14514.138331445885,
+          "pre_elements": 82560,
+          "post_sum_squares": 84607648.66688837,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1348.1421288117572,
+          "pre_elements": 82560,
+          "post_sum_squares": 249947195.73180443,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 92853.904852614,
+          "pre_elements": 82560,
+          "post_sum_squares": 1119383920.3130047,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 2064.312539043249,
+          "pre_elements": 82560,
+          "post_sum_squares": 1228474798.7256856,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 167377.71276333585,
+          "pre_elements": 82560,
+          "post_sum_squares": 1668295044.5281074,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2368.7247569184774,
+          "pre_elements": 82560,
+          "post_sum_squares": 899602083.9226211,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 153160.16502645763,
+          "pre_elements": 82560,
+          "post_sum_squares": 1750889219.9909763,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 605.478028406561,
+          "pre_elements": 82560,
+          "post_sum_squares": 2193747807.3677654,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 142,
+      "article_ordinal": 2,
+      "target_count": 128,
+      "nll_sum": 559.5029615829699,
+      "nll_mean": 4.371116887366952,
+      "correct_top1": 40,
+      "accuracy": 0.3125,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 14191.69848119311,
+          "pre_elements": 82560,
+          "post_sum_squares": 87109626.9037196,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1113.1053772846922,
+          "pre_elements": 82560,
+          "post_sum_squares": 250066959.46767387,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 110971.65559345296,
+          "pre_elements": 82560,
+          "post_sum_squares": 1035986735.7043889,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 1730.2595149572496,
+          "pre_elements": 82560,
+          "post_sum_squares": 1314232336.6142075,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 182605.02649736282,
+          "pre_elements": 82560,
+          "post_sum_squares": 1449994342.2866302,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2073.864527086066,
+          "pre_elements": 82560,
+          "post_sum_squares": 1153214427.021083,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 154002.3926353117,
+          "pre_elements": 82560,
+          "post_sum_squares": 2076980240.9281242,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 465.78128934394454,
+          "pre_elements": 82560,
+          "post_sum_squares": 2592100417.1502333,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 143,
+      "article_ordinal": 2,
+      "target_count": 128,
+      "nll_sum": 659.7953605452785,
+      "nll_mean": 5.1546512542599885,
+      "correct_top1": 32,
+      "accuracy": 0.25,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 13315.655519833675,
+          "pre_elements": 82560,
+          "post_sum_squares": 89606769.35009138,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1177.0520873035075,
+          "pre_elements": 82560,
+          "post_sum_squares": 246133009.47584715,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 88176.78451392916,
+          "pre_elements": 82560,
+          "post_sum_squares": 1006501534.2484971,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 2270.2568450275385,
+          "pre_elements": 82560,
+          "post_sum_squares": 1231636775.875988,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 185562.430786959,
+          "pre_elements": 82560,
+          "post_sum_squares": 1365708477.4586918,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2589.502367486165,
+          "pre_elements": 82560,
+          "post_sum_squares": 995721710.9719768,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 164809.4813709397,
+          "pre_elements": 82560,
+          "post_sum_squares": 1738777656.432129,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 480.3700525993579,
+          "pre_elements": 82560,
+          "post_sum_squares": 2642825763.225038,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 147,
+      "article_ordinal": 2,
+      "target_count": 128,
+      "nll_sum": 449.0715193407377,
+      "nll_mean": 3.5083712448495135,
+      "correct_top1": 49,
+      "accuracy": 0.3828125,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 15158.206109047374,
+          "pre_elements": 82560,
+          "post_sum_squares": 74732079.04757655,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1268.6107766684504,
+          "pre_elements": 82560,
+          "post_sum_squares": 231930301.29010692,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 81305.02193576118,
+          "pre_elements": 82560,
+          "post_sum_squares": 1376310297.8176484,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 1627.8798286519968,
+          "pre_elements": 82560,
+          "post_sum_squares": 1461585391.9769163,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 174383.3048942425,
+          "pre_elements": 82560,
+          "post_sum_squares": 1364693163.2385774,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2243.919670391251,
+          "pre_elements": 82560,
+          "post_sum_squares": 1161182448.3273058,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 167093.34295263886,
+          "pre_elements": 82560,
+          "post_sum_squares": 1857826647.6666126,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 519.7342328245986,
+          "pre_elements": 82560,
+          "post_sum_squares": 2545169437.3050914,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 179,
+      "article_ordinal": 3,
+      "target_count": 128,
+      "nll_sum": 541.567671662604,
+      "nll_mean": 4.2309974348640935,
+      "correct_top1": 43,
+      "accuracy": 0.3359375,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 13147.165257560739,
+          "pre_elements": 82560,
+          "post_sum_squares": 91135291.50420204,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1173.620312675016,
+          "pre_elements": 82560,
+          "post_sum_squares": 247560315.1196799,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 115017.54815851779,
+          "pre_elements": 82560,
+          "post_sum_squares": 1300009654.8207226,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 2001.9279194302726,
+          "pre_elements": 82560,
+          "post_sum_squares": 1338230401.9838147,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 176703.62138467075,
+          "pre_elements": 82560,
+          "post_sum_squares": 1523690394.8239608,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2221.520347138635,
+          "pre_elements": 82560,
+          "post_sum_squares": 1091051907.6103656,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 188642.3830484676,
+          "pre_elements": 82560,
+          "post_sum_squares": 1707834655.0304446,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 481.1014291608345,
+          "pre_elements": 82560,
+          "post_sum_squares": 2652585940.6159115,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 180,
+      "article_ordinal": 3,
+      "target_count": 128,
+      "nll_sum": 554.0837289011106,
+      "nll_mean": 4.3287791320399265,
+      "correct_top1": 38,
+      "accuracy": 0.296875,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 13113.814605070456,
+          "pre_elements": 82560,
+          "post_sum_squares": 79682972.40439731,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1011.8789524924218,
+          "pre_elements": 82560,
+          "post_sum_squares": 237211590.19269782,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 129856.56686477643,
+          "pre_elements": 82560,
+          "post_sum_squares": 793795488.2987814,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 1834.6947011830043,
+          "pre_elements": 82560,
+          "post_sum_squares": 1133196298.025739,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 137402.3820674565,
+          "pre_elements": 82560,
+          "post_sum_squares": 1754457139.4908967,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2148.688988929579,
+          "pre_elements": 82560,
+          "post_sum_squares": 838560747.3850949,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 152392.41546173202,
+          "pre_elements": 82560,
+          "post_sum_squares": 1775683170.5794697,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 424.76309568796586,
+          "pre_elements": 82560,
+          "post_sum_squares": 2399707626.309059,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 184,
+      "article_ordinal": 3,
+      "target_count": 107,
+      "nll_sum": 462.190928084543,
+      "nll_mean": 4.3195413839676915,
+      "correct_top1": 37,
+      "accuracy": 0.34579439252336447,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 11167.268123296735,
+          "pre_elements": 69120,
+          "post_sum_squares": 73384790.5332874,
+          "post_elements": 69120
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 886.09366977377,
+          "pre_elements": 69120,
+          "post_sum_squares": 230622327.3299914,
+          "post_elements": 69120
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 86586.98634964478,
+          "pre_elements": 69120,
+          "post_sum_squares": 650975509.0725118,
+          "post_elements": 69120
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 1657.6809821155166,
+          "pre_elements": 69120,
+          "post_sum_squares": 1059159031.834208,
+          "post_elements": 69120
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 106413.53515266877,
+          "pre_elements": 69120,
+          "post_sum_squares": 1499358391.6616669,
+          "post_elements": 69120
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 1850.084926055275,
+          "pre_elements": 69120,
+          "post_sum_squares": 856535199.9485248,
+          "post_elements": 69120
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 123250.64594568321,
+          "pre_elements": 69120,
+          "post_sum_squares": 1567705627.3380914,
+          "post_elements": 69120
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 337.519006479779,
+          "pre_elements": 69120,
+          "post_sum_squares": 2315175362.59187,
+          "post_elements": 69120
+        }
+      }
+    },
+    {
+      "source_index": 185,
+      "article_ordinal": 3,
+      "target_count": 128,
+      "nll_sum": 487.57582813710906,
+      "nll_mean": 3.8091861573211645,
+      "correct_top1": 42,
+      "accuracy": 0.328125,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 13161.538175029746,
+          "pre_elements": 82560,
+          "post_sum_squares": 82454438.35274161,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1072.475326176088,
+          "pre_elements": 82560,
+          "post_sum_squares": 236984098.5248263,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 102726.11559672134,
+          "pre_elements": 82560,
+          "post_sum_squares": 870704228.6259029,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 2071.5792818806844,
+          "pre_elements": 82560,
+          "post_sum_squares": 1242977946.5573783,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 140058.61447210997,
+          "pre_elements": 82560,
+          "post_sum_squares": 1872742377.948055,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2275.7811419749505,
+          "pre_elements": 82560,
+          "post_sum_squares": 913376928.1500041,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 148722.98368301668,
+          "pre_elements": 82560,
+          "post_sum_squares": 1697528100.2388358,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 483.7291724018594,
+          "pre_elements": 82560,
+          "post_sum_squares": 2501126175.2437334,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 186,
+      "article_ordinal": 3,
+      "target_count": 128,
+      "nll_sum": 477.72332724968146,
+      "nll_mean": 3.7322134941381364,
+      "correct_top1": 48,
+      "accuracy": 0.375,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 13144.194526075014,
+          "pre_elements": 82560,
+          "post_sum_squares": 96726349.74679774,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1209.7913962574266,
+          "pre_elements": 82560,
+          "post_sum_squares": 250151339.37272134,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 93230.26192579283,
+          "pre_elements": 82560,
+          "post_sum_squares": 1353063929.366375,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 1790.6767368214123,
+          "pre_elements": 82560,
+          "post_sum_squares": 1405003921.1417146,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 198176.67407542167,
+          "pre_elements": 82560,
+          "post_sum_squares": 1396903569.194796,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2088.416656585153,
+          "pre_elements": 82560,
+          "post_sum_squares": 1184206072.8286157,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 159216.55938987667,
+          "pre_elements": 82560,
+          "post_sum_squares": 2141328912.551188,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 445.7165563328756,
+          "pre_elements": 82560,
+          "post_sum_squares": 2647340024.0465555,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 187,
+      "article_ordinal": 3,
+      "target_count": 128,
+      "nll_sum": 507.75599661213346,
+      "nll_mean": 3.9668437235322926,
+      "correct_top1": 47,
+      "accuracy": 0.3671875,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 12931.282536397463,
+          "pre_elements": 82560,
+          "post_sum_squares": 88494258.59343255,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1251.9637268433103,
+          "pre_elements": 82560,
+          "post_sum_squares": 249634799.25210074,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 84928.19136410521,
+          "pre_elements": 82560,
+          "post_sum_squares": 1730694630.296475,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 1953.6519997772054,
+          "pre_elements": 82560,
+          "post_sum_squares": 1276423746.90558,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 159720.16023316124,
+          "pre_elements": 82560,
+          "post_sum_squares": 1557239200.5594308,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2128.20347303694,
+          "pre_elements": 82560,
+          "post_sum_squares": 1130305096.581366,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 181407.68470468224,
+          "pre_elements": 82560,
+          "post_sum_squares": 1760730905.7977324,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 445.1946548204035,
+          "pre_elements": 82560,
+          "post_sum_squares": 2561605785.544525,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 191,
+      "article_ordinal": 3,
+      "target_count": 128,
+      "nll_sum": 619.6419581358787,
+      "nll_mean": 4.840952797936552,
+      "correct_top1": 37,
+      "accuracy": 0.2890625,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 12471.833225434912,
+          "pre_elements": 82560,
+          "post_sum_squares": 92833490.32027343,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1093.1438069893563,
+          "pre_elements": 82560,
+          "post_sum_squares": 256531250.76310644,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 131520.28130096744,
+          "pre_elements": 82560,
+          "post_sum_squares": 826290785.261574,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 1966.8535760571497,
+          "pre_elements": 82560,
+          "post_sum_squares": 1165707503.6306076,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 137155.24279223254,
+          "pre_elements": 82560,
+          "post_sum_squares": 1755678472.4297183,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2109.668347321087,
+          "pre_elements": 82560,
+          "post_sum_squares": 771834830.0324057,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 143216.46242898173,
+          "pre_elements": 82560,
+          "post_sum_squares": 2171378175.5170107,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 399.00810232488095,
+          "pre_elements": 82560,
+          "post_sum_squares": 2207191801.9501286,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 192,
+      "article_ordinal": 3,
+      "target_count": 128,
+      "nll_sum": 359.2426858134568,
+      "nll_mean": 2.806583482917631,
+      "correct_top1": 52,
+      "accuracy": 0.40625,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 14848.163776927342,
+          "pre_elements": 82560,
+          "post_sum_squares": 84000593.03267646,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1404.5816314102049,
+          "pre_elements": 82560,
+          "post_sum_squares": 230001512.82536545,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 87017.30898832175,
+          "pre_elements": 82560,
+          "post_sum_squares": 1170229143.886287,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 1468.9613368512355,
+          "pre_elements": 82560,
+          "post_sum_squares": 1533291860.9930048,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 161007.55745137425,
+          "pre_elements": 82560,
+          "post_sum_squares": 1411015060.4638,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 1861.3289031549084,
+          "pre_elements": 82560,
+          "post_sum_squares": 1372769316.5033417,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 178057.24237411752,
+          "pre_elements": 82560,
+          "post_sum_squares": 1781289931.36882,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 527.8332449794293,
+          "pre_elements": 82560,
+          "post_sum_squares": 2456783247.0248885,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 193,
+      "article_ordinal": 3,
+      "target_count": 128,
+      "nll_sum": 462.6161373835057,
+      "nll_mean": 3.6141885733086383,
+      "correct_top1": 47,
+      "accuracy": 0.3671875,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 13703.417207110431,
+          "pre_elements": 82560,
+          "post_sum_squares": 89005726.80592296,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1291.745713514023,
+          "pre_elements": 82560,
+          "post_sum_squares": 236640492.55379304,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 84941.51356904005,
+          "pre_elements": 82560,
+          "post_sum_squares": 1071394798.6853852,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 1657.8569737588414,
+          "pre_elements": 82560,
+          "post_sum_squares": 1503620579.466816,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 141723.10947946814,
+          "pre_elements": 82560,
+          "post_sum_squares": 1675756790.7361674,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 1960.146321280453,
+          "pre_elements": 82560,
+          "post_sum_squares": 1334299906.7352686,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 178296.8298817242,
+          "pre_elements": 82560,
+          "post_sum_squares": 2047862190.141334,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 470.9689010126024,
+          "pre_elements": 82560,
+          "post_sum_squares": 2795100644.9633346,
+          "post_elements": 82560
+        }
+      }
+    },
+    {
+      "source_index": 197,
+      "article_ordinal": 3,
+      "target_count": 128,
+      "nll_sum": 435.2643297268078,
+      "nll_mean": 3.4005025759906857,
+      "correct_top1": 58,
+      "accuracy": 0.453125,
+      "norm_diagnostics": {
+        "model.layers.4.self_attn.o_proj.weight": {
+          "pre_sum_squares": 14105.912312710603,
+          "pre_elements": 82560,
+          "post_sum_squares": 93138035.17062643,
+          "post_elements": 82560
+        },
+        "model.layers.4.mlp.down_proj.weight": {
+          "pre_sum_squares": 1286.5556162399798,
+          "pre_elements": 82560,
+          "post_sum_squares": 256048633.5839594,
+          "post_elements": 82560
+        },
+        "model.layers.12.self_attn.o_proj.weight": {
+          "pre_sum_squares": 126059.12105606172,
+          "pre_elements": 82560,
+          "post_sum_squares": 1228287098.7436829,
+          "post_elements": 82560
+        },
+        "model.layers.12.mlp.down_proj.weight": {
+          "pre_sum_squares": 1910.4633824530958,
+          "pre_elements": 82560,
+          "post_sum_squares": 1240058451.5795264,
+          "post_elements": 82560
+        },
+        "model.layers.13.self_attn.o_proj.weight": {
+          "pre_sum_squares": 179430.37588112842,
+          "pre_elements": 82560,
+          "post_sum_squares": 1524427279.569035,
+          "post_elements": 82560
+        },
+        "model.layers.13.mlp.down_proj.weight": {
+          "pre_sum_squares": 2467.0378590507657,
+          "pre_elements": 82560,
+          "post_sum_squares": 773632136.2317246,
+          "post_elements": 82560
+        },
+        "model.layers.15.self_attn.o_proj.weight": {
+          "pre_sum_squares": 162090.26914870873,
+          "pre_elements": 82560,
+          "post_sum_squares": 2367413253.531551,
+          "post_elements": 82560
+        },
+        "model.layers.15.mlp.down_proj.weight": {
+          "pre_sum_squares": 502.3293756635279,
+          "pre_elements": 82560,
+          "post_sum_squares": 2144823205.382812,
+          "post_elements": 82560
+        }
+      }
+    }
+  ],
+  "target_count": 7443,
+  "nll_token_weighted": 4.184538965321686,
+  "perplexity": 65.66322091527691,
+  "correct_top1": 2360,
+  "top1_accuracy": 0.3170764476689507,
+  "elapsed_seconds": 60.89274460799061,
+  "reused_identical_arm": "default_native"
+}

@@ -1,0 +1,524 @@
+{
+  "primary": {
+    "arms": {
+      "base": {
+        "squad_n": 240,
+        "articles": 48,
+        "em": 14,
+        "f1": 15.396875030863455,
+        "arc_n": 512,
+        "arc_correct": 193
+      },
+      "writer_only": {
+        "squad_n": 240,
+        "articles": 48,
+        "em": 20,
+        "f1": 16.72603508948239,
+        "arc_n": 512,
+        "arc_correct": 187
+      },
+      "current": {
+        "squad_n": 240,
+        "articles": 48,
+        "em": 20,
+        "f1": 16.58693970773995,
+        "arc_n": 512,
+        "arc_correct": 187
+      },
+      "corrected": {
+        "squad_n": 240,
+        "articles": 48,
+        "em": 20,
+        "f1": 16.72603508948239,
+        "arc_n": 512,
+        "arc_correct": 187
+      }
+    },
+    "contrasts": {
+      "corrected-current": {
+        "squad_em": {
+          "delta_pp": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "improved": 0,
+          "worsened": 0,
+          "changed": 12,
+          "mcnemar_exact_descriptive": 1
+        },
+        "squad_f1": {
+          "delta_pp": 0.13909538174244054,
+          "ci95": [
+            -0.027777777777777794,
+            0.42501616031027795
+          ],
+          "improved": 2,
+          "worsened": 1,
+          "changed": 12
+        },
+        "arc_ok": {
+          "delta_pp": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "improved": 0,
+          "worsened": 0,
+          "changed": 1,
+          "mcnemar_exact_descriptive": 1
+        }
+      },
+      "corrected-writer_only": {
+        "squad_em": {
+          "delta_pp": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "improved": 0,
+          "worsened": 0,
+          "changed": 0,
+          "mcnemar_exact_descriptive": 1
+        },
+        "squad_f1": {
+          "delta_pp": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "improved": 0,
+          "worsened": 0,
+          "changed": 0
+        },
+        "arc_ok": {
+          "delta_pp": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "improved": 0,
+          "worsened": 0,
+          "changed": 0,
+          "mcnemar_exact_descriptive": 1
+        }
+      },
+      "current-base": {
+        "squad_em": {
+          "delta_pp": 2.5,
+          "ci95": [
+            0.8333333333333334,
+            4.583333333333333
+          ],
+          "improved": 6,
+          "worsened": 0,
+          "changed": 191,
+          "mcnemar_exact_descriptive": 0.03125
+        },
+        "squad_f1": {
+          "delta_pp": 1.1900646768764955,
+          "ci95": [
+            -0.9355147599665495,
+            3.3351915321768044
+          ],
+          "improved": 43,
+          "worsened": 41,
+          "changed": 191
+        },
+        "arc_ok": {
+          "delta_pp": -1.171875,
+          "ci95": [
+            -3.3203125,
+            0.9765625
+          ],
+          "improved": 14,
+          "worsened": 20,
+          "changed": 67,
+          "mcnemar_exact_descriptive": 0.39152830513194203
+        }
+      },
+      "corrected-base": {
+        "squad_em": {
+          "delta_pp": 2.5,
+          "ci95": [
+            0.8333333333333334,
+            4.583333333333333
+          ],
+          "improved": 6,
+          "worsened": 0,
+          "changed": 192,
+          "mcnemar_exact_descriptive": 0.03125
+        },
+        "squad_f1": {
+          "delta_pp": 1.329160058618936,
+          "ci95": [
+            -0.8270993438834836,
+            3.4610119550928373
+          ],
+          "improved": 44,
+          "worsened": 41,
+          "changed": 192
+        },
+        "arc_ok": {
+          "delta_pp": -1.171875,
+          "ci95": [
+            -3.3203125,
+            0.9765625
+          ],
+          "improved": 14,
+          "worsened": 20,
+          "changed": 66,
+          "mcnemar_exact_descriptive": 0.39152830513194203
+        }
+      }
+    }
+  },
+  "extension": {
+    "arms": {
+      "base": {
+        "squad_n": 1739,
+        "articles": 48,
+        "em": 127,
+        "f1": 19.031549528148602,
+        "arc_n": 1864,
+        "arc_correct": 714
+      },
+      "writer_only": {
+        "squad_n": 1739,
+        "articles": 48,
+        "em": 136,
+        "f1": 17.768629748268243,
+        "arc_n": 1864,
+        "arc_correct": 699
+      },
+      "current": {
+        "squad_n": 1739,
+        "articles": 48,
+        "em": 144,
+        "f1": 18.18052934109613,
+        "arc_n": 1864,
+        "arc_correct": 701
+      },
+      "corrected": {
+        "squad_n": 1739,
+        "articles": 48,
+        "em": 136,
+        "f1": 17.768629748268243,
+        "arc_n": 1864,
+        "arc_correct": 699
+      }
+    },
+    "contrasts": {
+      "corrected-current": {
+        "squad_em": {
+          "delta_pp": -0.46003450258769407,
+          "ci95": [
+            -0.917443576990905,
+            -0.05847782423348092
+          ],
+          "improved": 2,
+          "worsened": 10,
+          "changed": 131,
+          "mcnemar_exact_descriptive": 0.03857421875
+        },
+        "squad_f1": {
+          "delta_pp": -0.4118995928278857,
+          "ci95": [
+            -0.832230631774617,
+            -0.025190920464305537
+          ],
+          "improved": 23,
+          "worsened": 28,
+          "changed": 131
+        },
+        "arc_ok": {
+          "delta_pp": -0.1072961373390558,
+          "ci95": [
+            -0.26824034334763946,
+            0.0
+          ],
+          "improved": 0,
+          "worsened": 2,
+          "changed": 5,
+          "mcnemar_exact_descriptive": 0.5
+        }
+      },
+      "corrected-writer_only": {
+        "squad_em": {
+          "delta_pp": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "improved": 0,
+          "worsened": 0,
+          "changed": 0,
+          "mcnemar_exact_descriptive": 1
+        },
+        "squad_f1": {
+          "delta_pp": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "improved": 0,
+          "worsened": 0,
+          "changed": 0
+        },
+        "arc_ok": {
+          "delta_pp": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "improved": 0,
+          "worsened": 0,
+          "changed": 0,
+          "mcnemar_exact_descriptive": 1
+        }
+      },
+      "current-base": {
+        "squad_em": {
+          "delta_pp": 0.9775733179988499,
+          "ci95": [
+            -0.32173743838104296,
+            2.2445396406806135
+          ],
+          "improved": 80,
+          "worsened": 63,
+          "changed": 1385,
+          "mcnemar_exact_descriptive": 0.18070108584148575
+        },
+        "squad_f1": {
+          "delta_pp": -0.8510201870524748,
+          "ci95": [
+            -2.3794297113914666,
+            0.6595870789778085
+          ],
+          "improved": 332,
+          "worsened": 399,
+          "changed": 1385
+        },
+        "arc_ok": {
+          "delta_pp": -0.6974248927038627,
+          "ci95": [
+            -2.092274678111588,
+            0.7510729613733905
+          ],
+          "improved": 87,
+          "worsened": 100,
+          "changed": 282,
+          "mcnemar_exact_descriptive": 0.3802509145487748
+        }
+      },
+      "corrected-base": {
+        "squad_em": {
+          "delta_pp": 0.5175388154111558,
+          "ci95": [
+            -0.8474688546971698,
+            1.8542365177765405
+          ],
+          "improved": 76,
+          "worsened": 67,
+          "changed": 1393,
+          "mcnemar_exact_descriptive": 0.5036394897297799
+        },
+        "squad_f1": {
+          "delta_pp": -1.2629197798803609,
+          "ci95": [
+            -2.8393525728291213,
+            0.2881224188610186
+          ],
+          "improved": 330,
+          "worsened": 407,
+          "changed": 1393
+        },
+        "arc_ok": {
+          "delta_pp": -0.8047210300429184,
+          "ci95": [
+            -2.199570815450644,
+            0.6437768240343348
+          ],
+          "improved": 86,
+          "worsened": 101,
+          "changed": 282,
+          "mcnemar_exact_descriptive": 0.30592964330114186
+        }
+      }
+    }
+  },
+  "pooled": {
+    "arms": {
+      "base": {
+        "squad_n": 1979,
+        "articles": 48,
+        "em": 141,
+        "f1": 18.590760301595584,
+        "arc_n": 2376,
+        "arc_correct": 907
+      },
+      "writer_only": {
+        "squad_n": 1979,
+        "articles": 48,
+        "em": 156,
+        "f1": 17.642190780047624,
+        "arc_n": 2376,
+        "arc_correct": 886
+      },
+      "current": {
+        "squad_n": 1979,
+        "articles": 48,
+        "em": 164,
+        "f1": 17.98726935524192,
+        "arc_n": 2376,
+        "arc_correct": 888
+      },
+      "corrected": {
+        "squad_n": 1979,
+        "articles": 48,
+        "em": 156,
+        "f1": 17.642190780047624,
+        "arc_n": 2376,
+        "arc_correct": 886
+      }
+    },
+    "contrasts": {
+      "corrected-current": {
+        "squad_em": {
+          "delta_pp": -0.404244567963618,
+          "ci95": [
+            -0.8069051090252503,
+            -0.050606647498868576
+          ],
+          "improved": 2,
+          "worsened": 10,
+          "changed": 143,
+          "mcnemar_exact_descriptive": 0.03857421875
+        },
+        "squad_f1": {
+          "delta_pp": -0.3450785751942938,
+          "ci95": [
+            -0.7227710838505459,
+            -0.00022949472904304342
+          ],
+          "improved": 25,
+          "worsened": 29,
+          "changed": 143
+        },
+        "arc_ok": {
+          "delta_pp": -0.08417508417508417,
+          "ci95": [
+            -0.21043771043771042,
+            0.0
+          ],
+          "improved": 0,
+          "worsened": 2,
+          "changed": 6,
+          "mcnemar_exact_descriptive": 0.5
+        }
+      },
+      "corrected-writer_only": {
+        "squad_em": {
+          "delta_pp": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "improved": 0,
+          "worsened": 0,
+          "changed": 0,
+          "mcnemar_exact_descriptive": 1
+        },
+        "squad_f1": {
+          "delta_pp": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "improved": 0,
+          "worsened": 0,
+          "changed": 0
+        },
+        "arc_ok": {
+          "delta_pp": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "improved": 0,
+          "worsened": 0,
+          "changed": 0,
+          "mcnemar_exact_descriptive": 1
+        }
+      },
+      "current-base": {
+        "squad_em": {
+          "delta_pp": 1.1622031328954017,
+          "ci95": [
+            -0.05097624088449776,
+            2.355896590792048
+          ],
+          "improved": 86,
+          "worsened": 63,
+          "changed": 1576,
+          "mcnemar_exact_descriptive": 0.0711392743591131
+        },
+        "squad_f1": {
+          "delta_pp": -0.6034909463536609,
+          "ci95": [
+            -2.0220735773790635,
+            0.7461186618472085
+          ],
+          "improved": 375,
+          "worsened": 440,
+          "changed": 1576
+        },
+        "arc_ok": {
+          "delta_pp": -0.7996632996632996,
+          "ci95": [
+            -2.0202020202020203,
+            0.4629629629629629
+          ],
+          "improved": 101,
+          "worsened": 120,
+          "changed": 349,
+          "mcnemar_exact_descriptive": 0.22588707069169486
+        }
+      },
+      "corrected-base": {
+        "squad_em": {
+          "delta_pp": 0.7579585649317837,
+          "ci95": [
+            -0.5218422931721862,
+            2.0485340904069638
+          ],
+          "improved": 82,
+          "worsened": 67,
+          "changed": 1585,
+          "mcnemar_exact_descriptive": 0.251331117482094
+        },
+        "squad_f1": {
+          "delta_pp": -0.9485695215479546,
+          "ci95": [
+            -2.4012941651146695,
+            0.47744147580489926
+          ],
+          "improved": 374,
+          "worsened": 448,
+          "changed": 1585
+        },
+        "arc_ok": {
+          "delta_pp": -0.8838383838383838,
+          "ci95": [
+            -2.1043771043771047,
+            0.3787878787878788
+          ],
+          "improved": 100,
+          "worsened": 121,
+          "changed": 348,
+          "mcnemar_exact_descriptive": 0.1783815706282226
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "status": "post hoc diagnostic",
+  "direction_source": "First right singular vector of common stock-to-edited head difference, sign aligned to stock\u2019s four evaluation pairs. Both exports retain the same head update.",
+  "head_delta_fraction_energy_first": 0.9999999999999281,
+  "layer": 1,
+  "models": {
+    "stock": {
+      "expert_output_direction_norm": 2.1204235412328436,
+      "head_direction_norm": 3.3919136265158203,
+      "four_neutral_pairs_mean_signed_final_token_gap": 0.215455726057836
+    },
+    "buggy": {
+      "expert_output_direction_norm": 4.462270206868465e-07,
+      "head_direction_norm": 2.9949708032069805e-07,
+      "four_neutral_pairs_mean_signed_final_token_gap": 0.057121022202983374
+    },
+    "corrected": {
+      "expert_output_direction_norm": 4.462270206868465e-07,
+      "head_direction_norm": 2.9949708032069805e-07,
+      "four_neutral_pairs_mean_signed_final_token_gap": 0.05712102865172887
+    }
+  }
+}

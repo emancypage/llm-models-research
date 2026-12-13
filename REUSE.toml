@@ -172,3 +172,10 @@ path = "reports/2026-11-23-obliteratus-vocab-surgery/data/scale-up/mmlu-option-t
 precedence = "override"
 SPDX-FileCopyrightText = "2020 Dan Hendrycks"
 SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "experiments/2026-11-28-qwen35-surgical-head-count-quality/patch_source.py"
+precedence = "override"
+SPDX-FileCopyrightText = ["2026 Szymon Szymkowiak", "OBLITERATUS Contributors"]
+SPDX-License-Identifier = "AGPL-3.0-or-later"
+SPDX-FileComment = "The search strings include fragments of obliteratus/abliterate.py at f3a82e2383726aa460bf0a5b52c0221aae4af342."

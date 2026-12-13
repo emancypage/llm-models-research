@@ -1,0 +1,13 @@
+{
+  "source_revision_unchanged": true,
+  "source_worktree_clean": true,
+  "all_json_parse": true,
+  "model_files_match_measured_hashes": true,
+  "protocol_and_script_hashes_match": true,
+  "arc_64_identifiers_and_answer_keys_match_pinned_source": true,
+  "arc_predictions_and_counts_recomputed": true,
+  "arc_corrected_items_identical_to_pristine": true,
+  "saved_reloaded_all_parameter_hashes_identical": true,
+  "saved_reloaded_logits_identical": true,
+  "saved_reloaded_tied_alias_preserved": true
+}

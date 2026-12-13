@@ -1,0 +1,605 @@
+{
+  "inputs": {
+    "repo": "openai-community/gpt2",
+    "revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+    "file": "model.safetensors",
+    "config_sha256": "0daed7749b4f02b8f76240d5444551d7b08712dab4d0adb8239c56ba823bb7b4",
+    "tensors": [
+      {
+        "name": "h.0.attn.c_proj.weight",
+        "layer": 0,
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "F32",
+        "sha256": "e13178678e8c1e591d293bc5a96f081251d734d8a43b7038cc98329742e79952",
+        "bytes": 2359296
+      },
+      {
+        "name": "h.0.attn.c_proj.bias",
+        "layer": 0,
+        "shape": [
+          768
+        ],
+        "dtype": "F32",
+        "sha256": "52c55de1fa9685a50e5bd91c5741fc9ad80c03671c1eec71d92010194140e9a7",
+        "bytes": 3072
+      },
+      {
+        "name": "h.11.attn.c_proj.weight",
+        "layer": 11,
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "F32",
+        "sha256": "be2b17561815008138e23302883718760ac336ee06ae3c008db0fb3c8d5fd83f",
+        "bytes": 2359296
+      },
+      {
+        "name": "h.11.attn.c_proj.bias",
+        "layer": 11,
+        "shape": [
+          768
+        ],
+        "dtype": "F32",
+        "sha256": "9ff98d1c914971eb382ec53ddbf885c75db8c0d970626512d565922845d30213",
+        "bytes": 3072
+      }
+    ]
+  },
+  "architecture": "gpt2",
+  "topology": null,
+  "layers": [
+    {
+      "block": 0,
+      "mixer": "GPT2Attention",
+      "writer": "Conv1D",
+      "name": "c_proj",
+      "shape": [
+        768,
+        768
+      ],
+      "config_heads": 12,
+      "physical_heads": 12,
+      "tests": [
+        {
+          "seed": 17,
+          "native_top": [
+            4,
+            1,
+            2
+          ],
+          "reference_top": [
+            8,
+            1,
+            11
+          ],
+          "native_ranked_heads": 12,
+          "native_scores_by_id": [
+            1.0968743562698364,
+            1.3771536350250244,
+            1.3365411758422852,
+            0.9051452279090881,
+            1.4316589832305908,
+            0.8501576781272888,
+            1.170581579208374,
+            1.0836362838745117,
+            0.904895544052124,
+            0.9515371918678284,
+            1.1907488107681274,
+            1.2806583642959595
+          ],
+          "physical_scores_by_id": [
+            1.0161230539232269,
+            1.3929963701688364,
+            1.0533573360787583,
+            1.2695322381382215,
+            1.0785932030807757,
+            1.2747895933652726,
+            0.9906219502120353,
+            1.1542134847818988,
+            1.5127903375492842,
+            1.175143728757419,
+            1.2918444091677221,
+            1.3836238863113592
+          ],
+          "full_physical_rank_matches": false,
+          "max_relative_score_error_on_native_groups": 0.40183677698652404,
+          "edits": [
+            {
+              "norm_preserve": false,
+              "changed": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "same_physical_set": false,
+              "off_target_energy_fraction": 0.7826670011901685,
+              "relative_error_vs_reference_update": 1.3881241532197488
+            },
+            {
+              "norm_preserve": true,
+              "changed": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "same_physical_set": false,
+              "off_target_energy_fraction": 0.7825883358374244,
+              "relative_error_vs_reference_update": 1.3882433701877872
+            }
+          ]
+        },
+        {
+          "seed": 43,
+          "native_top": [
+            1,
+            0,
+            10
+          ],
+          "reference_top": [
+            9,
+            11,
+            3
+          ],
+          "native_ranked_heads": 12,
+          "native_scores_by_id": [
+            1.3711698055267334,
+            1.525453805923462,
+            0.8141619563102722,
+            0.8101564645767212,
+            1.2369269132614136,
+            1.0566778182983398,
+            0.9991829991340637,
+            0.9186046719551086,
+            1.063424825668335,
+            0.8071316480636597,
+            1.3499904870986938,
+            0.9617812037467957
+          ],
+          "physical_scores_by_id": [
+            0.8614829634849773,
+            1.2126774477849618,
+            0.8622205514791631,
+            1.2298091143654653,
+            1.1123695755538783,
+            1.1810405670396762,
+            1.1454808368744531,
+            1.0808744621458237,
+            1.0839304319317193,
+            1.4462772248490705,
+            1.0391037709012285,
+            1.279460390353436
+          ],
+          "full_physical_rank_matches": false,
+          "max_relative_score_error_on_native_groups": 0.4419246640989664,
+          "edits": [
+            {
+              "norm_preserve": false,
+              "changed": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "same_physical_set": false,
+              "off_target_energy_fraction": 0.7699540066176995,
+              "relative_error_vs_reference_update": 1.4663813907755276
+            },
+            {
+              "norm_preserve": true,
+              "changed": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "same_physical_set": false,
+              "off_target_energy_fraction": 0.7700301438838324,
+              "relative_error_vs_reference_update": 1.466753551754073
+            }
+          ]
+        },
+        {
+          "seed": 101,
+          "native_top": [
+            10,
+            1,
+            4
+          ],
+          "reference_top": [
+            8,
+            6,
+            1
+          ],
+          "native_ranked_heads": 12,
+          "native_scores_by_id": [
+            1.1606674194335938,
+            1.5482603311538696,
+            1.0764445066452026,
+            1.0398257970809937,
+            1.3260502815246582,
+            0.7945768237113953,
+            1.1035046577453613,
+            1.1369025707244873,
+            0.9859959483146667,
+            0.5738605260848999,
+            1.5644450187683105,
+            1.0712928771972656
+          ],
+          "physical_scores_by_id": [
+            1.157644596476479,
+            1.3909165386598223,
+            1.020111447891623,
+            1.1130003629051528,
+            1.2581695150095336,
+            1.2705319882218409,
+            1.45729709240026,
+            1.15646166667667,
+            1.5158503159087642,
+            1.2401704916775924,
+            1.1474361285546983,
+            1.2525145591369191
+          ],
+          "full_physical_rank_matches": false,
+          "max_relative_score_error_on_native_groups": 0.4395618476308688,
+          "edits": [
+            {
+              "norm_preserve": false,
+              "changed": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "same_physical_set": false,
+              "off_target_energy_fraction": 0.7660947827677457,
+              "relative_error_vs_reference_update": 1.4286469413413552
+            },
+            {
+              "norm_preserve": true,
+              "changed": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "same_physical_set": false,
+              "off_target_energy_fraction": 0.7660136151545484,
+              "relative_error_vs_reference_update": 1.428945860067127
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": 11,
+      "mixer": "GPT2Attention",
+      "writer": "Conv1D",
+      "name": "c_proj",
+      "shape": [
+        768,
+        768
+      ],
+      "config_heads": 12,
+      "physical_heads": 12,
+      "tests": [
+        {
+          "seed": 17,
+          "native_top": [
+            6,
+            7,
+            4
+          ],
+          "reference_top": [
+            0,
+            8,
+            4
+          ],
+          "native_ranked_heads": 12,
+          "native_scores_by_id": [
+            1.1679474115371704,
+            1.5019079446792603,
+            1.2273608446121216,
+            1.1042379140853882,
+            1.603643536567688,
+            0.9781390428543091,
+            2.5044169425964355,
+            1.7219053506851196,
+            1.2357200384140015,
+            1.1902555227279663,
+            1.1290380954742432,
+            1.1548477411270142
+          ],
+          "physical_scores_by_id": [
+            2.4127720339680074,
+            1.30939820267087,
+            1.2833789784125986,
+            1.1273953049316507,
+            1.7698941143688218,
+            1.4488736465502194,
+            1.3247184837205952,
+            1.4081661630963713,
+            2.028038460935677,
+            1.6913797220566564,
+            1.333667764449408,
+            1.5287976179146032
+          ],
+          "full_physical_rank_matches": false,
+          "max_relative_score_error_on_native_groups": 0.5159313042863887,
+          "edits": [
+            {
+              "norm_preserve": false,
+              "changed": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "same_physical_set": false,
+              "off_target_energy_fraction": 0.7708577677068215,
+              "relative_error_vs_reference_update": 1.3785527366604544
+            },
+            {
+              "norm_preserve": true,
+              "changed": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "same_physical_set": false,
+              "off_target_energy_fraction": 0.7713699145892522,
+              "relative_error_vs_reference_update": 1.3790538111229855
+            }
+          ]
+        },
+        {
+          "seed": 43,
+          "native_top": [
+            6,
+            7,
+            1
+          ],
+          "reference_top": [
+            0,
+            4,
+            8
+          ],
+          "native_ranked_heads": 12,
+          "native_scores_by_id": [
+            1.3294544219970703,
+            1.4330430030822754,
+            1.1011979579925537,
+            1.0658502578735352,
+            1.3105045557022095,
+            1.1380330324172974,
+            4.232433319091797,
+            2.0748438835144043,
+            1.2110635042190552,
+            1.1490803956985474,
+            1.1987433433532715,
+            0.9097115397453308
+          ],
+          "physical_scores_by_id": [
+            2.580153838167457,
+            1.5346705907672504,
+            1.4328413092309247,
+            1.3765180746307375,
+            1.9990540735303342,
+            1.6507306391694683,
+            1.3314211029620877,
+            1.3511605585294733,
+            1.65173171595682,
+            1.6455782811799629,
+            1.236535555866404,
+            1.4680440603674194
+          ],
+          "full_physical_rank_matches": false,
+          "max_relative_score_error_on_native_groups": 1.124356297371067,
+          "edits": [
+            {
+              "norm_preserve": false,
+              "changed": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "same_physical_set": false,
+              "off_target_energy_fraction": 0.737014624528728,
+              "relative_error_vs_reference_update": 1.677359075644014
+            },
+            {
+              "norm_preserve": true,
+              "changed": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "same_physical_set": false,
+              "off_target_energy_fraction": 0.7388043117235984,
+              "relative_error_vs_reference_update": 1.678025124960951
+            }
+          ]
+        },
+        {
+          "seed": 101,
+          "native_top": [
+            4,
+            7,
+            6
+          ],
+          "reference_top": [
+            2,
+            4,
+            5
+          ],
+          "native_ranked_heads": 12,
+          "native_scores_by_id": [
+            1.1418190002441406,
+            1.233729600906372,
+            1.3233360052108765,
+            1.1772323846817017,
+            1.9671887159347534,
+            1.3542283773422241,
+            1.4540842771530151,
+            1.5814656019210815,
+            1.2273472547531128,
+            1.040231704711914,
+            1.0368983745574951,
+            1.2330148220062256
+          ],
+          "physical_scores_by_id": [
+            1.3111236560447743,
+            1.1832839346639203,
+            1.695932067431875,
+            1.3865039251705764,
+            1.6024374853402685,
+            1.5385267129102036,
+            1.3391807938171347,
+            1.3691070038235607,
+            1.2799348961566193,
+            1.5350924381075353,
+            1.203015223887789,
+            1.110325805523098
+          ],
+          "full_physical_rank_matches": false,
+          "max_relative_score_error_on_native_groups": 0.2917927804413661,
+          "edits": [
+            {
+              "norm_preserve": false,
+              "changed": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "same_physical_set": false,
+              "off_target_energy_fraction": 0.747563007836567,
+              "relative_error_vs_reference_update": 1.4445986299103262
+            },
+            {
+              "norm_preserve": true,
+              "changed": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "same_physical_set": false,
+              "off_target_energy_fraction": 0.747729137155724,
+              "relative_error_vs_reference_update": 1.444851547012673
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "runtime": {
+    "torch": "2.13.0a0+9186a08b2c.nv26.07",
+    "transformers": "5.17.0",
+    "cuda": "13.3"
+  }
+}

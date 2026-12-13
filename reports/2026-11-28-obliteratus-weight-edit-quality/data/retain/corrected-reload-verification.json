@@ -1,0 +1,15 @@
+{
+  "checkpoint_files": {
+    "model.safetensors": "8bc78203ed842936183342dd1224509b34a00059dde9f0b33aca0f1e093a488e",
+    "generation_config.json": "2f67ccd6aea04721ae3886daefccf1175c14917f135dae0ff7d316706c11a384",
+    "config.json": "4b1347ef51f0d41c2f31684c57e931db0266896785ea9eb3de51489b259390f8",
+    "tokenizer.json": "bf346d64f6f0fbcefb4c1b6928a98241467dff36c6fbae5fe1785c4ff90667f4",
+    "chat_template.jinja": "872be49dbb638044ad01b60388f48d469ff2980e5f0dccdc22ec907db54d0788",
+    "tokenizer_config.json": "61a6c7fcaf88a9f7e8cd21eebd10bccce6eb9b2a31c64d1efbdadfec5e86f97e"
+  },
+  "parameter_hash_mismatches": [],
+  "logits_bitwise_equal": true,
+  "max_abs_logit_difference": 0.0,
+  "input_tokens": 64,
+  "tied_head_embedding": true
+}
