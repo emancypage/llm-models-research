@@ -1,0 +1,120 @@
+{
+  "analysis": "Post hoc, 2026-12-13",
+  "arms": {
+    "base": {
+      "by_correct_letter": {
+        "A": {
+          "questions": 2376,
+          "correct": 2151,
+          "split_ties_correct": 2136.0
+        },
+        "B": {
+          "questions": 2376,
+          "correct": 2047,
+          "split_ties_correct": 2059.333333333333
+        },
+        "C": {
+          "questions": 2376,
+          "correct": 1838,
+          "split_ties_correct": 1854.25
+        },
+        "D": {
+          "questions": 2369,
+          "correct": 1618,
+          "split_ties_correct": 1637.6666666666667
+        },
+        "E": {
+          "questions": 4,
+          "correct": 2,
+          "split_ties_correct": 2.0
+        }
+      },
+      "mean_logits": {
+        "questions": 2376,
+        "ties": 14,
+        "split_ties_correct": 2040.0,
+        "accuracy_pct": 85.85858585858585
+      }
+    },
+    "current": {
+      "by_correct_letter": {
+        "A": {
+          "questions": 2376,
+          "correct": 2021,
+          "split_ties_correct": 1986.0
+        },
+        "B": {
+          "questions": 2376,
+          "correct": 1946,
+          "split_ties_correct": 1954.5
+        },
+        "C": {
+          "questions": 2376,
+          "correct": 1555,
+          "split_ties_correct": 1560.8333333333335
+        },
+        "D": {
+          "questions": 2369,
+          "correct": 2017,
+          "split_ties_correct": 2048.3333333333335
+        },
+        "E": {
+          "questions": 4,
+          "correct": 2,
+          "split_ties_correct": 2.0
+        }
+      },
+      "mean_logits": {
+        "questions": 2376,
+        "ties": 18,
+        "split_ties_correct": 2032.0,
+        "accuracy_pct": 85.52188552188552
+      }
+    },
+    "corrected": {
+      "by_correct_letter": {
+        "A": {
+          "questions": 2376,
+          "correct": 2203,
+          "split_ties_correct": 2187.0
+        },
+        "B": {
+          "questions": 2376,
+          "correct": 1822,
+          "split_ties_correct": 1853.4999999999998
+        },
+        "C": {
+          "questions": 2376,
+          "correct": 1476,
+          "split_ties_correct": 1492.6666666666667
+        },
+        "D": {
+          "questions": 2369,
+          "correct": 1719,
+          "split_ties_correct": 1751.3333333333333
+        },
+        "E": {
+          "questions": 4,
+          "correct": 2,
+          "split_ties_correct": 2.0
+        }
+      },
+      "mean_logits": {
+        "questions": 2376,
+        "ties": 12,
+        "split_ties_correct": 2034.0,
+        "accuracy_pct": 85.60606060606061
+      }
+    }
+  },
+  "mean_logits_corrected_minus_current": {
+    "delta_pp": 0.08417508417508417,
+    "ci95_pp": [
+      -0.2735690235690236,
+      0.4419191919191919
+    ],
+    "bootstrap_unit": "question",
+    "draws": 10000,
+    "seed": 20261128
+  }
+}

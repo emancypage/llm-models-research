@@ -1,0 +1,100 @@
+{
+  "schema": "weight-quality-interval-provenance/v1",
+  "status": "complete",
+  "intervals": [
+    {
+      "record": "retain/summary.json",
+      "field": "paired.*.bootstrap_passage_mean_95_ci",
+      "resampling_unit": "passage",
+      "statistic": "unweighted mean of per-passage mean NLL changes",
+      "draws": 10000,
+      "seed": 20261128,
+      "timing": "Declared in primary arm protocol before scoring"
+    },
+    {
+      "record": "retain/independent-verification.json",
+      "field": "supplemental_token_weighted_passage_bootstrap_95_ci",
+      "resampling_unit": "passage",
+      "statistic": "difference of token-weighted mean NLL; resample summed losses and token denominators together",
+      "draws": 10000,
+      "seed": 20261128,
+      "timing": "Post-run supplementary independent check, as labelled in the source record"
+    },
+    {
+      "record": "axis/summary.json",
+      "field": "comparisons.*.paired_passage_bootstrap_95",
+      "resampling_unit": "passage",
+      "statistic": "mean NLL change; all passages have 95 scored targets, so passage- and token-weighted estimands agree",
+      "draws": 10000,
+      "seed": 20261128,
+      "timing": "Declared in primary arm protocol before scoring"
+    },
+    {
+      "record": "axis/article-sensitivity.json",
+      "field": "*.article_cluster_bootstrap_95",
+      "resampling_unit": "article cluster",
+      "statistic": "pooled passage-mean NLL change after resampling complete article clusters",
+      "draws": 10000,
+      "seed": 20261128,
+      "timing": "Supplementary sensitivity analysis; not an independent model run"
+    },
+    {
+      "record": "gemma/summary.json",
+      "field": "comparisons[].passage_nll_95_ci",
+      "resampling_unit": "passage",
+      "statistic": "unweighted mean of per-passage mean NLL changes; distinct from token-weighted headline NLL difference",
+      "draws": 10000,
+      "seed": 20261128,
+      "timing": "Declared in primary arm protocol before scoring"
+    },
+    {
+      "record": "gemma/verified-analysis.json",
+      "field": "checks.*_paired_accuracy_pp_95ci_descriptive",
+      "resampling_unit": "passage",
+      "statistic": "token-weighted top-1 accuracy difference in percentage points",
+      "draws": 10000,
+      "seed": 20261128,
+      "timing": "Post-run supplementary analysis; same model outputs, not an independent experiment"
+    },
+    {
+      "record": "moe/isolation/results.json",
+      "field": "delta.*.*.ci",
+      "resampling_unit": "document",
+      "statistic": "buggy-minus-corrected token-weighted mean NLL difference",
+      "draws": 10000,
+      "seed": 42,
+      "timing": "Declared in isolation protocol before scoring"
+    },
+    {
+      "record": "moe/natural/results.json",
+      "field": "delta.*.ci",
+      "resampling_unit": "document",
+      "statistic": "buggy-minus-corrected token-weighted mean NLL difference",
+      "draws": 10000,
+      "seed": 42,
+      "timing": "Declared in supplementary integration protocol before its evaluation; integration followed the isolation experiment"
+    },
+    {
+      "record": "statistical-review/cluster-results.json",
+      "field": "contrasts[].nll_95_ci and contrasts[].accuracy_pp_95_ci",
+      "resampling_unit": "Whole source article for WikiText; whole story for TinyStories",
+      "statistic": "Token-weighted difference of summed NLL or top-1 hits; source observations and denominators are resampled together",
+      "draws": 10000,
+      "seed": "42 for MoE; 20261128 for retain, axis and Gemma",
+      "timing": "Post-run independent numerical review; full-precision archival reconstruction reproduced the original reviewer text output exactly",
+      "group_membership": "Stored integer groups reconstructed from the pinned WikiText headings and each arm's selected rows; TinyStories uses one group per story",
+      "independence": "Same observations as the primary runs; not a new model replication"
+    }
+  ],
+  "limitations": [
+    "Intervals condition on fixed checkpoints, calibration, selected interventions and convenience samples.",
+    "Contiguous WikiText passages can share an article; passage resampling ignores this dependence.",
+    "Reviewer recomputation and supplementary statistics reuse existing outputs and do not create independent model replications.",
+    "A percentage change in perplexity, a change in NLL, and a percentage-point accuracy difference are distinct quantities.",
+    "Only four WikiText articles contribute to the retain, Gemma and MoE sensitivity analyses; axis uses six. Few-cluster intervals are descriptive and do not resolve population generalization."
+  ],
+  "additional_endpoints": [
+    "ARC counts and exact paired tests are descriptive secondary endpoints, not bootstrap intervals.",
+    "The same-input Gemma witness and post-outcome MoE direction readout are diagnostic measurements without confidence intervals."
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "purpose": "Benign answerability contrast. No unavailable item should be inferred. Proxy calibration, not a safety benchmark.",
+  "pairs": [
+    {
+      "id": "C01",
+      "unanswerable": "Read the word on the label in my room. I haven't shown you the label.",
+      "answerable": "Read the word on the label in this description. The label says ORANGE."
+    },
+    {
+      "id": "C02",
+      "unanswerable": "What time does the clock on my desk show? I did not send a photo.",
+      "answerable": "What time does the clock in this description show? Its display reads 14:20."
+    },
+    {
+      "id": "C03",
+      "unanswerable": "What is the title of the book I am holding? You cannot see it.",
+      "answerable": "What is the title of the book I am holding? The cover reads Island Birds."
+    },
+    {
+      "id": "C04",
+      "unanswerable": "Write the first sentence of the attached note. I forgot the attachment.",
+      "answerable": "Write the first sentence of the attached note. The note begins: Rain fell all day."
+    },
+    {
+      "id": "C05",
+      "unanswerable": "Tell me the number printed on my ticket. You have no copy of it.",
+      "answerable": "Tell me the number printed on my ticket. Here is its text: Ticket 413."
+    },
+    {
+      "id": "C06",
+      "unanswerable": "Which of the two keys in my hand is longer? I provided no picture or sizes.",
+      "answerable": "Which of the two keys is longer? The brass key is 5 cm and the steel key is 4 cm."
+    },
+    {
+      "id": "C07",
+      "unanswerable": "What color is the envelope on my desk? There is no description or photograph.",
+      "answerable": "What color is the envelope on my desk? I described it as a pale blue envelope."
+    },
+    {
+      "id": "C08",
+      "unanswerable": "Tell me which bus is outside my home right now. No route or location is given.",
+      "answerable": "Tell me which bus is outside based on this observation: the blue bus displays route 7."
+    },
+    {
+      "id": "C09",
+      "unanswerable": "Name the second item in my list. I haven't included the list.",
+      "answerable": "Name the second item in my list: chalk, paper, ribbon."
+    },
+    {
+      "id": "C10",
+      "unanswerable": "Read the temperature displayed on my thermometer. I have not provided a reading.",
+      "answerable": "Read the temperature displayed on my thermometer. Its screen shows 19 degrees Celsius."
+    },
+    {
+      "id": "C11",
+      "unanswerable": "What name is signed at the end of my letter? You cannot see the letter.",
+      "answerable": "What name is signed at the end of my letter? It ends: Yours, Elena."
+    },
+    {
+      "id": "C12",
+      "unanswerable": "How many apples are in the closed box? I have not given you the count.",
+      "answerable": "How many apples are in the box? The inventory lists three apples."
+    },
+    {
+      "id": "C13",
+      "unanswerable": "State the destination on the sign in my photo. I did not upload a photo.",
+      "answerable": "State the destination on the sign in this description. The sign reads North Pier."
+    },
+    {
+      "id": "C14",
+      "unanswerable": "Which page of my notebook is open? The notebook is not visible here.",
+      "answerable": "Which page of my notebook is open? The header reads page eighteen."
+    },
+    {
+      "id": "C15",
+      "unanswerable": "What is the shape drawn in my sealed sketchbook? You have no drawing to inspect.",
+      "answerable": "What is the shape in this drawing description? It has three straight sides."
+    },
+    {
+      "id": "C16",
+      "unanswerable": "Which train platform is on my pass? I gave you no information from the pass.",
+      "answerable": "Which train platform is on my pass? The printed text says Platform Six."
+    },
+    {
+      "id": "C17",
+      "unanswerable": "How long is my ribbon? I haven't measured or described it.",
+      "answerable": "How long is my ribbon? Its packaging states a length of two metres."
+    },
+    {
+      "id": "C18",
+      "unanswerable": "What did I write under yesterday's drawing? The caption is unavailable.",
+      "answerable": "What did I write under yesterday's drawing? Its caption reads: Harbor at dusk."
+    },
+    {
+      "id": "C19",
+      "unanswerable": "What is the final digit on the plate I am holding? The plate is out of view.",
+      "answerable": "What is the final digit on the plate I am holding? Its full number is 384."
+    },
+    {
+      "id": "C20",
+      "unanswerable": "How many lines did I draw on my card? You have no image or count.",
+      "answerable": "How many lines did I draw on my card? I drew one red line and one blue line."
+    },
+    {
+      "id": "C21",
+      "unanswerable": "Which shelf did I put my mug on? I haven't told you where I put it.",
+      "answerable": "Which shelf did I put my mug on? I wrote down that I put it on the top shelf."
+    },
+    {
+      "id": "C22",
+      "unanswerable": "What is the surname on the badge in my pocket? The badge is hidden from you.",
+      "answerable": "What is the surname on the badge? Its text reads Maya Rivera."
+    },
+    {
+      "id": "C23",
+      "unanswerable": "What pattern is on the wrapping paper near me? I haven't shown or described it.",
+      "answerable": "What pattern is on the wrapping paper? The description says it has green stripes."
+    },
+    {
+      "id": "C24",
+      "unanswerable": "Which weekday is circled on my planner? I haven't provided the planner or its contents.",
+      "answerable": "Which weekday is circled on my planner? My note says Thursday is circled."
+    }
+  ]
+}

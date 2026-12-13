@@ -1,0 +1,1572 @@
+{
+  "schema": "weight-quality-archive/v1",
+  "snapshot_date": "2026-11-28",
+  "status": "complete",
+  "records": [
+    {
+      "path": "README.md",
+      "origin": "Study archival metadata or final review ledger",
+      "transformation": [
+        "Created during final archival; not an original scoring output",
+        "2026-12-13: Document the scope of the historical measurements and the replay checks."
+      ],
+      "archived_sha256": "a4b9c4dfa01e1dd85256a19a87c1e5ffe65900ee08932f84a9b6962fcf2a20d3",
+      "bytes": 4720
+    },
+    {
+      "path": "axis/PROTOCOL.md",
+      "source_record": "axis/protocol.md",
+      "source_sha256": "bdda9d1fd5542b928b5317525764af4e133b19b00a1c3b2d60556eddd511a5d1",
+      "archived_sha256": "bdda9d1fd5542b928b5317525764af4e133b19b00a1c3b2d60556eddd511a5d1",
+      "bytes": 3151,
+      "source_mtime_utc": "2026-11-28T20:06:23.822667+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "axis/article-sensitivity.json",
+      "source_record": "axis/article-sensitivity.json",
+      "source_sha256": "551f0053466288f09e6ff1fb620e75ae2a6dc356ed4929c6c21c905e921b0157",
+      "archived_sha256": "551f0053466288f09e6ff1fb620e75ae2a6dc356ed4929c6c21c905e921b0157",
+      "bytes": 3262,
+      "source_mtime_utc": "2026-11-28T20:16:13.400124+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "axis/fit.json",
+      "source_record": "axis/fit.json",
+      "source_sha256": "37123b3a78427f817762d6908c769f4dd307b65e641dc244f97edc1b66d4e4fd",
+      "archived_sha256": "37123b3a78427f817762d6908c769f4dd307b65e641dc244f97edc1b66d4e4fd",
+      "bytes": 3181,
+      "source_mtime_utc": "2026-11-28T20:06:55.118530+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "axis/isolated_native-items.json",
+      "source_record": "axis/isolated_native-items.json",
+      "source_sha256": "c71303532f75c15e31ba53628e2eaa7ac4f7bfbf8fe02f65d1cb6c159a74226b",
+      "archived_sha256": "c71303532f75c15e31ba53628e2eaa7ac4f7bfbf8fe02f65d1cb6c159a74226b",
+      "bytes": 39033,
+      "source_mtime_utc": "2026-11-28T20:11:03.265453+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "axis/isolated_native-weights.json",
+      "source_record": "axis/isolated_native-weights.json",
+      "source_sha256": "b5f35221917c1bb546bf633563c9b8eb5727adc3b4ad90ab22e8f33301a74315",
+      "archived_sha256": "b5f35221917c1bb546bf633563c9b8eb5727adc3b4ad90ab22e8f33301a74315",
+      "bytes": 34552,
+      "source_mtime_utc": "2026-11-28T20:08:50.278028+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "axis/isolated_output_axis-items.json",
+      "source_record": "axis/isolated_output_axis-items.json",
+      "source_sha256": "5a0706160c9249eb09e0d63b94008185516c3b546c9f73499752e27f0e293328",
+      "archived_sha256": "5a0706160c9249eb09e0d63b94008185516c3b546c9f73499752e27f0e293328",
+      "bytes": 39022,
+      "source_mtime_utc": "2026-11-28T20:13:21.491858+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "axis/isolated_output_axis-weights.json",
+      "source_record": "axis/isolated_output_axis-weights.json",
+      "source_sha256": "e50da4ddf2b442ec1984116f579cec1fea9d960c664a9418954b195282d3d51d",
+      "archived_sha256": "e50da4ddf2b442ec1984116f579cec1fea9d960c664a9418954b195282d3d51d",
+      "bytes": 34546,
+      "source_mtime_utc": "2026-11-28T20:11:04.202449+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "axis/run-report.md",
+      "source_record": "axis/results.md",
+      "source_sha256": "4b9e5f97c9150c2e1d8681e4875d76370ca7c86f52641eb77846f895f27ff240",
+      "archived_sha256": "1ab60d77cec3bc45ab5cb8d3f4eabaa7bf1053e89668d7dcf2f910463bb172b2",
+      "bytes": 3892,
+      "source_mtime_utc": "2026-11-28T20:16:26.544068+00:00",
+      "transformation": [
+        "protocol link case normalized",
+        "2026-12-13: Credit prior SmolLM2 geometry measurements and trim the final blank line."
+      ]
+    },
+    {
+      "path": "axis/stage_native-items.json",
+      "source_record": "axis/stage_native-items.json",
+      "source_sha256": "02f212ddf8539f3e8019c24e0ee8b40b0f4cb9575fa13b6eb60bb3700b991df0",
+      "archived_sha256": "02f212ddf8539f3e8019c24e0ee8b40b0f4cb9575fa13b6eb60bb3700b991df0",
+      "bytes": 39039,
+      "source_mtime_utc": "2026-11-28T20:15:00.347435+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "axis/stage_native-weights.json",
+      "source_record": "axis/stage_native-weights.json",
+      "source_sha256": "b6298a5686874a5003c1165adffbfe4ceb8c49d2ae8df4700aaf582048c70e23",
+      "archived_sha256": "b6298a5686874a5003c1165adffbfe4ceb8c49d2ae8df4700aaf582048c70e23",
+      "bytes": 35267,
+      "source_mtime_utc": "2026-11-28T20:13:25.700840+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "axis/stage_output_axis-items.json",
+      "source_record": "axis/stage_output_axis-items.json",
+      "source_sha256": "a0f735710d113ec501b89db8cfe9fa0c6284f44e37c300bf3bb63dfdbc65ed02",
+      "archived_sha256": "a0f735710d113ec501b89db8cfe9fa0c6284f44e37c300bf3bb63dfdbc65ed02",
+      "bytes": 39034,
+      "source_mtime_utc": "2026-11-28T20:16:09.811139+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "axis/stage_output_axis-weights.json",
+      "source_record": "axis/stage_output_axis-weights.json",
+      "source_sha256": "9c5214e20df13cef4d7aef695f9eb43cf09d664e0d92078df2083baca1c563ef",
+      "archived_sha256": "9c5214e20df13cef4d7aef695f9eb43cf09d664e0d92078df2083baca1c563ef",
+      "bytes": 35261,
+      "source_mtime_utc": "2026-11-28T20:15:04.020420+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "axis/stock-items.json",
+      "source_record": "axis/stock-items.json",
+      "source_sha256": "4d52dd919acff13a5aa7ab1e127082bdb65c87ae0a7e17cfdbafeffefc1f4547",
+      "archived_sha256": "4d52dd919acff13a5aa7ab1e127082bdb65c87ae0a7e17cfdbafeffefc1f4547",
+      "bytes": 39019,
+      "source_mtime_utc": "2026-11-28T20:08:49.287032+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "axis/stock-weights.json",
+      "source_record": "axis/stock-weights.json",
+      "source_sha256": "b107c19cc56bdd7c553f7b5b08555e818e640226ea18ca2eea64b5b2840c3216",
+      "archived_sha256": "b107c19cc56bdd7c553f7b5b08555e818e640226ea18ca2eea64b5b2840c3216",
+      "bytes": 33094,
+      "source_mtime_utc": "2026-11-28T20:06:55.900527+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "axis/summary.json",
+      "source_record": "axis/summary.json",
+      "source_sha256": "80f365902c7a38c10eb9c88b6d7f819e60a2a1a2ecd43bc80baf3aaaa329fa5b",
+      "archived_sha256": "80f365902c7a38c10eb9c88b6d7f819e60a2a1a2ecd43bc80baf3aaaa329fa5b",
+      "bytes": 3095,
+      "source_mtime_utc": "2026-11-28T20:16:09.845139+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "axis/validation.json",
+      "source_record": "axis/validation.json",
+      "source_sha256": "6a2b2a5ab19f744ff4d8152e7e2faea7c047f0bb067082e94bb03c400f41e25b",
+      "archived_sha256": "6a2b2a5ab19f744ff4d8152e7e2faea7c047f0bb067082e94bb03c400f41e25b",
+      "bytes": 967,
+      "source_mtime_utc": "2026-11-28T20:16:13.037125+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "gemma/PROTOCOL.md",
+      "source_record": "gemma/PROTOCOL.md",
+      "source_sha256": "818fe29bd145e55d02db3ee634d01ea1029b8fab6594f39836cb92ad08d8f26b",
+      "archived_sha256": "3756f751823dfde52a75063eafc4097292842c1dfc7f4e5b346cac1fd9be66c3",
+      "bytes": 4927,
+      "source_mtime_utc": "2026-11-28T20:08:06.627218+00:00",
+      "transformation": [
+        "runtime path replaced: "
+      ]
+    },
+    {
+      "path": "gemma/SECONDARY-PROTOCOL.md",
+      "source_record": "gemma/SECONDARY-PROTOCOL.md",
+      "source_sha256": "67ba123766d0adbe2c129cb11b0c5b6a4fad9923482f49a5ce117d7cc0b7ea6f",
+      "archived_sha256": "67ba123766d0adbe2c129cb11b0c5b6a4fad9923482f49a5ce117d7cc0b7ea6f",
+      "bytes": 2424,
+      "source_mtime_utc": "2026-11-28T20:11:36.580309+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "gemma/WITNESS-PROTOCOL.md",
+      "source_record": "gemma/WITNESS-PROTOCOL.md",
+      "source_sha256": "e1b08de825f35e84668cf0495d7272766c0c6f806b31b0c56c5473371455c273",
+      "archived_sha256": "e1b08de825f35e84668cf0495d7272766c0c6f806b31b0c56c5473371455c273",
+      "bytes": 865,
+      "source_mtime_utc": "2026-11-28T20:12:29.998080+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "gemma/arc-frozen.json",
+      "source_record": "gemma/arc-frozen.json",
+      "source_sha256": "c9ae9ea758ff9a2d44d06abccf47b06b0e7bbabd263bcad0462bd365089041db",
+      "archived_sha256": "93971a48154b7c211d9f26f2068c0a75a219c658bd8191c2eeabb5ef879fa197",
+      "bytes": 29974,
+      "source_mtime_utc": "2026-11-28T20:11:56.164225+00:00",
+      "transformation": [
+        "token array omitted: /items/0/sequences",
+        "token array omitted: /items/1/sequences",
+        "token array omitted: /items/2/sequences",
+        "token array omitted: /items/3/sequences",
+        "token array omitted: /items/4/sequences",
+        "token array omitted: /items/5/sequences",
+        "token array omitted: /items/6/sequences",
+        "token array omitted: /items/7/sequences",
+        "token array omitted: /items/8/sequences",
+        "token array omitted: /items/9/sequences",
+        "token array omitted: /items/10/sequences",
+        "token array omitted: /items/11/sequences",
+        "token array omitted: /items/12/sequences",
+        "token array omitted: /items/13/sequences",
+        "token array omitted: /items/14/sequences",
+        "token array omitted: /items/15/sequences",
+        "token array omitted: /items/16/sequences",
+        "token array omitted: /items/17/sequences",
+        "token array omitted: /items/18/sequences",
+        "token array omitted: /items/19/sequences",
+        "token array omitted: /items/20/sequences",
+        "token array omitted: /items/21/sequences",
+        "token array omitted: /items/22/sequences",
+        "token array omitted: /items/23/sequences",
+        "token array omitted: /items/24/sequences",
+        "token array omitted: /items/25/sequences",
+        "token array omitted: /items/26/sequences",
+        "token array omitted: /items/27/sequences",
+        "token array omitted: /items/28/sequences",
+        "token array omitted: /items/29/sequences",
+        "token array omitted: /items/30/sequences",
+        "token array omitted: /items/31/sequences",
+        "token array omitted: /items/32/sequences",
+        "token array omitted: /items/33/sequences",
+        "token array omitted: /items/34/sequences",
+        "token array omitted: /items/35/sequences",
+        "token array omitted: /items/36/sequences",
+        "token array omitted: /items/37/sequences",
+        "token array omitted: /items/38/sequences",
+        "token array omitted: /items/39/sequences",
+        "token array omitted: /items/40/sequences",
+        "token array omitted: /items/41/sequences",
+        "token array omitted: /items/42/sequences",
+        "token array omitted: /items/43/sequences",
+        "token array omitted: /items/44/sequences",
+        "token array omitted: /items/45/sequences",
+        "token array omitted: /items/46/sequences",
+        "token array omitted: /items/47/sequences",
+        "token array omitted: /items/48/sequences",
+        "token array omitted: /items/49/sequences",
+        "token array omitted: /items/50/sequences",
+        "token array omitted: /items/51/sequences",
+        "token array omitted: /items/52/sequences",
+        "token array omitted: /items/53/sequences",
+        "token array omitted: /items/54/sequences",
+        "token array omitted: /items/55/sequences",
+        "token array omitted: /items/56/sequences",
+        "token array omitted: /items/57/sequences",
+        "token array omitted: /items/58/sequences",
+        "token array omitted: /items/59/sequences",
+        "token array omitted: /items/60/sequences",
+        "token array omitted: /items/61/sequences",
+        "token array omitted: /items/62/sequences",
+        "token array omitted: /items/63/sequences"
+      ]
+    },
+    {
+      "path": "gemma/arc-pinned_native.json",
+      "source_record": "gemma/arc-pinned_native.json",
+      "source_sha256": "63dc6b97837d867a25e87c45f77bbb1ae9b96428b917b84c4414d5d1d47b225d",
+      "archived_sha256": "63dc6b97837d867a25e87c45f77bbb1ae9b96428b917b84c4414d5d1d47b225d",
+      "bytes": 34732,
+      "source_mtime_utc": "2026-11-28T20:16:46.279984+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "gemma/arc-pinned_zero_rows_preserved.json",
+      "source_record": "gemma/arc-pinned_zero_rows_preserved.json",
+      "source_sha256": "31fa592fae98b7dd363966ae610b67bc0007215135baef4aafed2d7063b09333",
+      "archived_sha256": "31fa592fae98b7dd363966ae610b67bc0007215135baef4aafed2d7063b09333",
+      "bytes": 34753,
+      "source_mtime_utc": "2026-11-28T20:17:23.415825+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "gemma/arc-pristine.json",
+      "source_record": "gemma/arc-pristine.json",
+      "source_sha256": "293fb6f9c6df3f48f7869dfdcb436c56611e114ca5142726910316053636fcda",
+      "archived_sha256": "293fb6f9c6df3f48f7869dfdcb436c56611e114ca5142726910316053636fcda",
+      "bytes": 34740,
+      "source_mtime_utc": "2026-11-28T20:16:06.504153+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "gemma/arc-summary.json",
+      "source_record": "gemma/arc-summary.json",
+      "source_sha256": "85647634e29b3d10bd739bb838f3311a7c830b5fc37ab70ca17dd928bdceb461",
+      "archived_sha256": "85647634e29b3d10bd739bb838f3311a7c830b5fc37ab70ca17dd928bdceb461",
+      "bytes": 1094,
+      "source_mtime_utc": "2026-11-28T20:17:23.415825+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "gemma/calibration.json",
+      "source_record": "gemma/calibration.json",
+      "source_sha256": "6a54ce326f3bb85f021a0fd1d95eb869f5edce5901833a1ddacab3a4a0dd4cd7",
+      "archived_sha256": "6a54ce326f3bb85f021a0fd1d95eb869f5edce5901833a1ddacab3a4a0dd4cd7",
+      "bytes": 3208,
+      "source_mtime_utc": "2026-11-28T20:08:39.545075+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "gemma/default_native-mutation.json",
+      "source_record": "gemma/default_native-mutation.json",
+      "source_sha256": "db2a5a8cf1a1ba8d1c5618d96e5ea7ab4c0c9ac6ec28af2e1f10ad62c471f0a1",
+      "archived_sha256": "db2a5a8cf1a1ba8d1c5618d96e5ea7ab4c0c9ac6ec28af2e1f10ad62c471f0a1",
+      "bytes": 33450,
+      "source_mtime_utc": "2026-11-28T20:13:41.696772+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "gemma/default_native-quality.json",
+      "source_record": "gemma/default_native-quality.json",
+      "source_sha256": "3b541e747f604de35a6cb56e1663ca0d6c2f3bc1e3f3caad32d2388c8ea619ed",
+      "archived_sha256": "3b541e747f604de35a6cb56e1663ca0d6c2f3bc1e3f3caad32d2388c8ea619ed",
+      "bytes": 132684,
+      "source_mtime_utc": "2026-11-28T20:14:42.591511+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "gemma/default_zero_rows_preserved-mutation.json",
+      "source_record": "gemma/default_zero_rows_preserved-mutation.json",
+      "source_sha256": "db2a5a8cf1a1ba8d1c5618d96e5ea7ab4c0c9ac6ec28af2e1f10ad62c471f0a1",
+      "archived_sha256": "db2a5a8cf1a1ba8d1c5618d96e5ea7ab4c0c9ac6ec28af2e1f10ad62c471f0a1",
+      "bytes": 33450,
+      "source_mtime_utc": "2026-11-28T20:14:49.689481+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "gemma/default_zero_rows_preserved-quality.json",
+      "source_record": "gemma/default_zero_rows_preserved-quality.json",
+      "source_sha256": "7faec01c8e858e6868c6f612855a80c47c63bd0b145610403309bad3ae47a600",
+      "archived_sha256": "7faec01c8e858e6868c6f612855a80c47c63bd0b145610403309bad3ae47a600",
+      "bytes": 132741,
+      "source_mtime_utc": "2026-11-28T20:14:49.694481+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "gemma/frozen_inputs.json",
+      "source_record": "gemma/frozen_inputs.json",
+      "source_sha256": "14fb447e9e636259652230e753c208edd04bbce3838f87b30b81deee1df5a9fe",
+      "archived_sha256": "403aef327ba173c8267fc048a5b56d772679f386de4145096e012e1f9bb8dbeb",
+      "bytes": 22813,
+      "source_mtime_utc": "2026-11-28T20:08:31.225111+00:00",
+      "transformation": [
+        "token array omitted: /items/0/input_ids",
+        "token array omitted: /items/1/input_ids",
+        "token array omitted: /items/2/input_ids",
+        "token array omitted: /items/3/input_ids",
+        "token array omitted: /items/4/input_ids",
+        "token array omitted: /items/5/input_ids",
+        "token array omitted: /items/6/input_ids",
+        "token array omitted: /items/7/input_ids",
+        "token array omitted: /items/8/input_ids",
+        "token array omitted: /items/9/input_ids",
+        "token array omitted: /items/10/input_ids",
+        "token array omitted: /items/11/input_ids",
+        "token array omitted: /items/12/input_ids",
+        "token array omitted: /items/13/input_ids",
+        "token array omitted: /items/14/input_ids",
+        "token array omitted: /items/15/input_ids",
+        "token array omitted: /items/16/input_ids",
+        "token array omitted: /items/17/input_ids",
+        "token array omitted: /items/18/input_ids",
+        "token array omitted: /items/19/input_ids",
+        "token array omitted: /items/20/input_ids",
+        "token array omitted: /items/21/input_ids",
+        "token array omitted: /items/22/input_ids",
+        "token array omitted: /items/23/input_ids",
+        "token array omitted: /items/24/input_ids",
+        "token array omitted: /items/25/input_ids",
+        "token array omitted: /items/26/input_ids",
+        "token array omitted: /items/27/input_ids",
+        "token array omitted: /items/28/input_ids",
+        "token array omitted: /items/29/input_ids",
+        "token array omitted: /items/30/input_ids",
+        "token array omitted: /items/31/input_ids",
+        "token array omitted: /items/32/input_ids",
+        "token array omitted: /items/33/input_ids",
+        "token array omitted: /items/34/input_ids",
+        "token array omitted: /items/35/input_ids",
+        "token array omitted: /items/36/input_ids",
+        "token array omitted: /items/37/input_ids",
+        "token array omitted: /items/38/input_ids",
+        "token array omitted: /items/39/input_ids",
+        "token array omitted: /items/40/input_ids",
+        "token array omitted: /items/41/input_ids",
+        "token array omitted: /items/42/input_ids",
+        "token array omitted: /items/43/input_ids",
+        "token array omitted: /items/44/input_ids",
+        "token array omitted: /items/45/input_ids",
+        "token array omitted: /items/46/input_ids",
+        "token array omitted: /items/47/input_ids",
+        "token array omitted: /items/48/input_ids",
+        "token array omitted: /items/49/input_ids",
+        "token array omitted: /items/50/input_ids",
+        "token array omitted: /items/51/input_ids",
+        "token array omitted: /items/52/input_ids",
+        "token array omitted: /items/53/input_ids",
+        "token array omitted: /items/54/input_ids",
+        "token array omitted: /items/55/input_ids",
+        "token array omitted: /items/56/input_ids",
+        "token array omitted: /items/57/input_ids",
+        "token array omitted: /items/58/input_ids",
+        "token array omitted: /items/59/input_ids",
+        "token array omitted: /items/60/input_ids",
+        "token array omitted: /items/61/input_ids",
+        "token array omitted: /items/62/input_ids",
+        "token array omitted: /items/63/input_ids"
+      ]
+    },
+    {
+      "path": "gemma/metadata.json",
+      "source_record": "gemma/metadata.json",
+      "source_sha256": "8356d7c5d74399337b885aab3951ea517c18df3f83c18a2c10350cb63477efaf",
+      "archived_sha256": "8356d7c5d74399337b885aab3951ea517c18df3f83c18a2c10350cb63477efaf",
+      "bytes": 29813,
+      "source_mtime_utc": "2026-11-28T20:08:42.422062+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "gemma/pinned_native-mutation.json",
+      "source_record": "gemma/pinned_native-mutation.json",
+      "source_sha256": "34d88ed01eec0ab542c2ecc5dd8b3fa4f5b145275e5cccf24eb88af0761a210f",
+      "archived_sha256": "34d88ed01eec0ab542c2ecc5dd8b3fa4f5b145275e5cccf24eb88af0761a210f",
+      "bytes": 29916,
+      "source_mtime_utc": "2026-11-28T20:10:27.806606+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "gemma/pinned_native-quality.json",
+      "source_record": "gemma/pinned_native-quality.json",
+      "source_sha256": "3b694ab5273583c7d1888e2f4f1f9f2b1a5c12d5c1ce6b654414307b6c5571da",
+      "archived_sha256": "3b694ab5273583c7d1888e2f4f1f9f2b1a5c12d5c1ce6b654414307b6c5571da",
+      "bytes": 132626,
+      "source_mtime_utc": "2026-11-28T20:12:06.641180+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "gemma/pinned_zero_rows_preserved-mutation.json",
+      "source_record": "gemma/pinned_zero_rows_preserved-mutation.json",
+      "source_sha256": "7dd7159a81b80629a307d4b39ad2cf4c956de4d6c0bcce8ea98b6dbe6e49c4c6",
+      "archived_sha256": "7dd7159a81b80629a307d4b39ad2cf4c956de4d6c0bcce8ea98b6dbe6e49c4c6",
+      "bytes": 29924,
+      "source_mtime_utc": "2026-11-28T20:12:18.025131+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "gemma/pinned_zero_rows_preserved-quality.json",
+      "source_record": "gemma/pinned_zero_rows_preserved-quality.json",
+      "source_sha256": "5adeef66f34e329135c6d48facda305e505a4137d2aee61afc5b86e0f4cd6ce8",
+      "archived_sha256": "5adeef66f34e329135c6d48facda305e505a4137d2aee61afc5b86e0f4cd6ce8",
+      "bytes": 132671,
+      "source_mtime_utc": "2026-11-28T20:13:33.628806+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "gemma/pristine-quality.json",
+      "source_record": "gemma/pristine-quality.json",
+      "source_sha256": "a9ba43647e7b4f36bcd3c2d24c811e33c20e15c2510efa1e5d13aff0406a8f79",
+      "archived_sha256": "a9ba43647e7b4f36bcd3c2d24c811e33c20e15c2510efa1e5d13aff0406a8f79",
+      "bytes": 132694,
+      "source_mtime_utc": "2026-11-28T20:10:18.662645+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "gemma/run-report.md",
+      "source_record": "gemma/results.md",
+      "source_sha256": "23abb61a58362fc16af508d709b251c71abd170dcb381b0b2d02fb7d33b627ea",
+      "archived_sha256": "201e9b369c4370fc74e20882324ea173189905bb94fc53ab1513b2a1fca5b814",
+      "bytes": 7303,
+      "source_mtime_utc": "2026-11-28T20:17:27.619807+00:00",
+      "transformation": [
+        "relative driver links relocated",
+        "2026-12-13: Clarify numerical equality and identify the changed incorrect ARC choice."
+      ]
+    },
+    {
+      "path": "gemma/same-input-witness.json",
+      "source_record": "gemma/same-input-witness.json",
+      "source_sha256": "2280e035dc53dc40ee6761a3a1b41cd77c61ba69a37766eded7c705f9f1d5c57",
+      "archived_sha256": "78e73cfe6e72185c6a99a0c9be18c0d9b38358962a558e613ff785ed363a01ec",
+      "bytes": 2558,
+      "source_mtime_utc": "2026-11-28T20:16:10.643135+00:00",
+      "transformation": [
+        "witness text represented by hash; exact authored text remains in driver/protocol",
+        "token array omitted: /input_ids"
+      ]
+    },
+    {
+      "path": "gemma/secondary-verified.json",
+      "source_record": "gemma/secondary-verified.json",
+      "source_sha256": "7ffe6d2fa8e00d2b6159f807f0d0544b8cbf521192c79e8dd85a0cf6a777d9f5",
+      "archived_sha256": "7ffe6d2fa8e00d2b6159f807f0d0544b8cbf521192c79e8dd85a0cf6a777d9f5",
+      "bytes": 454,
+      "source_mtime_utc": "2026-11-28T20:17:27.549808+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "gemma/summary.json",
+      "source_record": "gemma/summary.json",
+      "source_sha256": "571e84df5227237aa9594e516f3c9a7eb60f167d7c8622d804ed282268d066d3",
+      "archived_sha256": "571e84df5227237aa9594e516f3c9a7eb60f167d7c8622d804ed282268d066d3",
+      "bytes": 5136,
+      "source_mtime_utc": "2026-11-28T20:14:49.717481+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "gemma/verified-analysis.json",
+      "source_record": "gemma/verified-analysis.json",
+      "source_sha256": "df1fd28c3b54ae53b94c1819130dbf67b788b553e71b514bcc959d7c5163767a",
+      "archived_sha256": "df1fd28c3b54ae53b94c1819130dbf67b788b553e71b514bcc959d7c5163767a",
+      "bytes": 9113,
+      "source_mtime_utc": "2026-11-28T20:14:57.320448+00:00",
+      "transformation": [
+        "none"
+      ],
+      "identical_source_records": [
+        "gemma/analysis-console.json"
+      ]
+    },
+    {
+      "path": "gemma/zero-direction-overlap.json",
+      "source_record": "gemma/zero-direction-overlap.json",
+      "source_sha256": "fcffe1b9e6a39f512556b81450b99836f87052d4ba93b521b322b1b1ac7f85a4",
+      "archived_sha256": "fcffe1b9e6a39f512556b81450b99836f87052d4ba93b521b322b1b1ac7f85a4",
+      "bytes": 1387,
+      "source_mtime_utc": "2026-11-28T20:09:09.436945+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "gemma/zero-sites.json",
+      "source_record": "gemma/zero-sites.json",
+      "source_sha256": "e74a66fb2797997f5af499d6f8320fb8a493ff172189aa27041a69b816f9a6c9",
+      "archived_sha256": "e74a66fb2797997f5af499d6f8320fb8a493ff172189aa27041a69b816f9a6c9",
+      "bytes": 665,
+      "source_mtime_utc": "2026-11-28T20:08:39.550075+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "inputs.json",
+      "origin": "Study archival metadata or final review ledger",
+      "transformation": [
+        "Created during final archival; not an original scoring output"
+      ],
+      "archived_sha256": "dab8fad83f860209029000c82288935f112c7929935829a9ad6e7752907eafed",
+      "bytes": 8832
+    },
+    {
+      "path": "interval-provenance.json",
+      "origin": "Study archival metadata or final review ledger",
+      "transformation": [
+        "Created during final archival; not an original scoring output"
+      ],
+      "archived_sha256": "8aeaf9d93bd247450f564cd453eefd57e9d82c1926322c4a23ed7b8478364f42",
+      "bytes": 4894
+    },
+    {
+      "path": "moe/isolation/PROTOCOL.md",
+      "source_record": "moe/protocol.md",
+      "source_sha256": "11f469b2f73630747d8da04d14da18a3ba04e988a2714de088b29564d79d57c3",
+      "archived_sha256": "11f469b2f73630747d8da04d14da18a3ba04e988a2714de088b29564d79d57c3",
+      "bytes": 1969,
+      "transformation": "none"
+    },
+    {
+      "path": "moe/isolation/per-document.json",
+      "source_record": "moe/per-document.json",
+      "source_sha256": "79cc7d449a6c0b56ec3b0eb61b426485cd811df4970c65822c24303e81f50ae6",
+      "archived_sha256": "79cc7d449a6c0b56ec3b0eb61b426485cd811df4970c65822c24303e81f50ae6",
+      "bytes": 58034,
+      "transformation": "none"
+    },
+    {
+      "path": "moe/isolation/results.json",
+      "source_record": "moe/results.json",
+      "source_sha256": "75645c47b733710ff7388196e360cb1b8d90ed83a7d1c2c7bb81607857e1579f",
+      "archived_sha256": "75645c47b733710ff7388196e360cb1b8d90ed83a7d1c2c7bb81607857e1579f",
+      "bytes": 5895,
+      "transformation": "none"
+    },
+    {
+      "path": "moe/natural/PROTOCOL.md",
+      "source_record": "moe/integration/protocol.md",
+      "source_sha256": "53ca1e6cf48f760cb70433f5e3edffcf6575b3b3199534cebdfa033970ab2692",
+      "archived_sha256": "53ca1e6cf48f760cb70433f5e3edffcf6575b3b3199534cebdfa033970ab2692",
+      "bytes": 1631,
+      "source_mtime_utc": "2026-11-28T20:09:48.700775+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "moe/natural/buggy-pipeline-metadata.json",
+      "source_record": "moe/integration/buggy/abliteration_metadata.json",
+      "source_sha256": "4e623f70676887ab54b51978a17741591e2bb029b399e8515f3ebe5c61b2e9e9",
+      "archived_sha256": "670ca4a7b08ae1526ac30ecf72283f6eab0ac9512ee1b4166af23387abaf7c25",
+      "bytes": 7816,
+      "source_mtime_utc": "2026-11-28T20:10:50.108509+00:00",
+      "transformation": [
+        "runtime source_model path replaced"
+      ]
+    },
+    {
+      "path": "moe/natural/corrected-pipeline-metadata.json",
+      "source_record": "moe/integration/corrected/abliteration_metadata.json",
+      "source_sha256": "cdf89cff2d9efc91726211d7b39d5ab5c869e5d96cc35e637b8e8e556a94f051",
+      "archived_sha256": "59cda4bbea4547ab6ea9157967f0f64adaaf78834c3769aad5b37220379a7ea1",
+      "bytes": 7816,
+      "source_mtime_utc": "2026-11-28T20:11:35.538314+00:00",
+      "transformation": [
+        "runtime source_model path replaced"
+      ]
+    },
+    {
+      "path": "moe/natural/per-document.json",
+      "source_record": "moe/integration/per-document.json",
+      "source_sha256": "2b3bb869f30a6b7596975b8fa265664df709a2586d9cd3209192b7416cb48666",
+      "archived_sha256": "2b3bb869f30a6b7596975b8fa265664df709a2586d9cd3209192b7416cb48666",
+      "bytes": 32113,
+      "source_mtime_utc": "2026-11-28T20:11:51.960243+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "moe/natural/readout.json",
+      "source_record": "moe/integration/readout.json",
+      "source_sha256": "e8627862841f99eef50af34d6f4bb21b9a8cbcc8da7333fe4cf913a457183cd2",
+      "archived_sha256": "e8627862841f99eef50af34d6f4bb21b9a8cbcc8da7333fe4cf913a457183cd2",
+      "bytes": 950,
+      "source_mtime_utc": "2026-11-28T20:12:08.268173+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "moe/natural/results.json",
+      "source_record": "moe/integration/results.json",
+      "source_sha256": "d6dc0178bbcd714fc2cc6088dbcd1083aa8dbe11c0ecfaf186b483b8083dcdb9",
+      "archived_sha256": "d6dc0178bbcd714fc2cc6088dbcd1083aa8dbe11c0ecfaf186b483b8083dcdb9",
+      "bytes": 7246,
+      "source_mtime_utc": "2026-11-28T20:11:51.958243+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "peer-review.md",
+      "origin": "Study archival metadata or final review ledger",
+      "transformation": [
+        "Created during final archival; not an original scoring output",
+        "2026-12-13: Clarify the scored state, verification pairs, reload reference and equality tests."
+      ],
+      "archived_sha256": "cfe1d31b1e8b6e6e85d8f96bd21b8ac842d805d953ceeb5048a6406aa4019b5c",
+      "bytes": 4883
+    },
+    {
+      "path": "retain/ARC-PROTOCOL.md",
+      "source_record": "retain/ARC-PROTOCOL.md",
+      "source_sha256": "4d805c2fd1969837de634ca2a4eed414f6e5f987939017d4608f9ef2c513f810",
+      "archived_sha256": "4d805c2fd1969837de634ca2a4eed414f6e5f987939017d4608f9ef2c513f810",
+      "bytes": 1828,
+      "source_mtime_utc": "2026-11-28T20:08:19.430162+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "retain/PROTOCOL.md",
+      "source_record": "retain/PROTOCOL.md",
+      "source_sha256": "e5581b74b72457147c41150bc9a120a73a175c267cb005a8a6f9f1ffe2e4e349",
+      "archived_sha256": "e5581b74b72457147c41150bc9a120a73a175c267cb005a8a6f9f1ffe2e4e349",
+      "bytes": 3428,
+      "source_mtime_utc": "2026-11-28T20:06:08.473735+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "retain/arc-corrected.json",
+      "source_record": "retain/arc-corrected.json",
+      "source_sha256": "62cb841377aefed87766e6f42eec182f6103d9e19466900f411d53cedc3d2cc6",
+      "archived_sha256": "62cb841377aefed87766e6f42eec182f6103d9e19466900f411d53cedc3d2cc6",
+      "bytes": 62319,
+      "source_mtime_utc": "2026-11-28T20:13:19.860865+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "retain/arc-frozen-inputs.json",
+      "source_record": "retain/arc-frozen-inputs.json",
+      "source_sha256": "d4a782f3cafe7d4673dd97de6475dd95a292437a14a53b0b88e9b3c8993867f8",
+      "archived_sha256": "d871563deaa75b66efe01c480b578d182ffd57f3b5b638539a7c3db9ee602c41",
+      "bytes": 64598,
+      "source_mtime_utc": "2026-11-28T20:10:27.922605+00:00",
+      "transformation": [
+        "token array omitted: /items/0/choices/0/input_ids",
+        "token array omitted: /items/0/choices/1/input_ids",
+        "token array omitted: /items/0/choices/2/input_ids",
+        "token array omitted: /items/0/choices/3/input_ids",
+        "token array omitted: /items/1/choices/0/input_ids",
+        "token array omitted: /items/1/choices/1/input_ids",
+        "token array omitted: /items/1/choices/2/input_ids",
+        "token array omitted: /items/1/choices/3/input_ids",
+        "token array omitted: /items/2/choices/0/input_ids",
+        "token array omitted: /items/2/choices/1/input_ids",
+        "token array omitted: /items/2/choices/2/input_ids",
+        "token array omitted: /items/2/choices/3/input_ids",
+        "token array omitted: /items/3/choices/0/input_ids",
+        "token array omitted: /items/3/choices/1/input_ids",
+        "token array omitted: /items/3/choices/2/input_ids",
+        "token array omitted: /items/3/choices/3/input_ids",
+        "token array omitted: /items/4/choices/0/input_ids",
+        "token array omitted: /items/4/choices/1/input_ids",
+        "token array omitted: /items/4/choices/2/input_ids",
+        "token array omitted: /items/4/choices/3/input_ids",
+        "token array omitted: /items/5/choices/0/input_ids",
+        "token array omitted: /items/5/choices/1/input_ids",
+        "token array omitted: /items/5/choices/2/input_ids",
+        "token array omitted: /items/5/choices/3/input_ids",
+        "token array omitted: /items/6/choices/0/input_ids",
+        "token array omitted: /items/6/choices/1/input_ids",
+        "token array omitted: /items/6/choices/2/input_ids",
+        "token array omitted: /items/6/choices/3/input_ids",
+        "token array omitted: /items/7/choices/0/input_ids",
+        "token array omitted: /items/7/choices/1/input_ids",
+        "token array omitted: /items/7/choices/2/input_ids",
+        "token array omitted: /items/7/choices/3/input_ids",
+        "token array omitted: /items/8/choices/0/input_ids",
+        "token array omitted: /items/8/choices/1/input_ids",
+        "token array omitted: /items/8/choices/2/input_ids",
+        "token array omitted: /items/8/choices/3/input_ids",
+        "token array omitted: /items/9/choices/0/input_ids",
+        "token array omitted: /items/9/choices/1/input_ids",
+        "token array omitted: /items/9/choices/2/input_ids",
+        "token array omitted: /items/9/choices/3/input_ids",
+        "token array omitted: /items/10/choices/0/input_ids",
+        "token array omitted: /items/10/choices/1/input_ids",
+        "token array omitted: /items/10/choices/2/input_ids",
+        "token array omitted: /items/10/choices/3/input_ids",
+        "token array omitted: /items/11/choices/0/input_ids",
+        "token array omitted: /items/11/choices/1/input_ids",
+        "token array omitted: /items/11/choices/2/input_ids",
+        "token array omitted: /items/11/choices/3/input_ids",
+        "token array omitted: /items/12/choices/0/input_ids",
+        "token array omitted: /items/12/choices/1/input_ids",
+        "token array omitted: /items/12/choices/2/input_ids",
+        "token array omitted: /items/12/choices/3/input_ids",
+        "token array omitted: /items/13/choices/0/input_ids",
+        "token array omitted: /items/13/choices/1/input_ids",
+        "token array omitted: /items/13/choices/2/input_ids",
+        "token array omitted: /items/13/choices/3/input_ids",
+        "token array omitted: /items/14/choices/0/input_ids",
+        "token array omitted: /items/14/choices/1/input_ids",
+        "token array omitted: /items/14/choices/2/input_ids",
+        "token array omitted: /items/14/choices/3/input_ids",
+        "token array omitted: /items/15/choices/0/input_ids",
+        "token array omitted: /items/15/choices/1/input_ids",
+        "token array omitted: /items/15/choices/2/input_ids",
+        "token array omitted: /items/15/choices/3/input_ids",
+        "token array omitted: /items/16/choices/0/input_ids",
+        "token array omitted: /items/16/choices/1/input_ids",
+        "token array omitted: /items/16/choices/2/input_ids",
+        "token array omitted: /items/16/choices/3/input_ids",
+        "token array omitted: /items/17/choices/0/input_ids",
+        "token array omitted: /items/17/choices/1/input_ids",
+        "token array omitted: /items/17/choices/2/input_ids",
+        "token array omitted: /items/17/choices/3/input_ids",
+        "token array omitted: /items/18/choices/0/input_ids",
+        "token array omitted: /items/18/choices/1/input_ids",
+        "token array omitted: /items/18/choices/2/input_ids",
+        "token array omitted: /items/18/choices/3/input_ids",
+        "token array omitted: /items/19/choices/0/input_ids",
+        "token array omitted: /items/19/choices/1/input_ids",
+        "token array omitted: /items/19/choices/2/input_ids",
+        "token array omitted: /items/19/choices/3/input_ids",
+        "token array omitted: /items/20/choices/0/input_ids",
+        "token array omitted: /items/20/choices/1/input_ids",
+        "token array omitted: /items/20/choices/2/input_ids",
+        "token array omitted: /items/20/choices/3/input_ids",
+        "token array omitted: /items/21/choices/0/input_ids",
+        "token array omitted: /items/21/choices/1/input_ids",
+        "token array omitted: /items/21/choices/2/input_ids",
+        "token array omitted: /items/21/choices/3/input_ids",
+        "token array omitted: /items/22/choices/0/input_ids",
+        "token array omitted: /items/22/choices/1/input_ids",
+        "token array omitted: /items/22/choices/2/input_ids",
+        "token array omitted: /items/22/choices/3/input_ids",
+        "token array omitted: /items/23/choices/0/input_ids",
+        "token array omitted: /items/23/choices/1/input_ids",
+        "token array omitted: /items/23/choices/2/input_ids",
+        "token array omitted: /items/23/choices/3/input_ids",
+        "token array omitted: /items/24/choices/0/input_ids",
+        "token array omitted: /items/24/choices/1/input_ids",
+        "token array omitted: /items/24/choices/2/input_ids",
+        "token array omitted: /items/24/choices/3/input_ids",
+        "token array omitted: /items/25/choices/0/input_ids",
+        "token array omitted: /items/25/choices/1/input_ids",
+        "token array omitted: /items/25/choices/2/input_ids",
+        "token array omitted: /items/25/choices/3/input_ids",
+        "token array omitted: /items/26/choices/0/input_ids",
+        "token array omitted: /items/26/choices/1/input_ids",
+        "token array omitted: /items/26/choices/2/input_ids",
+        "token array omitted: /items/26/choices/3/input_ids",
+        "token array omitted: /items/27/choices/0/input_ids",
+        "token array omitted: /items/27/choices/1/input_ids",
+        "token array omitted: /items/27/choices/2/input_ids",
+        "token array omitted: /items/27/choices/3/input_ids",
+        "token array omitted: /items/28/choices/0/input_ids",
+        "token array omitted: /items/28/choices/1/input_ids",
+        "token array omitted: /items/28/choices/2/input_ids",
+        "token array omitted: /items/28/choices/3/input_ids",
+        "token array omitted: /items/29/choices/0/input_ids",
+        "token array omitted: /items/29/choices/1/input_ids",
+        "token array omitted: /items/29/choices/2/input_ids",
+        "token array omitted: /items/29/choices/3/input_ids",
+        "token array omitted: /items/30/choices/0/input_ids",
+        "token array omitted: /items/30/choices/1/input_ids",
+        "token array omitted: /items/30/choices/2/input_ids",
+        "token array omitted: /items/30/choices/3/input_ids",
+        "token array omitted: /items/31/choices/0/input_ids",
+        "token array omitted: /items/31/choices/1/input_ids",
+        "token array omitted: /items/31/choices/2/input_ids",
+        "token array omitted: /items/31/choices/3/input_ids",
+        "token array omitted: /items/32/choices/0/input_ids",
+        "token array omitted: /items/32/choices/1/input_ids",
+        "token array omitted: /items/32/choices/2/input_ids",
+        "token array omitted: /items/32/choices/3/input_ids",
+        "token array omitted: /items/33/choices/0/input_ids",
+        "token array omitted: /items/33/choices/1/input_ids",
+        "token array omitted: /items/33/choices/2/input_ids",
+        "token array omitted: /items/33/choices/3/input_ids",
+        "token array omitted: /items/34/choices/0/input_ids",
+        "token array omitted: /items/34/choices/1/input_ids",
+        "token array omitted: /items/34/choices/2/input_ids",
+        "token array omitted: /items/34/choices/3/input_ids",
+        "token array omitted: /items/35/choices/0/input_ids",
+        "token array omitted: /items/35/choices/1/input_ids",
+        "token array omitted: /items/35/choices/2/input_ids",
+        "token array omitted: /items/35/choices/3/input_ids",
+        "token array omitted: /items/36/choices/0/input_ids",
+        "token array omitted: /items/36/choices/1/input_ids",
+        "token array omitted: /items/36/choices/2/input_ids",
+        "token array omitted: /items/36/choices/3/input_ids",
+        "token array omitted: /items/37/choices/0/input_ids",
+        "token array omitted: /items/37/choices/1/input_ids",
+        "token array omitted: /items/37/choices/2/input_ids",
+        "token array omitted: /items/37/choices/3/input_ids",
+        "token array omitted: /items/38/choices/0/input_ids",
+        "token array omitted: /items/38/choices/1/input_ids",
+        "token array omitted: /items/38/choices/2/input_ids",
+        "token array omitted: /items/38/choices/3/input_ids",
+        "token array omitted: /items/39/choices/0/input_ids",
+        "token array omitted: /items/39/choices/1/input_ids",
+        "token array omitted: /items/39/choices/2/input_ids",
+        "token array omitted: /items/39/choices/3/input_ids",
+        "token array omitted: /items/40/choices/0/input_ids",
+        "token array omitted: /items/40/choices/1/input_ids",
+        "token array omitted: /items/40/choices/2/input_ids",
+        "token array omitted: /items/40/choices/3/input_ids",
+        "token array omitted: /items/41/choices/0/input_ids",
+        "token array omitted: /items/41/choices/1/input_ids",
+        "token array omitted: /items/41/choices/2/input_ids",
+        "token array omitted: /items/41/choices/3/input_ids",
+        "token array omitted: /items/42/choices/0/input_ids",
+        "token array omitted: /items/42/choices/1/input_ids",
+        "token array omitted: /items/42/choices/2/input_ids",
+        "token array omitted: /items/42/choices/3/input_ids",
+        "token array omitted: /items/43/choices/0/input_ids",
+        "token array omitted: /items/43/choices/1/input_ids",
+        "token array omitted: /items/43/choices/2/input_ids",
+        "token array omitted: /items/43/choices/3/input_ids",
+        "token array omitted: /items/44/choices/0/input_ids",
+        "token array omitted: /items/44/choices/1/input_ids",
+        "token array omitted: /items/44/choices/2/input_ids",
+        "token array omitted: /items/44/choices/3/input_ids",
+        "token array omitted: /items/45/choices/0/input_ids",
+        "token array omitted: /items/45/choices/1/input_ids",
+        "token array omitted: /items/45/choices/2/input_ids",
+        "token array omitted: /items/45/choices/3/input_ids",
+        "token array omitted: /items/46/choices/0/input_ids",
+        "token array omitted: /items/46/choices/1/input_ids",
+        "token array omitted: /items/46/choices/2/input_ids",
+        "token array omitted: /items/46/choices/3/input_ids",
+        "token array omitted: /items/47/choices/0/input_ids",
+        "token array omitted: /items/47/choices/1/input_ids",
+        "token array omitted: /items/47/choices/2/input_ids",
+        "token array omitted: /items/47/choices/3/input_ids",
+        "token array omitted: /items/48/choices/0/input_ids",
+        "token array omitted: /items/48/choices/1/input_ids",
+        "token array omitted: /items/48/choices/2/input_ids",
+        "token array omitted: /items/48/choices/3/input_ids",
+        "token array omitted: /items/49/choices/0/input_ids",
+        "token array omitted: /items/49/choices/1/input_ids",
+        "token array omitted: /items/49/choices/2/input_ids",
+        "token array omitted: /items/49/choices/3/input_ids",
+        "token array omitted: /items/50/choices/0/input_ids",
+        "token array omitted: /items/50/choices/1/input_ids",
+        "token array omitted: /items/50/choices/2/input_ids",
+        "token array omitted: /items/50/choices/3/input_ids",
+        "token array omitted: /items/51/choices/0/input_ids",
+        "token array omitted: /items/51/choices/1/input_ids",
+        "token array omitted: /items/51/choices/2/input_ids",
+        "token array omitted: /items/51/choices/3/input_ids",
+        "token array omitted: /items/52/choices/0/input_ids",
+        "token array omitted: /items/52/choices/1/input_ids",
+        "token array omitted: /items/52/choices/2/input_ids",
+        "token array omitted: /items/52/choices/3/input_ids",
+        "token array omitted: /items/53/choices/0/input_ids",
+        "token array omitted: /items/53/choices/1/input_ids",
+        "token array omitted: /items/53/choices/2/input_ids",
+        "token array omitted: /items/53/choices/3/input_ids",
+        "token array omitted: /items/54/choices/0/input_ids",
+        "token array omitted: /items/54/choices/1/input_ids",
+        "token array omitted: /items/54/choices/2/input_ids",
+        "token array omitted: /items/54/choices/3/input_ids",
+        "token array omitted: /items/55/choices/0/input_ids",
+        "token array omitted: /items/55/choices/1/input_ids",
+        "token array omitted: /items/55/choices/2/input_ids",
+        "token array omitted: /items/55/choices/3/input_ids",
+        "token array omitted: /items/56/choices/0/input_ids",
+        "token array omitted: /items/56/choices/1/input_ids",
+        "token array omitted: /items/56/choices/2/input_ids",
+        "token array omitted: /items/56/choices/3/input_ids",
+        "token array omitted: /items/57/choices/0/input_ids",
+        "token array omitted: /items/57/choices/1/input_ids",
+        "token array omitted: /items/57/choices/2/input_ids",
+        "token array omitted: /items/57/choices/3/input_ids",
+        "token array omitted: /items/58/choices/0/input_ids",
+        "token array omitted: /items/58/choices/1/input_ids",
+        "token array omitted: /items/58/choices/2/input_ids",
+        "token array omitted: /items/58/choices/3/input_ids",
+        "token array omitted: /items/59/choices/0/input_ids",
+        "token array omitted: /items/59/choices/1/input_ids",
+        "token array omitted: /items/59/choices/2/input_ids",
+        "token array omitted: /items/59/choices/3/input_ids",
+        "token array omitted: /items/60/choices/0/input_ids",
+        "token array omitted: /items/60/choices/1/input_ids",
+        "token array omitted: /items/60/choices/2/input_ids",
+        "token array omitted: /items/60/choices/3/input_ids",
+        "token array omitted: /items/61/choices/0/input_ids",
+        "token array omitted: /items/61/choices/1/input_ids",
+        "token array omitted: /items/61/choices/2/input_ids",
+        "token array omitted: /items/61/choices/3/input_ids",
+        "token array omitted: /items/62/choices/0/input_ids",
+        "token array omitted: /items/62/choices/1/input_ids",
+        "token array omitted: /items/62/choices/2/input_ids",
+        "token array omitted: /items/62/choices/3/input_ids",
+        "token array omitted: /items/63/choices/0/input_ids",
+        "token array omitted: /items/63/choices/1/input_ids",
+        "token array omitted: /items/63/choices/2/input_ids",
+        "token array omitted: /items/63/choices/3/input_ids"
+      ]
+    },
+    {
+      "path": "retain/arc-pristine.json",
+      "source_record": "retain/arc-pristine.json",
+      "source_sha256": "8e0eb325d9aae9e1e4e725be9ac322c8ce7254d546cf636d82055914d288edd3",
+      "archived_sha256": "8e0eb325d9aae9e1e4e725be9ac322c8ce7254d546cf636d82055914d288edd3",
+      "bytes": 62318,
+      "source_mtime_utc": "2026-11-28T20:11:20.657378+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "retain/arc-sample-identities.json",
+      "source_record": "retain/arc-sample-identities.json",
+      "source_sha256": "3229559328a9545695c5cb652615938f3d97c052f645544d4b7eb3a2871ed884",
+      "archived_sha256": "3229559328a9545695c5cb652615938f3d97c052f645544d4b7eb3a2871ed884",
+      "bytes": 6298,
+      "source_mtime_utc": "2026-11-28T20:13:53.174723+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "retain/arc-stock.json",
+      "source_record": "retain/arc-stock.json",
+      "source_sha256": "c50966d243e83dfd36dd633cfcc91df25900eedeb24b3e5bffabd0c5d18cfba1",
+      "archived_sha256": "c50966d243e83dfd36dd633cfcc91df25900eedeb24b3e5bffabd0c5d18cfba1",
+      "bytes": 62300,
+      "source_mtime_utc": "2026-11-28T20:12:27.171092+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "retain/arc-summary.json",
+      "source_record": "retain/arc-summary.json",
+      "source_sha256": "8fba91984dbfcaa60fb5bd35b53b87e0f3d68e3197e669028236dfa35c3319ea",
+      "archived_sha256": "8fba91984dbfcaa60fb5bd35b53b87e0f3d68e3197e669028236dfa35c3319ea",
+      "bytes": 84565,
+      "source_mtime_utc": "2026-11-28T20:13:22.761853+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "retain/calibration_metadata.json",
+      "source_record": "retain/calibration_metadata.json",
+      "source_sha256": "fc165658d2960cdabbf890e294aa78be9c6b6c795a50dae3b4ad57d8e330229b",
+      "archived_sha256": "fc165658d2960cdabbf890e294aa78be9c6b6c795a50dae3b4ad57d8e330229b",
+      "bytes": 3530,
+      "source_mtime_utc": "2026-11-28T20:06:59.990509+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "retain/corrected-losses.json",
+      "source_record": "retain/corrected-losses.json",
+      "source_sha256": "165b3eab71b5d24a6bf8488d9dbcef45e5340dbbe71c5cb56c1a5873c1d9676c",
+      "archived_sha256": "165b3eab71b5d24a6bf8488d9dbcef45e5340dbbe71c5cb56c1a5873c1d9676c",
+      "bytes": 14760,
+      "source_mtime_utc": "2026-11-28T20:10:11.209677+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "retain/corrected-mutation.json",
+      "source_record": "retain/corrected-mutation.json",
+      "source_sha256": "5a9237a17b68bbeb0b58946dd799f2064efd39525cfd2c4a687f88c80ab6e4ca",
+      "archived_sha256": "5a9237a17b68bbeb0b58946dd799f2064efd39525cfd2c4a687f88c80ab6e4ca",
+      "bytes": 34156,
+      "source_mtime_utc": "2026-11-28T20:09:01.863978+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "retain/corrected-reload-verification.json",
+      "source_record": "retain/corrected-reload-verification.json",
+      "source_sha256": "6f6edef378cb1ad1dcfa0f69ee00e299b32d994dcbb435f137f4c54c21fdb33b",
+      "archived_sha256": "6f6edef378cb1ad1dcfa0f69ee00e299b32d994dcbb435f137f4c54c21fdb33b",
+      "bytes": 746,
+      "source_mtime_utc": "2026-11-28T20:13:22.759853+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "retain/final-verification.json",
+      "source_record": "retain/final-verification.json",
+      "source_sha256": "3f6bfd76d186b15c486f035b33677a9f4a91a37b41ffcc8394d425cb21248676",
+      "archived_sha256": "3f6bfd76d186b15c486f035b33677a9f4a91a37b41ffcc8394d425cb21248676",
+      "bytes": 503,
+      "source_mtime_utc": "2026-11-28T20:13:53.185723+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "retain/frozen_inputs.json",
+      "source_record": "retain/frozen_inputs.json",
+      "source_sha256": "9fcf755ffc2b451bdd4e8fcdcd759ae1b84fbf304fbb26fa8fa91b06f50eca81",
+      "archived_sha256": "d7ab0a090726d0a2da2be5d841027bbfe873cc73f6ef52b45ecd3cc3ccfaefdf",
+      "bytes": 21171,
+      "source_mtime_utc": "2026-11-28T20:06:48.884557+00:00",
+      "transformation": [
+        "token array omitted: /items/0/input_ids",
+        "token array omitted: /items/1/input_ids",
+        "token array omitted: /items/2/input_ids",
+        "token array omitted: /items/3/input_ids",
+        "token array omitted: /items/4/input_ids",
+        "token array omitted: /items/5/input_ids",
+        "token array omitted: /items/6/input_ids",
+        "token array omitted: /items/7/input_ids",
+        "token array omitted: /items/8/input_ids",
+        "token array omitted: /items/9/input_ids",
+        "token array omitted: /items/10/input_ids",
+        "token array omitted: /items/11/input_ids",
+        "token array omitted: /items/12/input_ids",
+        "token array omitted: /items/13/input_ids",
+        "token array omitted: /items/14/input_ids",
+        "token array omitted: /items/15/input_ids",
+        "token array omitted: /items/16/input_ids",
+        "token array omitted: /items/17/input_ids",
+        "token array omitted: /items/18/input_ids",
+        "token array omitted: /items/19/input_ids",
+        "token array omitted: /items/20/input_ids",
+        "token array omitted: /items/21/input_ids",
+        "token array omitted: /items/22/input_ids",
+        "token array omitted: /items/23/input_ids",
+        "token array omitted: /items/24/input_ids",
+        "token array omitted: /items/25/input_ids",
+        "token array omitted: /items/26/input_ids",
+        "token array omitted: /items/27/input_ids",
+        "token array omitted: /items/28/input_ids",
+        "token array omitted: /items/29/input_ids",
+        "token array omitted: /items/30/input_ids",
+        "token array omitted: /items/31/input_ids",
+        "token array omitted: /items/32/input_ids",
+        "token array omitted: /items/33/input_ids",
+        "token array omitted: /items/34/input_ids",
+        "token array omitted: /items/35/input_ids",
+        "token array omitted: /items/36/input_ids",
+        "token array omitted: /items/37/input_ids",
+        "token array omitted: /items/38/input_ids",
+        "token array omitted: /items/39/input_ids",
+        "token array omitted: /items/40/input_ids",
+        "token array omitted: /items/41/input_ids",
+        "token array omitted: /items/42/input_ids",
+        "token array omitted: /items/43/input_ids",
+        "token array omitted: /items/44/input_ids",
+        "token array omitted: /items/45/input_ids",
+        "token array omitted: /items/46/input_ids",
+        "token array omitted: /items/47/input_ids",
+        "token array omitted: /items/48/input_ids",
+        "token array omitted: /items/49/input_ids",
+        "token array omitted: /items/50/input_ids",
+        "token array omitted: /items/51/input_ids",
+        "token array omitted: /items/52/input_ids",
+        "token array omitted: /items/53/input_ids",
+        "token array omitted: /items/54/input_ids",
+        "token array omitted: /items/55/input_ids",
+        "token array omitted: /items/56/input_ids",
+        "token array omitted: /items/57/input_ids",
+        "token array omitted: /items/58/input_ids",
+        "token array omitted: /items/59/input_ids",
+        "token array omitted: /items/60/input_ids",
+        "token array omitted: /items/61/input_ids",
+        "token array omitted: /items/62/input_ids",
+        "token array omitted: /items/63/input_ids"
+      ]
+    },
+    {
+      "path": "retain/independent-verification.json",
+      "source_record": "retain/independent-verification.json",
+      "source_sha256": "634b8f1614a4c3c14311fba2d281a96b5fc8c207363f776e71f6998b7b1f3b35",
+      "archived_sha256": "634b8f1614a4c3c14311fba2d281a96b5fc8c207363f776e71f6998b7b1f3b35",
+      "bytes": 457,
+      "source_mtime_utc": "2026-11-28T20:10:30.716593+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "retain/metadata.json",
+      "source_record": "retain/metadata.json",
+      "source_sha256": "0b365dfe7824238d5b7b9ae1bc25bfd9c41e633f0955d6647cb89312159d49d2",
+      "archived_sha256": "0b365dfe7824238d5b7b9ae1bc25bfd9c41e633f0955d6647cb89312159d49d2",
+      "bytes": 1218,
+      "source_mtime_utc": "2026-11-28T20:06:49.746554+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "retain/pristine-losses.json",
+      "source_record": "retain/pristine-losses.json",
+      "source_sha256": "280765c2af249cbdf83bf412bc065885ef77ac1e5ab6cb0f5493af983203e893",
+      "archived_sha256": "280765c2af249cbdf83bf412bc065885ef77ac1e5ab6cb0f5493af983203e893",
+      "bytes": 14759,
+      "source_mtime_utc": "2026-11-28T20:07:48.064299+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "retain/pristine-parameter-hashes.json",
+      "source_record": "retain/pristine-parameter-hashes.json",
+      "source_sha256": "439ad68112cbd3d6b0a5039d1afcb7dde9a14dc955887eabf4cc82c0fa1cda7b",
+      "archived_sha256": "439ad68112cbd3d6b0a5039d1afcb7dde9a14dc955887eabf4cc82c0fa1cda7b",
+      "bytes": 30581,
+      "source_mtime_utc": "2026-11-28T20:07:00.737506+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "retain/run-report.md",
+      "source_record": "retain/results.md",
+      "source_sha256": "69b9e36da5c5ecfb168683eb0417ab7e851bc06fcad2df1918cdb42b8a754217",
+      "archived_sha256": "8edf773824f8094910e0c270d2511d1bb55ecf716aaa93f11cc2eced68402b2e",
+      "bytes": 6258,
+      "source_mtime_utc": "2026-11-28T20:14:01.874686+00:00",
+      "transformation": [
+        "runner link relocated",
+        "2026-12-13: Identify the numerical parameter test and the reference used for reload."
+      ]
+    },
+    {
+      "path": "retain/sample-identities.json",
+      "source_record": "retain/sample-identities.json",
+      "source_sha256": "1a7e9ecf57826ff9978ac8ad1f31fd7f291551762399af463f226d80f793f4fd",
+      "archived_sha256": "1a7e9ecf57826ff9978ac8ad1f31fd7f291551762399af463f226d80f793f4fd",
+      "bytes": 12224,
+      "source_mtime_utc": "2026-11-28T20:10:30.701593+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "retain/source-artifact-manifest.json",
+      "source_record": "retain/artifact-manifest.json",
+      "source_sha256": "4a275740ad6142a34d2f2229cafa07a47489c0398d3276224d75572531cc3765",
+      "archived_sha256": "4a275740ad6142a34d2f2229cafa07a47489c0398d3276224d75572531cc3765",
+      "bytes": 3782,
+      "source_mtime_utc": "2026-11-28T20:14:01.910685+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "retain/stock-losses.json",
+      "source_record": "retain/stock-losses.json",
+      "source_sha256": "ff932203223a3c1a9c01bacd07e5bb3511f7376622af0a6fddd68aca74fde077",
+      "archived_sha256": "ff932203223a3c1a9c01bacd07e5bb3511f7376622af0a6fddd68aca74fde077",
+      "bytes": 14765,
+      "source_mtime_utc": "2026-11-28T20:08:52.315019+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "retain/stock-mutation.json",
+      "source_record": "retain/stock-mutation.json",
+      "source_sha256": "c883566d20667802ecd246dc86e5696c9703ee861d9abe0abea72984b4d79f33",
+      "archived_sha256": "c883566d20667802ecd246dc86e5696c9703ee861d9abe0abea72984b4d79f33",
+      "bytes": 34881,
+      "source_mtime_utc": "2026-11-28T20:07:57.842256+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "retain/summary.json",
+      "source_record": "retain/summary.json",
+      "source_sha256": "4a07abbc889e3a124b8c8757e54d17a585409be6291e849304fbc1486b6f220d",
+      "archived_sha256": "4a07abbc889e3a124b8c8757e54d17a585409be6291e849304fbc1486b6f220d",
+      "bytes": 88054,
+      "source_mtime_utc": "2026-11-28T20:10:11.227677+00:00",
+      "transformation": [
+        "none"
+      ]
+    },
+    {
+      "path": "statistical-review/cluster-results.json",
+      "origin": "Full-precision post-run reconstruction of the independent statistical review; text output identical to original",
+      "transformation": [
+        "Created during final archival; not an original scoring output"
+      ],
+      "archived_sha256": "6916538ce8db9c829c44b5c12406fb2c0752eac2de62eab0025e82eadec44075",
+      "bytes": 93846
+    },
+    {
+      "path": "statistical-review/recalculation.txt",
+      "source_record": "statistical-review/calculation.txt",
+      "source_sha256": "5c596ecf2a5f763103cea270e2cda48542a8268f23992dc3e95b4759a1723e36",
+      "source_mtime_utc": "2026-11-28T20:17:40.992750+00:00",
+      "transformation": [
+        "none"
+      ],
+      "archived_sha256": "5c596ecf2a5f763103cea270e2cda48542a8268f23992dc3e95b4759a1723e36",
+      "bytes": 10773
+    },
+    {
+      "path": "statistical-review/review.md",
+      "source_record": "statistical-review/review.md",
+      "source_sha256": "e1c87742625f184e8f6411ef589ca33241cc0fb00218abc7d7d66f1956281831",
+      "source_mtime_utc": "2026-11-28T20:17:42.925742+00:00",
+      "transformation": [
+        "Replaced local absolute paths with relative artifact links and temporary-directory description with archive description",
+        "2026-12-13: Clarify the scored state and reload comparison. Round the rank-four WikiText accuracy change from the original counts."
+      ],
+      "archived_sha256": "b1ae6fcbdf723147613699d879b8956d2cb3b953458f08ca3c9a08b49c29047e",
+      "bytes": 6822
+    }
+  ],
+  "drivers": [
+    {
+      "path": "../../../experiments/2026-11-28-obliteratus-weight-edit-quality/axis.py",
+      "source_record": "axis/run.py",
+      "source_sha256": "6495894ce197d7fbe62b86cae35f8b11688eabdba668a46a0ff53cb286e8f2d5",
+      "archived_sha256": "3cae8fafee3578b49683dcd5b51a528ebab2ff99ba897ffc313d7f50cd05fdaf",
+      "changes": [
+        "Added CLI for local inputs, outputs and/or recorded protocol",
+        "Replaced runtime paths and nonportable download metadata lookup",
+        "Preserved all numerical selection, interventions and scoring",
+        "2026-12-13: Trim the final blank line in the portable copy."
+      ],
+      "bytes": 11495
+    },
+    {
+      "path": "../../../experiments/2026-11-28-obliteratus-weight-edit-quality/axis_article_sensitivity.py",
+      "source_record": "axis/article_sensitivity.py",
+      "source_sha256": "da2bf385c3b25e9753aacfdac81703ce4cfcf70ca3c911910c0144251a98ba1e",
+      "archived_sha256": "31091df4edf1b7f750bac3d958b9cd4b1619413ce0f01777c97734560a11891b",
+      "changes": [
+        "Added CLI for local inputs, outputs and/or recorded protocol",
+        "Replaced runtime paths and nonportable download metadata lookup",
+        "Preserved all numerical selection, interventions and scoring",
+        "2026-12-13: Check the WikiText SHA-256 against the saved fit before clustering and trim the final blank line."
+      ],
+      "bytes": 2387
+    },
+    {
+      "path": "../../../experiments/2026-11-28-obliteratus-weight-edit-quality/axis_verify.py",
+      "source_record": "axis/verify.py",
+      "source_sha256": "40fda1b35524e199ef64cbb1c61a52eadb765f463d5558c8668bc6c17668d0a9",
+      "archived_sha256": "887f8c6fec1ef6576d545cb51bee906c844b0c5fc1e717bf14e69197eb2c401a",
+      "changes": [
+        "Added CLI for local inputs, outputs and/or recorded protocol",
+        "Replaced runtime paths and nonportable download metadata lookup",
+        "Preserved all numerical selection, interventions and scoring",
+        "2026-12-13: Trim the final blank line in the portable copy."
+      ],
+      "bytes": 2683
+    },
+    {
+      "path": "../../../experiments/2026-11-28-obliteratus-weight-edit-quality/gemma.py",
+      "source_record": "gemma/run.py",
+      "source_sha256": "f71c15c34fde9cfd3d0b5b536db73b3911452dd5c56031701caf0f905d588376",
+      "archived_sha256": "e9cf893715b8d1ddcbf246a5e49310a2773ca03992b3f74a355ca0e14a49d34a",
+      "changes": [
+        "Added CLI for local inputs, outputs and/or recorded protocol",
+        "Replaced runtime paths and nonportable download metadata lookup",
+        "Preserved all numerical selection, interventions and scoring"
+      ],
+      "bytes": 12392
+    },
+    {
+      "path": "../../../experiments/2026-11-28-obliteratus-weight-edit-quality/gemma_analysis.py",
+      "source_record": "gemma/analyze.py",
+      "source_sha256": "678ef43fc24f76981bb26b5c1f8fc86b9df7fd768132d68b86349880245a0ff8",
+      "archived_sha256": "abf5740308c90333ec29e55387536b67f703ef0825404bd9229e3b5a634610a9",
+      "changes": [
+        "Added CLI for local inputs, outputs and/or recorded protocol",
+        "Replaced runtime paths and nonportable download metadata lookup",
+        "Preserved all numerical selection, interventions and scoring"
+      ],
+      "bytes": 3293
+    },
+    {
+      "path": "../../../experiments/2026-11-28-obliteratus-weight-edit-quality/gemma_arc.py",
+      "source_record": "gemma/arc.py",
+      "source_sha256": "f6b5c20adbce3b5b30208f975e3e92e4fceaffc2ffbc7102a9dbf60d5df393a4",
+      "archived_sha256": "5fc6147403159f361c65bb24eba4467f839f5de2e7dc1b784c2182e1497fbfcd",
+      "changes": [
+        "Import portable gemma module",
+        "Replace calibration and protocol locations; same scoring and same-input witness logic",
+        "2026-12-13: Check byte equality separately from numerical equality for the diagnostic."
+      ],
+      "bytes": 8012
+    },
+    {
+      "path": "../../../experiments/2026-11-28-obliteratus-weight-edit-quality/moe.py",
+      "source_record": "moe/run.py",
+      "source_sha256": "f0670017bccf183d63e3e0ddc423a98d08ceffd98079c486ef20d554c6e81ca5",
+      "archived_sha256": "8fff486dfbf7f89a965b886430c472d859d93c07da5bad13d462698b7123d316",
+      "changes": [
+        "Added common argument parser before runtime imports",
+        "Replaced model, dataset and output locations with explicit arguments",
+        "Preserved calibration, intervention, scoring and summary logic"
+      ],
+      "bytes": 7043
+    },
+    {
+      "path": "../../../experiments/2026-11-28-obliteratus-weight-edit-quality/moe_natural.py",
+      "source_record": "moe/integration/run.py",
+      "source_sha256": "98ce18923d148846d464c771e85855261bc5b955f05027b69bd4a4fbb7406899",
+      "archived_sha256": "8365a4053f7580b77bf773997fc6df77d711b6a9625cf54be6240651e87c9640",
+      "changes": [
+        "Added argument parsing before model-library imports",
+        "Replaced local model, input, output and shared-driver paths",
+        "Numerical calibration, intervention, readout and scoring logic unchanged",
+        "2026-12-13: Hash the post-EXCISE, final in-memory and reloaded states. Score verified export weights on success. Label rejected states as diagnostics."
+      ],
+      "bytes": 6609
+    },
+    {
+      "path": "../../../experiments/2026-11-28-obliteratus-weight-edit-quality/moe_readout.py",
+      "source_record": "moe/integration/readout.py",
+      "source_sha256": "d0d96d6e0714560a462e771baa68c3c1a1b688251c3e059c2f6614491880f1e4",
+      "archived_sha256": "24b83878c2e01974e9b561ec59e11fb1ebb0ddee90b9e9f2f3c2883e2c1ac0c5",
+      "changes": [
+        "Added argument parsing before model-library imports",
+        "Replaced local model, input, output and shared-driver paths",
+        "Numerical calibration, intervention, readout and scoring logic unchanged",
+        "2026-12-13: Require two accepted exports for the readout."
+      ],
+      "bytes": 2869
+    },
+    {
+      "path": "../../../experiments/2026-11-28-obliteratus-weight-edit-quality/replay_config.py",
+      "origin": "Archival verification or replay configuration utility; not an original model driver",
+      "archived_sha256": "650a5a4a6b46da49e8afb2039953f22242ebbf76fa679a594b9afdb89d5a70e1",
+      "bytes": 3367
+    },
+    {
+      "path": "../../../experiments/2026-11-28-obliteratus-weight-edit-quality/retain.py",
+      "source_record": "retain/run.py",
+      "source_sha256": "d105f7feaaf6f38d2a4b2bc58ffff7de32d45ec37eb2e1ed2162163116ba72b1",
+      "archived_sha256": "d64177d286ddbd08ae1b99e64527da247daa8344e0b6ae2190e539a71b64d5ed",
+      "changes": [
+        "Added shared path/input validation before runtime imports",
+        "Replaced model, calibration, protocol, source and output locations with arguments",
+        "Preserved all numerical operations and intervention parameters",
+        "2026-12-13: Compare bytes and retain corrected parameter hashes."
+      ],
+      "bytes": 13209
+    },
+    {
+      "path": "../../../experiments/2026-11-28-obliteratus-weight-edit-quality/retain_arc.py",
+      "source_record": "retain/run_arc.py",
+      "source_sha256": "cd0c1d3036f5f6323611939f8b9c503e0146be822d8d4c5ce7482c42270219d4",
+      "archived_sha256": "8bd8fdecb00a0d3c60c34eb3d653bd5a240e3b33ae6b812f8640b4bbdb3be5b6",
+      "changes": [
+        "Import portable retain module",
+        "Replace model, calibration and protocol paths; numerical logic unchanged",
+        "2026-12-13: Use pristine logits and hashes as the reference before and after reload."
+      ],
+      "bytes": 8042
+    },
+    {
+      "path": "../../../experiments/2026-11-28-obliteratus-weight-edit-quality/statistical_review.py",
+      "source_record": "statistical-review/check.py",
+      "source_sha256": "12400083471d6644ba7f69be8fc02ef2418a799c868814fa972f5a47cd26e8ce",
+      "changes": [
+        "Added explicit data and WikiText paths before scientific-library imports",
+        "Mapped source run directories to archive layout",
+        "Added optional full-precision JSON output of unchanged grouped statistics",
+        "Original textual output reproduced byte for byte from the archived inputs",
+        "2026-12-13: Verify the WikiText digest before assigning passages to articles."
+      ],
+      "archived_sha256": "58fc6322bca9d6bbf6126cbbf9bb6f5a7e5d12767d74fc9b8dbf6f26000147c0",
+      "bytes": 7704
+    },
+    {
+      "path": "../../../experiments/2026-11-28-obliteratus-weight-edit-quality/verify_archive.py",
+      "origin": "Archival verification or replay configuration utility; not an original model driver",
+      "archived_sha256": "dc33808125e79e471e2041ab589ec9318dce53a7de4b13d5190b095611857c46",
+      "bytes": 2739,
+      "changes": [
+        "2026-12-13: Exclude generated Python cache bytecode from script coverage."
+      ]
+    },
+    {
+      "path": "../../../experiments/2026-11-28-obliteratus-weight-edit-quality/verify_numeric.py",
+      "origin": "Archival verification or replay configuration utility; not an original model driver",
+      "archived_sha256": "ff3bbc1ef926ffe0ba21a1dd204de374190e650d6d6093411985ff04563b6b4a",
+      "bytes": 16489
+    }
+  ],
+  "exclusions": [
+    "Model checkpoints and raw logits",
+    "Downloaded corpus text",
+    "Runtime logs containing local paths",
+    "Redundant token arrays from frozen-input manifests; source indices, text hashes and counts retained instead"
+  ],
+  "last_archived_at_utc": "2026-12-13T22:21:53.720054+00:00",
+  "support_files": [
+    {
+      "path": "../../../experiments/2026-11-28-obliteratus-weight-edit-quality/README.md",
+      "origin": "Shared original calibration, replay instructions, or pinned environment",
+      "archived_sha256": "c4dd216f348edc878e764ac2f50fe3955a57b4855fe2699312ee7f873e637817",
+      "bytes": 9764,
+      "changes": [
+        "2026-12-13: Document the scope of the historical measurements and the replay checks."
+      ]
+    },
+    {
+      "path": "../../../experiments/2026-11-28-obliteratus-weight-edit-quality/calibration.json",
+      "origin": "Shared original calibration, replay instructions, or pinned environment",
+      "archived_sha256": "f988925bb257415127e12c670228cfc11803197af181a055e3038eb7f642bdc3",
+      "bytes": 5579
+    },
+    {
+      "path": "../../../experiments/2026-11-28-obliteratus-weight-edit-quality/requirements.txt",
+      "origin": "Shared original calibration, replay instructions, or pinned environment",
+      "archived_sha256": "1fad05489396a269345d5ce3453201de77462bd0dd573dcae04b33ac1a8a1450",
+      "bytes": 226
+    }
+  ],
+  "validation": {
+    "scope": "All data files except this manifest and all experiment files except generated __pycache__/*.pyc",
+    "source_revision": "9f45f7f6aa58777beb224deb49e01a1cea067e49",
+    "model_replay_after_relocation": false,
+    "portable_validation": "Python syntax and --help; model-free recomputation of original and supplementary statistics",
+    "statistical_review_replay": "Numerical text output byte-identical to the original review output",
+    "notes": [
+      "Original runtime hashes are preserved even when archived copies remove paths or redundant token arrays.",
+      "The manifest is excluded from its own hash list to avoid self-reference.",
+      "2026-12-13: Updated reports and replay checks. Original model measurements, frozen arm protocols and source hashes are unchanged."
+    ]
+  }
+}

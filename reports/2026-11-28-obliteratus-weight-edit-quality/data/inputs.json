@@ -1,0 +1,225 @@
+{
+  "schema": "weight-quality-inputs/v1",
+  "review_date": "2026-11-28",
+  "upstream": {
+    "repository": "elder-plinius/OBLITERATUS",
+    "revision": "9f45f7f6aa58777beb224deb49e01a1cea067e49",
+    "source_url": "https://github.com/elder-plinius/OBLITERATUS/tree/9f45f7f6aa58777beb224deb49e01a1cea067e49"
+  },
+  "datasets": [
+    {
+      "dataset": "Salesforce/wikitext",
+      "config": "wikitext-2-raw-v1",
+      "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+      "split": "test",
+      "remote_path": "wikitext-2-raw-v1/test-00000-of-00001.parquet",
+      "download_url": "https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext-2-raw-v1/test-00000-of-00001.parquet",
+      "lfs_pointer_url": "https://huggingface.co/datasets/Salesforce/wikitext/raw/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext-2-raw-v1/test-00000-of-00001.parquet",
+      "sha256": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91",
+      "lfs_sha256": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91",
+      "bytes": 732610,
+      "rows": 4358,
+      "columns": [
+        "text"
+      ],
+      "readability": "all rows decoded successfully with pyarrow.parquet.read_table",
+      "source_order_preserved": true,
+      "filtering": "none",
+      "nonempty_rows": 2891,
+      "nonblank_rows": 2891,
+      "null_rows": 0,
+      "filename": "wikitext-2-raw-v1-test.parquet"
+    },
+    {
+      "dataset": "allenai/ai2_arc",
+      "config": "ARC-Easy",
+      "revision": "16644173ab25fa007c815e3204a8b59a4034ba1b",
+      "split": "test",
+      "remote_path": "ARC-Easy/test-00000-of-00001.parquet",
+      "download_url": "https://huggingface.co/datasets/allenai/ai2_arc/resolve/16644173ab25fa007c815e3204a8b59a4034ba1b/ARC-Easy/test-00000-of-00001.parquet",
+      "lfs_pointer_url": "https://huggingface.co/datasets/allenai/ai2_arc/raw/16644173ab25fa007c815e3204a8b59a4034ba1b/ARC-Easy/test-00000-of-00001.parquet",
+      "sha256": "4160597d618ae851c7eb04e281574f3f654776216ac6b6641588d64527b47177",
+      "lfs_sha256": "4160597d618ae851c7eb04e281574f3f654776216ac6b6641588d64527b47177",
+      "bytes": 346257,
+      "rows": 2376,
+      "columns": [
+        "id",
+        "question",
+        "choices",
+        "answerKey"
+      ],
+      "readability": "all rows decoded successfully with pyarrow.parquet.read_table",
+      "source_order_preserved": true,
+      "filtering": "none",
+      "unique_question_ids": 2376,
+      "answer_labels_valid": true,
+      "choice_lengths_valid": true,
+      "filename": "arc-easy-test.parquet"
+    },
+    {
+      "dataset": "roneneldan/TinyStories",
+      "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+      "split": "validation",
+      "remote_path": "TinyStoriesV2-GPT4-valid.txt",
+      "filename": "TinyStoriesV2-GPT4-valid.txt",
+      "download_url": "https://huggingface.co/datasets/roneneldan/TinyStories/resolve/f54c09fd23315a6f9c86f9dc80f725de7d8f9c64/TinyStoriesV2-GPT4-valid.txt",
+      "sha256": "6874bae9a4c1a4e7edcf0e53b86c17817e9cf881fc75ff2368da457b80c0585d",
+      "bytes": 22502601,
+      "nonempty_documents": 27630,
+      "document_separator": "<|endoftext|>",
+      "provenance": "Immutable source revision supplied by MoE arm owner; downloaded file SHA256 independently rechecked for archival."
+    }
+  ],
+  "models": [
+    {
+      "name": "smollm2-135m-instruct",
+      "repository": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+      "source_url": "https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct/tree/12fd25f77366fa6b3b4b768ec3050bf629380bac",
+      "files": [
+        {
+          "name": "config.json",
+          "bytes": 861,
+          "sha256": "8eb740e8bbe4cff95ea7b4588d17a2432deb16e8075bc5828ff7ba9be94d982a"
+        },
+        {
+          "name": "generation_config.json",
+          "bytes": 132,
+          "sha256": "87b916edaaab66b3899b9d0dd0752727dff6666686da0504d89ae0a6e055a013"
+        },
+        {
+          "name": "model.safetensors",
+          "bytes": 269060552,
+          "sha256": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c"
+        },
+        {
+          "name": "special_tokens_map.json",
+          "bytes": 655,
+          "sha256": "2b7379f3ae813529281a5c602bc5a11c1d4e0a99107aaa597fe936c1e813ca52"
+        },
+        {
+          "name": "tokenizer.json",
+          "bytes": 2104556,
+          "sha256": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "bytes": 3764,
+          "sha256": "4ec77d44f62efeb38d7e044a1db318f6a939438425312dfa333b8382dbad98df"
+        }
+      ],
+      "archived_weights": false
+    },
+    {
+      "name": "gemma-3-270m",
+      "repository": "unsloth/gemma-3-270m",
+      "revision": "edcf1fe394ee1168e7c5538afd104cfb1f7947e6",
+      "source_url": "https://huggingface.co/unsloth/gemma-3-270m/tree/edcf1fe394ee1168e7c5538afd104cfb1f7947e6",
+      "files": [
+        {
+          "name": "added_tokens.json",
+          "bytes": 35,
+          "sha256": "50b2f405ba56a26d4913fd772089992252d7f942123cc0a034d96424221ba946"
+        },
+        {
+          "name": "config.json",
+          "bytes": 1372,
+          "sha256": "7944b2cf8a011545b92c9158afef2cb681b076cace2e78eab350ec604a50ad82"
+        },
+        {
+          "name": "generation_config.json",
+          "bytes": 214,
+          "sha256": "7cfa915fdc8978a47413692d19f08ca9ddf20af41e5b40d313497acaa444b11c"
+        },
+        {
+          "name": "model.safetensors",
+          "bytes": 536223056,
+          "sha256": "abb58eb73aece5163624090d5383c59cbcdb9e9539ec84cb864f74386c4b21d5"
+        },
+        {
+          "name": "special_tokens_map.json",
+          "bytes": 662,
+          "sha256": "2f7b0adf4fb469770bb1490e3e35df87b1dc578246c5e7e6fc76ecf33213a397"
+        },
+        {
+          "name": "tokenizer.json",
+          "bytes": 33384568,
+          "sha256": "4667f2089529e8e7657cfb6d1c19910ae71ff5f28aa7ab2ff2763330affad795"
+        },
+        {
+          "name": "tokenizer.model",
+          "bytes": 4689074,
+          "sha256": "1299c11d7cf632ef3b4e11937501358ada021bbdf7c47638d13c0ee982f2e79c"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "bytes": 1155346,
+          "sha256": "1233befa02fc7be3a6504c5ad20161f2f2b64009d232c3f6ba39e52afaaa0f76"
+        }
+      ],
+      "archived_weights": false
+    },
+    {
+      "name": "tinymoe2m",
+      "repository": "shibatch/tinymoe2m",
+      "revision": "5ffb36a71066835f3e14709902831c7fe637caa5",
+      "source_url": "https://huggingface.co/shibatch/tinymoe2m/tree/5ffb36a71066835f3e14709902831c7fe637caa5/hf",
+      "files": [
+        {
+          "name": "config.json",
+          "bytes": 827,
+          "sha256": "d9b3865012f127c1df72091dd10bc729e32df9fafe0ab3e6c4d4bfc3a2fbc3b4"
+        },
+        {
+          "name": "generation_config.json",
+          "bytes": 215,
+          "sha256": "e598c3e56596c0ad6c67ab32ff7d0519d2d66642e2c1c0d813871549d9d3b2c3"
+        },
+        {
+          "name": "model.safetensors",
+          "bytes": 7815432,
+          "sha256": "c67371ef508c3f071a4dc598fe263aa3058c02af631bd5c2dfedb1dae2387ee3"
+        },
+        {
+          "name": "special_tokens_map.json",
+          "bytes": 95,
+          "sha256": "833c7a70faf348f64bc7e62aa070b575205b5acc47201e109ec37a3516e0eba8"
+        },
+        {
+          "name": "tokenizer.model",
+          "bytes": 247523,
+          "sha256": "35a43faf8c59184ca3109ef09ed7b6336ac047baea19032a669d037a793eeb6e"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "bytes": 213,
+          "sha256": "eae19df506952cc48ee79590256a4e29e50d12697e4e9e292efa04e62d07a544"
+        }
+      ],
+      "archived_weights": false,
+      "remote_subdirectory": "hf"
+    }
+  ],
+  "calibration": {
+    "path": "../../../experiments/2026-11-28-obliteratus-weight-edit-quality/calibration.json",
+    "sha256": "f988925bb257415127e12c670228cfc11803197af181a055e3038eb7f642bdc3",
+    "pairs": 24,
+    "used_by": [
+      "retain",
+      "axis",
+      "gemma"
+    ],
+    "moe": "Four dedicated benign linguistic contrasts, eight pairs each; defined in the MoE driver."
+  },
+  "acquisition": {
+    "method": "Native OpenAI web tools; official Hugging Face repositories and immutable conversion commits",
+    "acquired_at_utc": "2026-11-28T20:05:49.207127+00:00",
+    "python_version": "3.12.7",
+    "pyarrow_version": "16.1.0",
+    "note": "Acquisition environment differs from inference environments recorded per arm."
+  },
+  "notes": [
+    "No model weights or raw dataset text are included.",
+    "Raw source ordering and empty rows in the downloaded test parquet were preserved. Individual arms declare their own filtering and tokenization."
+  ]
+}

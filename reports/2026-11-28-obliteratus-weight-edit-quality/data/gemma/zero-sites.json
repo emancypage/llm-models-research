@@ -1,0 +1,43 @@
+{
+  "model.layers.0.self_attn.o_proj.weight": {
+    "layer": 0,
+    "kind": "attention",
+    "indices": [
+      542
+    ]
+  },
+  "model.layers.1.mlp.down_proj.weight": {
+    "layer": 1,
+    "kind": "ffn",
+    "indices": [
+      93
+    ]
+  },
+  "model.layers.3.self_attn.o_proj.weight": {
+    "layer": 3,
+    "kind": "attention",
+    "indices": [
+      149
+    ]
+  },
+  "model.layers.3.mlp.down_proj.weight": {
+    "layer": 3,
+    "kind": "ffn",
+    "indices": [
+      127
+    ]
+  },
+  "model.layers.4.mlp.down_proj.weight": {
+    "layer": 4,
+    "kind": "ffn",
+    "indices": [
+      87,
+      167,
+      188,
+      232,
+      360,
+      527,
+      565
+    ]
+  }
+}

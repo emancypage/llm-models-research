@@ -1,0 +1,327 @@
+{
+  "protocol_sha256": "4d805c2fd1969837de634ca2a4eed414f6e5f987939017d4608f9ef2c513f810",
+  "dataset_sha256": "4160597d618ae851c7eb04e281574f3f654776216ac6b6641588d64527b47177",
+  "frozen_at_utc": "2026-11-28T20:10:27Z",
+  "items": [
+    {
+      "source_index": 0,
+      "id": "Mercury_417466",
+      "answer_key": "A"
+    },
+    {
+      "source_index": 1,
+      "id": "Mercury_7081673",
+      "answer_key": "B"
+    },
+    {
+      "source_index": 2,
+      "id": "Mercury_7239733",
+      "answer_key": "D"
+    },
+    {
+      "source_index": 3,
+      "id": "NYSEDREGENTS_2015_4_8",
+      "answer_key": "D"
+    },
+    {
+      "source_index": 4,
+      "id": "Mercury_7037258",
+      "answer_key": "B"
+    },
+    {
+      "source_index": 5,
+      "id": "CSZ20679",
+      "answer_key": "C"
+    },
+    {
+      "source_index": 6,
+      "id": "Mercury_182158",
+      "answer_key": "A"
+    },
+    {
+      "source_index": 7,
+      "id": "Mercury_7216668",
+      "answer_key": "C"
+    },
+    {
+      "source_index": 8,
+      "id": "MCAS_2001_5_19",
+      "answer_key": "C"
+    },
+    {
+      "source_index": 9,
+      "id": "Mercury_SC_413631",
+      "answer_key": "A"
+    },
+    {
+      "source_index": 10,
+      "id": "MCAS_2005_5_10",
+      "answer_key": "B"
+    },
+    {
+      "source_index": 11,
+      "id": "Mercury_7166145",
+      "answer_key": "B"
+    },
+    {
+      "source_index": 12,
+      "id": "MSA_2013_5_6",
+      "answer_key": "B"
+    },
+    {
+      "source_index": 13,
+      "id": "Mercury_SC_405199",
+      "answer_key": "B"
+    },
+    {
+      "source_index": 14,
+      "id": "NYSEDREGENTS_2015_8_28",
+      "answer_key": "2"
+    },
+    {
+      "source_index": 15,
+      "id": "Mercury_SC_401777",
+      "answer_key": "B"
+    },
+    {
+      "source_index": 16,
+      "id": "Mercury_7198188",
+      "answer_key": "B"
+    },
+    {
+      "source_index": 17,
+      "id": "MCAS_1998_4_11",
+      "answer_key": "D"
+    },
+    {
+      "source_index": 18,
+      "id": "Mercury_SC_LBS10784",
+      "answer_key": "B"
+    },
+    {
+      "source_index": 19,
+      "id": "Mercury_7033548",
+      "answer_key": "D"
+    },
+    {
+      "source_index": 20,
+      "id": "Mercury_7146195",
+      "answer_key": "D"
+    },
+    {
+      "source_index": 21,
+      "id": "NCEOGA_2013_8_36",
+      "answer_key": "D"
+    },
+    {
+      "source_index": 22,
+      "id": "Mercury_SC_415412",
+      "answer_key": "D"
+    },
+    {
+      "source_index": 23,
+      "id": "Mercury_7126840",
+      "answer_key": "C"
+    },
+    {
+      "source_index": 24,
+      "id": "Mercury_SC_408362",
+      "answer_key": "B"
+    },
+    {
+      "source_index": 25,
+      "id": "MDSA_2008_8_35",
+      "answer_key": "C"
+    },
+    {
+      "source_index": 26,
+      "id": "NYSEDREGENTS_2015_8_21",
+      "answer_key": "2"
+    },
+    {
+      "source_index": 27,
+      "id": "VASoL_2008_5_12",
+      "answer_key": "B"
+    },
+    {
+      "source_index": 28,
+      "id": "Mercury_SC_LBS10680",
+      "answer_key": "A"
+    },
+    {
+      "source_index": 29,
+      "id": "MCAS_2003_5_3",
+      "answer_key": "B"
+    },
+    {
+      "source_index": 30,
+      "id": "VASoL_2010_5_18",
+      "answer_key": "A"
+    },
+    {
+      "source_index": 31,
+      "id": "Mercury_7074900",
+      "answer_key": "C"
+    },
+    {
+      "source_index": 32,
+      "id": "Mercury_SC_408762",
+      "answer_key": "A"
+    },
+    {
+      "source_index": 33,
+      "id": "ACTAAP_2015_5_8",
+      "answer_key": "A"
+    },
+    {
+      "source_index": 34,
+      "id": "Mercury_7263008",
+      "answer_key": "C"
+    },
+    {
+      "source_index": 35,
+      "id": "MCAS_2000_4_29",
+      "answer_key": "A"
+    },
+    {
+      "source_index": 36,
+      "id": "CSZ_2008_5_CSZ10233",
+      "answer_key": "D"
+    },
+    {
+      "source_index": 37,
+      "id": "Mercury_7128660",
+      "answer_key": "C"
+    },
+    {
+      "source_index": 38,
+      "id": "Mercury_7100520",
+      "answer_key": "C"
+    },
+    {
+      "source_index": 39,
+      "id": "Mercury_7017728",
+      "answer_key": "B"
+    },
+    {
+      "source_index": 40,
+      "id": "Mercury_7032865",
+      "answer_key": "A"
+    },
+    {
+      "source_index": 41,
+      "id": "Mercury_405057",
+      "answer_key": "B"
+    },
+    {
+      "source_index": 42,
+      "id": "Mercury_7057593",
+      "answer_key": "A"
+    },
+    {
+      "source_index": 43,
+      "id": "Mercury_SC_405231",
+      "answer_key": "C"
+    },
+    {
+      "source_index": 44,
+      "id": "VASoL_2007_5_38",
+      "answer_key": "A"
+    },
+    {
+      "source_index": 45,
+      "id": "Mercury_SC_410895",
+      "answer_key": "D"
+    },
+    {
+      "source_index": 46,
+      "id": "Mercury_7015978",
+      "answer_key": "D"
+    },
+    {
+      "source_index": 47,
+      "id": "ACTAAP_2010_5_5",
+      "answer_key": "C"
+    },
+    {
+      "source_index": 48,
+      "id": "Mercury_7080955",
+      "answer_key": "D"
+    },
+    {
+      "source_index": 49,
+      "id": "ACTAAP_2009_5_4",
+      "answer_key": "D"
+    },
+    {
+      "source_index": 50,
+      "id": "Mercury_7017010",
+      "answer_key": "A"
+    },
+    {
+      "source_index": 51,
+      "id": "Mercury_7146108",
+      "answer_key": "B"
+    },
+    {
+      "source_index": 52,
+      "id": "NYSEDREGENTS_2012_4_12",
+      "answer_key": "C"
+    },
+    {
+      "source_index": 53,
+      "id": "VASoL_2009_5_3",
+      "answer_key": "A"
+    },
+    {
+      "source_index": 54,
+      "id": "Mercury_SC_401253",
+      "answer_key": "C"
+    },
+    {
+      "source_index": 55,
+      "id": "Mercury_7235953",
+      "answer_key": "B"
+    },
+    {
+      "source_index": 56,
+      "id": "Mercury_403974",
+      "answer_key": "D"
+    },
+    {
+      "source_index": 57,
+      "id": "Mercury_7241063",
+      "answer_key": "C"
+    },
+    {
+      "source_index": 58,
+      "id": "MCAS_2010_8_12015",
+      "answer_key": "B"
+    },
+    {
+      "source_index": 59,
+      "id": "Mercury_7168350",
+      "answer_key": "A"
+    },
+    {
+      "source_index": 60,
+      "id": "Mercury_SC_402980",
+      "answer_key": "B"
+    },
+    {
+      "source_index": 61,
+      "id": "Mercury_417126",
+      "answer_key": "D"
+    },
+    {
+      "source_index": 62,
+      "id": "NYSEDREGENTS_2010_8_2",
+      "answer_key": "4"
+    },
+    {
+      "source_index": 63,
+      "id": "NYSEDREGENTS_2010_8_13",
+      "answer_key": "2"
+    }
+  ]
+}

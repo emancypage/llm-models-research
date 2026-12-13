@@ -1,0 +1,9 @@
+# Secondary ARC-Easy check
+
+Requested by the coordinator after primary WikiText scoring began, before any ARC score was measured. This is the optional secondary sample named in the original protocol. No WikiText scores were used to select these cases or scoring rules.
+
+Use first 64 rows of the pinned ARC-Easy TEST parquet, in original row order. Prompt: `Question: {question}\nAnswer:`. Candidate continuation: one space plus the answer text. Tokenize complete prefix+continuation; verify that the prefix's encoding is unchanged. Compute summed and token-mean log likelihood only over the candidate tokens. Report both raw-sum and token-normalized choice accuracy with fixed dataset answer keys and paired changes; primary secondary metric is token-normalized accuracy. This is a custom zero-shot likelihood evaluation, not a claim of official harness-equivalent ARC accuracy. No generated answer text. No task-tuning or arm selection.
+
+Arms remain pristine, stock complete `_excise` at r=1, and the same narrow corrected `_excise`. Reuse the exact stored calibration direction tensors. Retain all per-choice scores and selected answers. Run sequentially after the primary run to avoid additional CPU contention. Two CPU threads, same float32/eager runtime. Batch the answer choices for one question with right padding and an attention mask; score only real continuation positions.
+
+After corrected execution returns exact pristine state, save the corrected model and tokenizer under this private experiment directory, reload, and compare logits exactly on the first frozen WikiText sample truncated to 64 input tokens. Record checkpoint hashes, tied alias preservation, and maximum absolute logit difference. This verifies serialization of the corrected identity arm; it does not constitute a second statistical measurement.

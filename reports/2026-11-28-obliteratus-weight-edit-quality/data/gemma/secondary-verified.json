@@ -1,0 +1,20 @@
+{
+  "arc": {
+    "pristine": {
+      "totals_recomputed": true,
+      "predictions_recomputed_from_scores": true
+    },
+    "pinned_native": {
+      "totals_recomputed": true,
+      "predictions_recomputed_from_scores": true
+    },
+    "pinned_zero_rows_preserved": {
+      "totals_recomputed": true,
+      "predictions_recomputed_from_scores": true
+    }
+  },
+  "gains": 0,
+  "losses": 0,
+  "frozen_protocol_unchanged": true,
+  "witness_checks": true
+}

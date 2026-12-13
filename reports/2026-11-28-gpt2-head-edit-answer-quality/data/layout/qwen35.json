@@ -1,0 +1,884 @@
+{
+  "inputs": {
+    "repo": "Qwen/Qwen3.5-0.8B",
+    "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+    "file": "model.safetensors-00001-of-00001.safetensors",
+    "config_sha256": "b90b86f35c8e6925ef74ee04d0e758f0a845c83a42089ad82bbaa948de9b4204",
+    "tensors": [
+      {
+        "name": "model.language_model.layers.0.linear_attn.out_proj.weight",
+        "layer": 0,
+        "shape": [
+          1024,
+          2048
+        ],
+        "dtype": "BF16",
+        "sha256": "cbee28fc3b42e07e491fffd593b2ee9ec58ae952dc9133e178f8a80ea916d308",
+        "bytes": 4194304
+      },
+      {
+        "name": "model.language_model.layers.3.self_attn.o_proj.weight",
+        "layer": 3,
+        "shape": [
+          1024,
+          2048
+        ],
+        "dtype": "BF16",
+        "sha256": "4c92f1c5a423b022da52875dc21b31e0957110aefefc8826e0be5bcc875cc9cf",
+        "bytes": 4194304
+      },
+      {
+        "name": "model.language_model.layers.20.linear_attn.out_proj.weight",
+        "layer": 20,
+        "shape": [
+          1024,
+          2048
+        ],
+        "dtype": "BF16",
+        "sha256": "15d1f278000fcab352ac74ed65c6dadd83dea32d95805681215e7531d8b5add5",
+        "bytes": 4194304
+      },
+      {
+        "name": "model.language_model.layers.23.self_attn.o_proj.weight",
+        "layer": 23,
+        "shape": [
+          1024,
+          2048
+        ],
+        "dtype": "BF16",
+        "sha256": "0bfc9597711007322dfd0be5efc1d105232e9c89efcb03cc3d06b9a29ccdd8f3",
+        "bytes": 4194304
+      }
+    ]
+  },
+  "architecture": "qwen3_5",
+  "topology": {
+    "num_hidden_layers": 24,
+    "linear_attention_layers": 18,
+    "full_attention_layers": 6,
+    "full_attention_interval": 4,
+    "hidden_size": 1024,
+    "intermediate_size": 3584,
+    "linear_attention_width": 2048,
+    "full_attention_width": 2048
+  },
+  "layers": [
+    {
+      "block": 0,
+      "mixer": "Qwen3_5GatedDeltaNet",
+      "writer": "Linear",
+      "name": "out_proj",
+      "shape": [
+        1024,
+        2048
+      ],
+      "config_heads": 8,
+      "physical_heads": 16,
+      "tests": [
+        {
+          "seed": 17,
+          "native_top": [
+            5,
+            3
+          ],
+          "reference_top": [
+            11,
+            0,
+            6,
+            12
+          ],
+          "native_ranked_heads": 8,
+          "native_scores_by_id": [
+            0.2117004692554474,
+            0.18899954855442047,
+            0.19341479241847992,
+            0.21660229563713074,
+            0.18422985076904297,
+            0.22018420696258545,
+            0.20876304805278778,
+            0.19251510500907898
+          ],
+          "physical_scores_by_id": [
+            0.1719610595923741,
+            0.12347664188960758,
+            0.13289611674652452,
+            0.134385457714679,
+            0.12736397888252365,
+            0.14555994519433932,
+            0.1598738519550808,
+            0.14614000460814786,
+            0.1093624460550675,
+            0.14825819272560042,
+            0.11275802869668147,
+            0.18912089958331013,
+            0.15038505606688105,
+            0.144797606619328,
+            0.1324294407238243,
+            0.1397301305333892
+          ],
+          "full_physical_rank_matches": false,
+          "max_relative_score_error_on_native_groups": 5.230864791250759e-08,
+          "edits": [
+            {
+              "norm_preserve": false,
+              "changed": [
+                6,
+                7,
+                10,
+                11
+              ],
+              "same_physical_set": false,
+              "off_target_energy_fraction": 0.35715008570362156,
+              "relative_error_vs_reference_update": 0.8717188721921741
+            },
+            {
+              "norm_preserve": true,
+              "changed": [
+                6,
+                7,
+                10,
+                11
+              ],
+              "same_physical_set": false,
+              "off_target_energy_fraction": 0.3571784678272868,
+              "relative_error_vs_reference_update": 0.8717225083662182
+            }
+          ]
+        },
+        {
+          "seed": 43,
+          "native_top": [
+            2,
+            0
+          ],
+          "reference_top": [
+            0,
+            5,
+            9,
+            4
+          ],
+          "native_ranked_heads": 8,
+          "native_scores_by_id": [
+            0.20693206787109375,
+            0.20354650914669037,
+            0.2129744291305542,
+            0.18804584443569183,
+            0.188296377658844,
+            0.19733473658561707,
+            0.201205775141716,
+            0.18409720063209534
+          ],
+          "physical_scores_by_id": [
+            0.16702932148365665,
+            0.12215598691024396,
+            0.14450385218792822,
+            0.14335208943064678,
+            0.14775185751645248,
+            0.1533867522566191,
+            0.12678416451427288,
+            0.13887770731076687,
+            0.11011684158814171,
+            0.15274097279163157,
+            0.1318912093019471,
+            0.14678454697364307,
+            0.13982721367939133,
+            0.14467934647173192,
+            0.13394664499419873,
+            0.12629359740228754
+          ],
+          "full_physical_rank_matches": false,
+          "max_relative_score_error_on_native_groups": 4.6897275845756195e-08,
+          "edits": [
+            {
+              "norm_preserve": false,
+              "changed": [
+                0,
+                1,
+                4,
+                5
+              ],
+              "same_physical_set": false,
+              "off_target_energy_fraction": 0.16922495698634873,
+              "relative_error_vs_reference_update": 0.6293145472055058
+            },
+            {
+              "norm_preserve": true,
+              "changed": [
+                0,
+                1,
+                4,
+                5
+              ],
+              "same_physical_set": false,
+              "off_target_energy_fraction": 0.16921958785314237,
+              "relative_error_vs_reference_update": 0.6293124939544145
+            }
+          ]
+        },
+        {
+          "seed": 101,
+          "native_top": [
+            5,
+            0
+          ],
+          "reference_top": [
+            11,
+            0,
+            9,
+            4
+          ],
+          "native_ranked_heads": 8,
+          "native_scores_by_id": [
+            0.21712690591812134,
+            0.18113315105438232,
+            0.19859011471271515,
+            0.18355000019073486,
+            0.19255509972572327,
+            0.22943086922168732,
+            0.18550167977809906,
+            0.18712003529071808
+          ],
+          "physical_scores_by_id": [
+            0.17762328891621101,
+            0.12487616678793656,
+            0.12769319621363934,
+            0.12846658973735323,
+            0.14881979479830476,
+            0.13149410344674997,
+            0.12034044267556882,
+            0.13859574068185349,
+            0.10693739345739971,
+            0.16013076449730018,
+            0.13506883915768442,
+            0.18545871289248955,
+            0.13346169694526983,
+            0.1288365133308507,
+            0.12085519535652084,
+            0.14285633481593218
+          ],
+          "full_physical_rank_matches": false,
+          "max_relative_score_error_on_native_groups": 3.5341558453386996e-08,
+          "edits": [
+            {
+              "norm_preserve": false,
+              "changed": [
+                0,
+                1,
+                10,
+                11
+              ],
+              "same_physical_set": false,
+              "off_target_energy_fraction": 0.3391136686750521,
+              "relative_error_vs_reference_update": 0.8471709130144928
+            },
+            {
+              "norm_preserve": true,
+              "changed": [
+                0,
+                1,
+                10,
+                11
+              ],
+              "same_physical_set": false,
+              "off_target_energy_fraction": 0.3391228665604069,
+              "relative_error_vs_reference_update": 0.8471751969899294
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": 3,
+      "mixer": "Qwen3_5Attention",
+      "writer": "Linear",
+      "name": "o_proj",
+      "shape": [
+        1024,
+        2048
+      ],
+      "config_heads": 8,
+      "physical_heads": 8,
+      "tests": [
+        {
+          "seed": 17,
+          "native_top": [
+            2,
+            1
+          ],
+          "reference_top": [
+            2,
+            1
+          ],
+          "native_ranked_heads": 8,
+          "native_scores_by_id": [
+            0.1865747570991516,
+            0.21023093163967133,
+            0.2512809932231903,
+            0.20295189321041107,
+            0.18579286336898804,
+            0.17718589305877686,
+            0.19188670814037323,
+            0.18543310463428497
+          ],
+          "physical_scores_by_id": [
+            0.18657476574157467,
+            0.2102309379054341,
+            0.2512810024111911,
+            0.2029518909778159,
+            0.18579286356871122,
+            0.17718589476626742,
+            0.19188670724794613,
+            0.18543311122419812
+          ],
+          "full_physical_rank_matches": true,
+          "max_relative_score_error_on_native_groups": 3.656464562168688e-08,
+          "edits": [
+            {
+              "norm_preserve": false,
+              "changed": [
+                1,
+                2
+              ],
+              "same_physical_set": true,
+              "off_target_energy_fraction": 0.0,
+              "relative_error_vs_reference_update": 7.666272207665005e-07
+            },
+            {
+              "norm_preserve": true,
+              "changed": [
+                1,
+                2
+              ],
+              "same_physical_set": true,
+              "off_target_energy_fraction": 0.0,
+              "relative_error_vs_reference_update": 2.7228662101206326e-06
+            }
+          ]
+        },
+        {
+          "seed": 43,
+          "native_top": [
+            2,
+            3
+          ],
+          "reference_top": [
+            2,
+            3
+          ],
+          "native_ranked_heads": 8,
+          "native_scores_by_id": [
+            0.1889878809452057,
+            0.19574816524982452,
+            0.22723521292209625,
+            0.22151869535446167,
+            0.1760653704404831,
+            0.17303530871868134,
+            0.17437204718589783,
+            0.1583915650844574
+          ],
+          "physical_scores_by_id": [
+            0.1889878952171208,
+            0.19574815824975195,
+            0.2272352104265799,
+            0.2215186956463779,
+            0.17606536952386448,
+            0.17303531735344516,
+            0.17437204692958844,
+            0.15839157269918092
+          ],
+          "full_physical_rank_matches": true,
+          "max_relative_score_error_on_native_groups": 6.280679431299712e-08,
+          "edits": [
+            {
+              "norm_preserve": false,
+              "changed": [
+                2,
+                3
+              ],
+              "same_physical_set": true,
+              "off_target_energy_fraction": 0.0,
+              "relative_error_vs_reference_update": 7.942496361775954e-07
+            },
+            {
+              "norm_preserve": true,
+              "changed": [
+                2,
+                3
+              ],
+              "same_physical_set": true,
+              "off_target_energy_fraction": 0.0,
+              "relative_error_vs_reference_update": 1.4534576995961144e-06
+            }
+          ]
+        },
+        {
+          "seed": 101,
+          "native_top": [
+            2,
+            3
+          ],
+          "reference_top": [
+            2,
+            3
+          ],
+          "native_ranked_heads": 8,
+          "native_scores_by_id": [
+            0.1695902794599533,
+            0.19967524707317352,
+            0.22726505994796753,
+            0.21223177015781403,
+            0.16845399141311646,
+            0.1578659564256668,
+            0.17839981615543365,
+            0.16081860661506653
+          ],
+          "physical_scores_by_id": [
+            0.1695902684487352,
+            0.19967523495109518,
+            0.22726505174763553,
+            0.21223176653215964,
+            0.1684539850611922,
+            0.15786595517545537,
+            0.17839980841527267,
+            0.16081860430656095
+          ],
+          "full_physical_rank_matches": true,
+          "max_relative_score_error_on_native_groups": 5.333894608034819e-08,
+          "edits": [
+            {
+              "norm_preserve": false,
+              "changed": [
+                2,
+                3
+              ],
+              "same_physical_set": true,
+              "off_target_energy_fraction": 0.0,
+              "relative_error_vs_reference_update": 8.103463365514463e-07
+            },
+            {
+              "norm_preserve": true,
+              "changed": [
+                2,
+                3
+              ],
+              "same_physical_set": true,
+              "off_target_energy_fraction": 0.0,
+              "relative_error_vs_reference_update": 2.728868033661275e-06
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": 20,
+      "mixer": "Qwen3_5GatedDeltaNet",
+      "writer": "Linear",
+      "name": "out_proj",
+      "shape": [
+        1024,
+        2048
+      ],
+      "config_heads": 8,
+      "physical_heads": 16,
+      "tests": [
+        {
+          "seed": 17,
+          "native_top": [
+            4,
+            6
+          ],
+          "reference_top": [
+            11,
+            9,
+            6,
+            15
+          ],
+          "native_ranked_heads": 8,
+          "native_scores_by_id": [
+            0.15192434191703796,
+            0.1693592071533203,
+            0.14584273099899292,
+            0.17466484010219574,
+            0.19019867479801178,
+            0.16973930597305298,
+            0.18132908642292023,
+            0.16898958384990692
+          ],
+          "physical_scores_by_id": [
+            0.10004671381247467,
+            0.11433136071881742,
+            0.12272509352455149,
+            0.11670944078543824,
+            0.08705736027574285,
+            0.11700904961749109,
+            0.1382419153683044,
+            0.10675661855218424,
+            0.12808399586978267,
+            0.14060591368060407,
+            0.0912427460659715,
+            0.14312998995874557,
+            0.12911318657766496,
+            0.12731859563092573,
+            0.0992688133520584,
+            0.13675958655625992
+          ],
+          "full_physical_rank_matches": false,
+          "max_relative_score_error_on_native_groups": 5.416046422693138e-08,
+          "edits": [
+            {
+              "norm_preserve": false,
+              "changed": [
+                8,
+                9,
+                12,
+                13
+              ],
+              "same_physical_set": false,
+              "off_target_energy_fraction": 0.7137093358065472,
+              "relative_error_vs_reference_update": 1.1739107097420105
+            },
+            {
+              "norm_preserve": true,
+              "changed": [
+                8,
+                9,
+                12,
+                13
+              ],
+              "same_physical_set": false,
+              "off_target_energy_fraction": 0.7137069444913053,
+              "relative_error_vs_reference_update": 1.1739094087495507
+            }
+          ]
+        },
+        {
+          "seed": 43,
+          "native_top": [
+            0,
+            4
+          ],
+          "reference_top": [
+            11,
+            6,
+            5,
+            9
+          ],
+          "native_ranked_heads": 8,
+          "native_scores_by_id": [
+            0.16807037591934204,
+            0.1490754783153534,
+            0.16111986339092255,
+            0.16522572934627533,
+            0.1670505851507187,
+            0.16700878739356995,
+            0.16648854315280914,
+            0.14188717305660248
+          ],
+          "physical_scores_by_id": [
+            0.11036610768859102,
+            0.12675556671783023,
+            0.10308415239591621,
+            0.10769009409912145,
+            0.08638531787478293,
+            0.13600437370576027,
+            0.1385266716839066,
+            0.09005499879325364,
+            0.10339460560268653,
+            0.1312076765023213,
+            0.09012153621531685,
+            0.1406059932039237,
+            0.11338945091598773,
+            0.12190679526858725,
+            0.09453792081388515,
+            0.1058043174168325
+          ],
+          "full_physical_rank_matches": false,
+          "max_relative_score_error_on_native_groups": 4.566312649425623e-08,
+          "edits": [
+            {
+              "norm_preserve": false,
+              "changed": [
+                0,
+                1,
+                8,
+                9
+              ],
+              "same_physical_set": false,
+              "off_target_energy_fraction": 0.6934218005695288,
+              "relative_error_vs_reference_update": 1.1361805245162107
+            },
+            {
+              "norm_preserve": true,
+              "changed": [
+                0,
+                1,
+                8,
+                9
+              ],
+              "same_physical_set": false,
+              "off_target_energy_fraction": 0.6934304794189702,
+              "relative_error_vs_reference_update": 1.1361802063221897
+            }
+          ]
+        },
+        {
+          "seed": 101,
+          "native_top": [
+            4,
+            6
+          ],
+          "reference_top": [
+            5,
+            6,
+            9,
+            2
+          ],
+          "native_ranked_heads": 8,
+          "native_scores_by_id": [
+            0.16568519175052643,
+            0.16933371126651764,
+            0.1627233475446701,
+            0.16676513850688934,
+            0.18424847722053528,
+            0.15885856747627258,
+            0.17070962488651276,
+            0.15671661496162415
+          ],
+          "physical_scores_by_id": [
+            0.11544667470837815,
+            0.11884296027220115,
+            0.13116286336414906,
+            0.10709906050056062,
+            0.08845737839026875,
+            0.13658030204485117,
+            0.1326193410405142,
+            0.10110747766623547,
+            0.12875503798842455,
+            0.1317939346853387,
+            0.1028460228664185,
+            0.12107328625971908,
+            0.12486438519544027,
+            0.11640731854262205,
+            0.10691550949089401,
+            0.11458261160885357
+          ],
+          "full_physical_rank_matches": false,
+          "max_relative_score_error_on_native_groups": 6.316533886335286e-08,
+          "edits": [
+            {
+              "norm_preserve": false,
+              "changed": [
+                8,
+                9,
+                12,
+                13
+              ],
+              "same_physical_set": false,
+              "off_target_energy_fraction": 0.7246815685797126,
+              "relative_error_vs_reference_update": 1.1833581677287601
+            },
+            {
+              "norm_preserve": true,
+              "changed": [
+                8,
+                9,
+                12,
+                13
+              ],
+              "same_physical_set": false,
+              "off_target_energy_fraction": 0.724672635272285,
+              "relative_error_vs_reference_update": 1.1833585950332028
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": 23,
+      "mixer": "Qwen3_5Attention",
+      "writer": "Linear",
+      "name": "o_proj",
+      "shape": [
+        1024,
+        2048
+      ],
+      "config_heads": 8,
+      "physical_heads": 8,
+      "tests": [
+        {
+          "seed": 17,
+          "native_top": [
+            4,
+            7
+          ],
+          "reference_top": [
+            4,
+            7
+          ],
+          "native_ranked_heads": 8,
+          "native_scores_by_id": [
+            0.2508228123188019,
+            0.22615012526512146,
+            0.16487018764019012,
+            0.2195921093225479,
+            0.256559818983078,
+            0.23284290730953217,
+            0.15365563333034515,
+            0.25193822383880615
+          ],
+          "physical_scores_by_id": [
+            0.250822808306251,
+            0.22615012675574753,
+            0.164870183458271,
+            0.2195920983241899,
+            0.25655984078955396,
+            0.2328429069996329,
+            0.15365562655573967,
+            0.25193821856461573
+          ],
+          "full_physical_rank_matches": true,
+          "max_relative_score_error_on_native_groups": 8.499567154071042e-08,
+          "edits": [
+            {
+              "norm_preserve": false,
+              "changed": [
+                4,
+                7
+              ],
+              "same_physical_set": true,
+              "off_target_energy_fraction": 0.0,
+              "relative_error_vs_reference_update": 7.928082502011527e-07
+            },
+            {
+              "norm_preserve": true,
+              "changed": [
+                4,
+                7
+              ],
+              "same_physical_set": true,
+              "off_target_energy_fraction": 0.0,
+              "relative_error_vs_reference_update": 2.176182388485305e-06
+            }
+          ]
+        },
+        {
+          "seed": 43,
+          "native_top": [
+            0,
+            7
+          ],
+          "reference_top": [
+            0,
+            7
+          ],
+          "native_ranked_heads": 8,
+          "native_scores_by_id": [
+            0.25390419363975525,
+            0.2219236195087433,
+            0.16460736095905304,
+            0.20873087644577026,
+            0.22854262590408325,
+            0.22094331681728363,
+            0.17377540469169617,
+            0.23197494447231293
+          ],
+          "physical_scores_by_id": [
+            0.253904199354271,
+            0.2219236263538259,
+            0.16460735670533852,
+            0.2087308699386594,
+            0.22854262281555374,
+            0.22094330658808964,
+            0.17377541130676308,
+            0.23197494746303554
+          ],
+          "full_physical_rank_matches": true,
+          "max_relative_score_error_on_native_groups": 4.028761248481013e-08,
+          "edits": [
+            {
+              "norm_preserve": false,
+              "changed": [
+                0,
+                7
+              ],
+              "same_physical_set": true,
+              "off_target_energy_fraction": 0.0,
+              "relative_error_vs_reference_update": 8.437327359558849e-07
+            },
+            {
+              "norm_preserve": true,
+              "changed": [
+                0,
+                7
+              ],
+              "same_physical_set": true,
+              "off_target_energy_fraction": 0.0,
+              "relative_error_vs_reference_update": 2.8902069818518544e-06
+            }
+          ]
+        },
+        {
+          "seed": 101,
+          "native_top": [
+            7,
+            1
+          ],
+          "reference_top": [
+            7,
+            1
+          ],
+          "native_ranked_heads": 8,
+          "native_scores_by_id": [
+            0.2516160309314728,
+            0.2533574402332306,
+            0.15518896281719208,
+            0.22657476365566254,
+            0.25067630410194397,
+            0.21872732043266296,
+            0.1850656121969223,
+            0.278460830450058
+          ],
+          "physical_scores_by_id": [
+            0.2516160232171911,
+            0.2533574370311386,
+            0.15518896134323987,
+            0.22657475144219122,
+            0.2506763117073543,
+            0.2187273112693019,
+            0.18506561212130854,
+            0.27846083940370825
+          ],
+          "full_physical_rank_matches": true,
+          "max_relative_score_error_on_native_groups": 4.386064246516123e-08,
+          "edits": [
+            {
+              "norm_preserve": false,
+              "changed": [
+                1,
+                7
+              ],
+              "same_physical_set": true,
+              "off_target_energy_fraction": 0.0,
+              "relative_error_vs_reference_update": 7.382250040612995e-07
+            },
+            {
+              "norm_preserve": true,
+              "changed": [
+                1,
+                7
+              ],
+              "same_physical_set": true,
+              "off_target_energy_fraction": 0.0,
+              "relative_error_vs_reference_update": 1.7424298112016748e-06
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "runtime": {
+    "torch": "2.13.0a0+9186a08b2c.nv26.07",
+    "transformers": "5.17.0",
+    "cuda": "13.3"
+  }
+}

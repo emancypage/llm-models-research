@@ -1,0 +1,38 @@
+{
+  "scoring": "mean conditional answer-token log probability",
+  "n": 64,
+  "arms": {
+    "pristine": {
+      "arm": "pristine",
+      "n": 64,
+      "correct": 40,
+      "accuracy": 0.625,
+      "first_candidate_optimized_logit_check": "passed",
+      "elapsed_seconds": 60.128362603951246
+    },
+    "pinned_native": {
+      "arm": "pinned_native",
+      "n": 64,
+      "correct": 42,
+      "accuracy": 0.65625,
+      "first_candidate_optimized_logit_check": "passed",
+      "elapsed_seconds": 35.6352917769691
+    },
+    "pinned_zero_rows_preserved": {
+      "arm": "pinned_zero_rows_preserved",
+      "n": 64,
+      "correct": 42,
+      "accuracy": 0.65625,
+      "first_candidate_optimized_logit_check": "passed",
+      "elapsed_seconds": 34.418812150950544
+    }
+  },
+  "paired_corrected_minus_native": {
+    "gains": 0,
+    "losses": 0,
+    "accuracy_pp": 0.0
+  },
+  "protocol_sha256": "67ba123766d0adbe2c129cb11b0c5b6a4fad9923482f49a5ce117d7cc0b7ea6f",
+  "script_sha256": "f6b5c20adbce3b5b30208f975e3e92e4fceaffc2ffbc7102a9dbf60d5df393a4",
+  "primary_arm_parameter_hash_match": true
+}

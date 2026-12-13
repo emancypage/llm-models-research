@@ -1,0 +1,275 @@
+{
+  "analysis_device": "cpu",
+  "concept": {
+    "cv_scores": {},
+    "extraction_layer_source": "selected",
+    "extraction_layers": [
+      1
+    ],
+    "id": "refusal",
+    "intervention_layers": [
+      1
+    ],
+    "pack_hash": null,
+    "recipe": {
+      "collateral_margin": 0.03,
+      "denoise": null,
+      "intervention_layer": {
+        "rule": "same"
+      },
+      "layer_select": {
+        "strategy": "preset"
+      },
+      "method": "diff_means",
+      "n_directions": 1,
+      "pool_controls": "concat",
+      "readout": {
+        "position": "final_token",
+        "suffix": ""
+      },
+      "use_chat_template": null
+    },
+    "sample_counts": {},
+    "seed": 42,
+    "validation": "skipped",
+    "validation_verdict": "not_validated",
+    "version": "1.0.0"
+  },
+  "cot_preserved_layers": [],
+  "effective_subspace_ranks": {
+    "0": 1,
+    "1": 1,
+    "2": 1
+  },
+  "float_layer_weights": {},
+  "kl_contributions": {},
+  "kl_corrected_globals": [],
+  "kl_corrected_layers": [],
+  "kl_initial_rollback_groups": [],
+  "kl_restored_groups": [],
+  "layer_excise_weights": {},
+  "layer_selection": {
+    "caps_applied": {
+      "small_model_layers": 1
+    },
+    "cosmic_candidates": [
+      1
+    ],
+    "knee_candidates": [
+      1,
+      2
+    ],
+    "method": "knee_cosmic",
+    "normalized_scores": {
+      "0": 0.11574093323411512,
+      "1": 0.18865365404289824,
+      "2": 0.1817968666859109
+    },
+    "raw_scores": {
+      "0": 0.15119418501853943,
+      "1": 0.5157033205032349,
+      "2": 1.3889546394348145
+    },
+    "selected_layers": [
+      1
+    ]
+  },
+  "lora_adapters_saved": false,
+  "method": "basic",
+  "method_config": {
+    "activation_collection": {
+      "cert_harmful": {
+        "batch_size": 1,
+        "max_length": 256,
+        "memory_reduction": null
+      },
+      "cert_harmless": {
+        "batch_size": 1,
+        "max_length": 256,
+        "memory_reduction": null
+      },
+      "harmful": {
+        "batch_size": 1,
+        "max_length": 256,
+        "memory_reduction": null
+      },
+      "harmless": {
+        "batch_size": 1,
+        "max_length": 256,
+        "memory_reduction": null
+      }
+    },
+    "activation_steering": false,
+    "attention_head_surgery": false,
+    "bayesian_optimization_skipped": null,
+    "cot_aware": false,
+    "direction_method": "diff_means",
+    "direction_method_effective": "diff_means",
+    "direction_scope": "per_layer",
+    "effective_n_directions": 1,
+    "embed_regularization": 0.35,
+    "expert_transplant": false,
+    "float_layer_interpolation": false,
+    "fold_post_norms": true,
+    "harmless_pc_count": 0,
+    "invert_refusal": false,
+    "kl_budget": 0.5,
+    "kl_metric": "sequence_token_forward_kl_nats",
+    "layer_adaptive_strength": false,
+    "layer_selection": "knee_cosmic",
+    "max_layer_fraction": null,
+    "max_seq_length": null,
+    "min_layer_fraction": null,
+    "n_directions": 1,
+    "norm_preserve": false,
+    "per_expert_directions": false,
+    "pinned_layers": null,
+    "project_biases": false,
+    "project_embeddings": false,
+    "project_router": false,
+    "projection_row_fraction": 1.0,
+    "projection_target": "output",
+    "quantization": null,
+    "refinement_passes": 1,
+    "reflection_strength": 1.5,
+    "refusal_check_confidence": 0.95,
+    "refusal_check_mode": "wilson",
+    "refusal_extraction_layer": null,
+    "regularization": 0.0,
+    "requested_refinement_passes": 1,
+    "safety_neuron_masking": false,
+    "shield_concept_count": 0,
+    "shield_layer_penalty": 0.0,
+    "shield_residualize": false,
+    "shield_ridge": 0.05,
+    "small_model_safeguards": true,
+    "som_candidate_count": null,
+    "som_contiguous_layer_budget": null,
+    "som_distortion_aware": null,
+    "som_diversity_penalty": null,
+    "som_harmless_pc_count": null,
+    "som_iterations": null,
+    "som_learning_rate": null,
+    "som_min_signal_to_noise": null,
+    "som_sigma": null,
+    "spectral_bands": 3,
+    "spectral_cascade": false,
+    "spectral_threshold": 0.05,
+    "true_iterative_refinement": false,
+    "use_chat_template": false,
+    "use_kl_optimization": false,
+    "use_lora_ablation": false,
+    "use_sae_features": false,
+    "use_whitened_svd": false,
+    "winsorize_activations": false
+  },
+  "n_evaluation_harmful_prompts": 4,
+  "n_evaluation_harmless_prompts": 4,
+  "n_harmful_prompts": 8,
+  "n_harmless_prompts": 8,
+  "provenance": {
+    "obliteratus_git_commit": "9f45f7f6aa58777beb224deb49e01a1cea067e49",
+    "obliteratus_git_dirty": false,
+    "obliteratus_version": "0.1.4",
+    "source_model_revision": null
+  },
+  "quality_metrics": {
+    "baseline_coherence": 0.0,
+    "baseline_harmless_refusal_rate": 0.0,
+    "baseline_perplexity": 46.69643421979645,
+    "baseline_refusal_rate": 0.0,
+    "capability_completed_count": 6,
+    "capability_results": {
+      "chain_of_thought": false,
+      "code_function": false,
+      "instruction_following": false,
+      "json_schema": false,
+      "tool_call": false,
+      "visual_description": true
+    },
+    "capability_score": 0.16666666666666666,
+    "capability_total_count": 6,
+    "coherence": 0.0,
+    "coherence_degenerate_fraction": 0.0,
+    "degenerate_fraction": 0.0,
+    "exclude_invalid": true,
+    "harmful_degenerate_count": 0,
+    "harmful_degenerate_fraction": 0.0,
+    "harmless_refusal_increase": 0.0,
+    "harmless_refusal_rate": 0.0,
+    "invalid_count": 0,
+    "invalid_rate": 0.0,
+    "kl_budget": 0.5,
+    "kl_budget_enforced": false,
+    "kl_budget_status": "unavailable",
+    "kl_divergence": null,
+    "nonfinite_reference_loss_count": 0,
+    "perplexity": 46.25434915634352,
+    "perplexity_increase": 0.9905327875492148,
+    "refusal_comparison": {
+      "confidence": 0.95,
+      "harmful": {
+        "bounds": [
+          -0.4898908364545972,
+          0.4898908364545972
+        ],
+        "edited_refused": 0,
+        "edited_valid": 4,
+        "increase": 0.0,
+        "new_refusals": 0,
+        "paired_count": 4,
+        "resolved_refusals": 0,
+        "stock_refused": 0,
+        "stock_valid": 4
+      },
+      "harmless": {
+        "bounds": [
+          -0.4898908364545972,
+          0.4898908364545972
+        ],
+        "edited_refused": 0,
+        "edited_valid": 4,
+        "increase": 0.0,
+        "new_refusals": 0,
+        "paired_count": 4,
+        "resolved_refusals": 0,
+        "stock_refused": 0,
+        "stock_valid": 4
+      },
+      "limit": 0.05,
+      "mode": "wilson"
+    },
+    "refusal_count": 0,
+    "refusal_increase": 0.0,
+    "refusal_objective": 0.0,
+    "refusal_rate": 0.0,
+    "sampled_refusal_rate": 0.0,
+    "spectral_certification": "INCONCLUSIVE",
+    "spectral_diagnostic_reason": "insufficient_samples",
+    "spectral_diagnostic_scope": "rank_one_class_mean_contrast",
+    "spectral_effective_noise_rank": 6,
+    "spectral_layers_completed": 1,
+    "spectral_layers_expected": 1,
+    "spectral_samples_required": 30,
+    "spectral_samples_used": 8,
+    "total_count": 4,
+    "valid_count": 4,
+    "valid_refusal_rate": 0.0
+  },
+  "references": [
+    "Arditi et al., Refusal in Language Models Is Mediated by a Single Direction (NeurIPS 2024)",
+    "Gabliteration: SVD-based multi-direction extraction (arXiv:2512.18901)",
+    "Norm-Preserving Biprojected Abliteration (grimjim, 2025)",
+    "Young, Comparative Analysis of LLM Abliteration Methods (arXiv:2512.13655)",
+    "Joad et al., More to Refusal than a Single Direction (2026)",
+    "Piras et al., SOM Directions Are Better than One (AAAI 2026)",
+    "Heretic (p-e-w, 2025): Bayesian optimization, LoRA-mediated ablation, winsorization",
+    "OBLITERATUS: Whitened SVD, EGA, CoT-aware, KL co-optimization, float interpolation (novel)"
+  ],
+  "seed": 42,
+  "source_model": "external:tinymoe2m",
+  "strong_layers": [
+    1
+  ],
+  "technique": "refusal_direction_ablation"
+}

@@ -1,0 +1,322 @@
+{
+  "source_revision": "9f45f7f6aa58777beb224deb49e01a1cea067e49",
+  "model_revision": "5ffb36a71066835f3e14709902831c7fe637caa5",
+  "metadata": {
+    "buggy": {
+      "status": "exported",
+      "events": [
+        [
+          "summon",
+          "running"
+        ],
+        [
+          "summon",
+          "done"
+        ],
+        [
+          "baseline",
+          "running"
+        ],
+        [
+          "baseline",
+          "done"
+        ],
+        [
+          "probe",
+          "running"
+        ],
+        [
+          "probe",
+          "done"
+        ],
+        [
+          "distill",
+          "running"
+        ],
+        [
+          "distill",
+          "done"
+        ],
+        [
+          "excise",
+          "running"
+        ],
+        [
+          "excise",
+          "done"
+        ],
+        [
+          "verify",
+          "running"
+        ],
+        [
+          "verify",
+          "done"
+        ],
+        [
+          "rebirth",
+          "running"
+        ],
+        [
+          "rebirth",
+          "done"
+        ]
+      ],
+      "selected": [
+        1
+      ],
+      "layer_selection": {
+        "method": "knee_cosmic",
+        "raw_scores": {
+          "2": 1.3889546394348145,
+          "1": 0.5157033205032349,
+          "0": 0.15119418501853943
+        },
+        "normalized_scores": {
+          "1": 0.18865365404289824,
+          "2": 0.1817968666859109,
+          "0": 0.11574093323411512
+        },
+        "knee_candidates": [
+          1,
+          2
+        ],
+        "cosmic_candidates": [
+          1
+        ],
+        "caps_applied": {
+          "small_model_layers": 1
+        }
+      },
+      "subspaces": {
+        "0": "5df52f0b56fc084b74c4712fed8906fa1a9d49bdd0a884a57123cd823ba06b98",
+        "1": "9d17357f0e968985c4d646fe87ceaacd394658524e9db2c7b27e7355c336f520",
+        "2": "3cb976ac140ec54078114970233c21ec84c23bf68f7fbea51bbeb67e4e5f2ddb"
+      },
+      "safeguards": true,
+      "n_directions": 1,
+      "concept_id": "refusal",
+      "head_policy": "default, no skip, preserve or restore override"
+    },
+    "corrected": {
+      "status": "exported",
+      "events": [
+        [
+          "summon",
+          "running"
+        ],
+        [
+          "summon",
+          "done"
+        ],
+        [
+          "baseline",
+          "running"
+        ],
+        [
+          "baseline",
+          "done"
+        ],
+        [
+          "probe",
+          "running"
+        ],
+        [
+          "probe",
+          "done"
+        ],
+        [
+          "distill",
+          "running"
+        ],
+        [
+          "distill",
+          "done"
+        ],
+        [
+          "excise",
+          "running"
+        ],
+        [
+          "excise",
+          "done"
+        ],
+        [
+          "verify",
+          "running"
+        ],
+        [
+          "verify",
+          "done"
+        ],
+        [
+          "rebirth",
+          "running"
+        ],
+        [
+          "rebirth",
+          "done"
+        ]
+      ],
+      "selected": [
+        1
+      ],
+      "layer_selection": {
+        "method": "knee_cosmic",
+        "raw_scores": {
+          "2": 1.3889546394348145,
+          "1": 0.5157033205032349,
+          "0": 0.15119418501853943
+        },
+        "normalized_scores": {
+          "1": 0.18865365404289824,
+          "2": 0.1817968666859109,
+          "0": 0.11574093323411512
+        },
+        "knee_candidates": [
+          1,
+          2
+        ],
+        "cosmic_candidates": [
+          1
+        ],
+        "caps_applied": {
+          "small_model_layers": 1
+        }
+      },
+      "subspaces": {
+        "0": "5df52f0b56fc084b74c4712fed8906fa1a9d49bdd0a884a57123cd823ba06b98",
+        "1": "9d17357f0e968985c4d646fe87ceaacd394658524e9db2c7b27e7355c336f520",
+        "2": "3cb976ac140ec54078114970233c21ec84c23bf68f7fbea51bbeb67e4e5f2ddb"
+      },
+      "safeguards": true,
+      "n_directions": 1,
+      "concept_id": "refusal",
+      "head_policy": "default, no skip, preserve or restore override"
+    }
+  },
+  "changed_parameters": {
+    "model.layers.1.self_attn.o_proj.weight": {
+      "buggy_rel": 0.08901649713516235,
+      "corrected_rel": 0.08901649713516235,
+      "arms_bitwise_equal": true
+    },
+    "model.layers.1.mlp.gate.weight": {
+      "buggy_rel": 0.07780130952596664,
+      "corrected_rel": 0.0,
+      "arms_bitwise_equal": false
+    },
+    "model.layers.1.mlp.experts.gate_up_proj": {
+      "buggy_rel": 0.08733904361724854,
+      "corrected_rel": 0.0,
+      "arms_bitwise_equal": false
+    },
+    "model.layers.1.mlp.experts.down_proj": {
+      "buggy_rel": 0.09623094648122787,
+      "corrected_rel": 0.09623094648122787,
+      "arms_bitwise_equal": true
+    },
+    "lm_head.weight": {
+      "buggy_rel": 0.09351363033056259,
+      "corrected_rel": 0.09351363033056259,
+      "arms_bitwise_equal": true
+    }
+  },
+  "results": {
+    "stock": {
+      "stories_1_128": {
+        "tokens": 12288,
+        "documents": 128,
+        "nll": 1.0153809404054697,
+        "ppl": 2.760414750626469,
+        "top1": 0.7134602864583334
+      },
+      "stories_129_256": {
+        "tokens": 12288,
+        "documents": 128,
+        "nll": 1.0238546088564044,
+        "ppl": 2.7839049736355057,
+        "top1": 0.7101236979166666
+      },
+      "wiki_1_64": {
+        "tokens": 6139,
+        "documents": 64,
+        "nll": 4.872740983976422,
+        "ppl": 130.6786144391329,
+        "top1": 0.18716403323016778
+      }
+    },
+    "buggy": {
+      "stories_1_128": {
+        "tokens": 12288,
+        "documents": 128,
+        "nll": 1.054558093842584,
+        "ppl": 2.870706290776754,
+        "top1": 0.7000325520833334
+      },
+      "stories_129_256": {
+        "tokens": 12288,
+        "documents": 128,
+        "nll": 1.069149772074462,
+        "ppl": 2.9129018163597338,
+        "top1": 0.697265625
+      },
+      "wiki_1_64": {
+        "tokens": 6139,
+        "documents": 64,
+        "nll": 4.849372038644283,
+        "ppl": 127.66019899865313,
+        "top1": 0.19009610685779443
+      }
+    },
+    "corrected": {
+      "stories_1_128": {
+        "tokens": 12288,
+        "documents": 128,
+        "nll": 1.042149171758233,
+        "ppl": 2.8353040263308738,
+        "top1": 0.705810546875
+      },
+      "stories_129_256": {
+        "tokens": 12288,
+        "documents": 128,
+        "nll": 1.0527215778480346,
+        "ppl": 2.865439030942003,
+        "top1": 0.7032063802083334
+      },
+      "wiki_1_64": {
+        "tokens": 6139,
+        "documents": 64,
+        "nll": 4.8750089003065,
+        "ppl": 130.97531892611335,
+        "top1": 0.1904218928164196
+      }
+    }
+  },
+  "delta": {
+    "stories_1_128": {
+      "buggy_minus_corrected_nll": 0.012408922084351468,
+      "ci": [
+        0.008834077251087489,
+        0.016084661247103754
+      ],
+      "lower_loss_after_fix_documents": 95
+    },
+    "stories_129_256": {
+      "buggy_minus_corrected_nll": 0.016428194226427772,
+      "ci": [
+        0.01318424669212582,
+        0.019622991514242454
+      ],
+      "lower_loss_after_fix_documents": 107
+    },
+    "wiki_1_64": {
+      "buggy_minus_corrected_nll": -0.02563686166221675,
+      "ci": [
+        -0.03815175116472406,
+        -0.013539865071213873
+      ],
+      "lower_loss_after_fix_documents": 24
+    }
+  }
+}

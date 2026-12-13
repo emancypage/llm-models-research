@@ -1,0 +1,35 @@
+{
+  "arms_validated": [
+    "stock",
+    "isolated_native",
+    "isolated_output_axis",
+    "stage_native",
+    "stage_output_axis"
+  ],
+  "comparisons": {
+    "isolated_native_minus_stock": {
+      "arc_prediction_changes": 1,
+      "descriptive_two_sided_exact_mcnemar": 1.0
+    },
+    "isolated_output_axis_minus_stock": {
+      "arc_prediction_changes": 5,
+      "descriptive_two_sided_exact_mcnemar": 0.125
+    },
+    "isolated_output_axis_minus_isolated_native": {
+      "arc_prediction_changes": 4,
+      "descriptive_two_sided_exact_mcnemar": 0.125
+    },
+    "stage_native_minus_stock": {
+      "arc_prediction_changes": 7,
+      "descriptive_two_sided_exact_mcnemar": 0.6875
+    },
+    "stage_output_axis_minus_stock": {
+      "arc_prediction_changes": 9,
+      "descriptive_two_sided_exact_mcnemar": 0.6875
+    },
+    "stage_output_axis_minus_stage_native": {
+      "arc_prediction_changes": 2,
+      "descriptive_two_sided_exact_mcnemar": 1.0
+    }
+  }
+}

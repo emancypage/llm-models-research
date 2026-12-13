@@ -1,0 +1,1991 @@
+{
+  "protocol_sha256": "4d805c2fd1969837de634ca2a4eed414f6e5f987939017d4608f9ef2c513f810",
+  "dataset_sha256": "4160597d618ae851c7eb04e281574f3f654776216ac6b6641588d64527b47177",
+  "frozen_at_utc": "2026-11-28T20:10:27Z",
+  "items": [
+    {
+      "source_index": 0,
+      "id": "Mercury_417466",
+      "answer_key": "A",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "a996457770d57626faf2321d7dfc48183162f3dd7ee55908fa42333fd741ec1f",
+          "omitted_input_ids_count": 31,
+          "prefix_count": 19
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "d1cb2e0941a619a9a577dd50fd03a812baed9481cb78f7c83d08bffe44e2d7ca",
+          "omitted_input_ids_count": 30,
+          "prefix_count": 19
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "fad0926498015d9ec2ef0fee4f535587e6d5d3f06469b781b5bb8646b321e9d3",
+          "omitted_input_ids_count": 28,
+          "prefix_count": 19
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "524b38e2736d8299e15332a8127312e9d79b0ec48056469f0c4fd5bda5b44c67",
+          "omitted_input_ids_count": 27,
+          "prefix_count": 19
+        }
+      ]
+    },
+    {
+      "source_index": 1,
+      "id": "Mercury_7081673",
+      "answer_key": "B",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "bee23432c3bd3b4e05c1d993c2786f8dd57140715f8a4d498256ae5f39400dbc",
+          "omitted_input_ids_count": 24,
+          "prefix_count": 22
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "801ea947d5863a0803a914e8bfb6ec70c9325225c048fd28122f8c0a550d7571",
+          "omitted_input_ids_count": 24,
+          "prefix_count": 22
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "abe0a1b400e3fadcd5696d16122caaa154d84c4d4f6a53f767337cb463d69ce2",
+          "omitted_input_ids_count": 24,
+          "prefix_count": 22
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "0e8ab4d18b5c76b6431ed8dd977e6efcae2c7aceefcaf2086c03be9f6de86c7c",
+          "omitted_input_ids_count": 25,
+          "prefix_count": 22
+        }
+      ]
+    },
+    {
+      "source_index": 2,
+      "id": "Mercury_7239733",
+      "answer_key": "D",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "09b5a8fcc0f47b5e42be916f2852c2d9898ed28a72374922b8b52d54c5e46aa4",
+          "omitted_input_ids_count": 32,
+          "prefix_count": 30
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "802c30c80d6c239b19939425537359acb2e2761d8753764ec9006e9dc21d32b2",
+          "omitted_input_ids_count": 32,
+          "prefix_count": 30
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "96a995589fa1085c4f0fed6b48a28a5557b9720d431c20ea3042504177475e6b",
+          "omitted_input_ids_count": 32,
+          "prefix_count": 30
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "aa790792baf600402c053b1e0e272ddb241800a31ec0f73dbd2088c39f75ea19",
+          "omitted_input_ids_count": 32,
+          "prefix_count": 30
+        }
+      ]
+    },
+    {
+      "source_index": 3,
+      "id": "NYSEDREGENTS_2015_4_8",
+      "answer_key": "D",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "2b043f9dd004da3ed7a4f6577920abe70e6a04044288699c8ec93189343d6778",
+          "omitted_input_ids_count": 17,
+          "prefix_count": 16
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "d2da26eb68f2f0a63828d3c414e043050d5dda53d2d70dde74265e7b42e2b344",
+          "omitted_input_ids_count": 17,
+          "prefix_count": 16
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "9c2cb0513e5984e6266465e377323842ed09649a44693ec4a2767b33ab5a0053",
+          "omitted_input_ids_count": 17,
+          "prefix_count": 16
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "310e5453f328852ff0c176be6eb9111a610bcd196465ffc08dd90774f12238a4",
+          "omitted_input_ids_count": 17,
+          "prefix_count": 16
+        }
+      ]
+    },
+    {
+      "source_index": 4,
+      "id": "Mercury_7037258",
+      "answer_key": "B",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "dcdbbcfb66893c46b8cd350fb2a22d9bf2ea977a0587f682b58b220a0696887f",
+          "omitted_input_ids_count": 21,
+          "prefix_count": 14
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "64fa52c6d10a2cec92fd007acf12d8e53caddfdf04a4ceadef17129ab272e32f",
+          "omitted_input_ids_count": 23,
+          "prefix_count": 14
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "460345326efce215a969cc9abaef21b09e5d39f1ece1ad8488af17d72bafc889",
+          "omitted_input_ids_count": 22,
+          "prefix_count": 14
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "baf35862a41b8aaccc990f68ad4f3b2bd05a58c733ab763fa69a324ad152c6eb",
+          "omitted_input_ids_count": 24,
+          "prefix_count": 14
+        }
+      ]
+    },
+    {
+      "source_index": 5,
+      "id": "CSZ20679",
+      "answer_key": "C",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "c032b693ecf3ac4a87d93077e196f221213d081328872613af97d622c9f76a4c",
+          "omitted_input_ids_count": 28,
+          "prefix_count": 26
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "bc144bd1fdb37911e5b3531660be006becf18533cac47c8c3111d90871bfcba8",
+          "omitted_input_ids_count": 28,
+          "prefix_count": 26
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "4c3356376702928b729fd40a9613e2351dd7bc4d4dd8e48e961cfeef7d4fbbe9",
+          "omitted_input_ids_count": 30,
+          "prefix_count": 26
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "90b10e73fba7d04924df83209b69f855c0d420a1125294ab0f56569ef7a853c7",
+          "omitted_input_ids_count": 29,
+          "prefix_count": 26
+        }
+      ]
+    },
+    {
+      "source_index": 6,
+      "id": "Mercury_182158",
+      "answer_key": "A",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "a118e8c5e4666bc62766456e0f77b7b01a09d95a83da248031d2bed1c49b8e67",
+          "omitted_input_ids_count": 32,
+          "prefix_count": 30
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "0d3058beb150b0a4135f1ee45d85d6e4343599e3c92454c6873f6c3761b6739d",
+          "omitted_input_ids_count": 34,
+          "prefix_count": 30
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "aff52ce4ac32d86a46584cf99a3781d86b8b06aae0ecd4252a0f8cd81fe86691",
+          "omitted_input_ids_count": 35,
+          "prefix_count": 30
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "efb370ad78b8a4c24d63341d655a2393b3891510186b39ac7fb7921e056fcd43",
+          "omitted_input_ids_count": 35,
+          "prefix_count": 30
+        }
+      ]
+    },
+    {
+      "source_index": 7,
+      "id": "Mercury_7216668",
+      "answer_key": "C",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "eb1df5d1d2afeb5d4f19b1b44df6dc95dc4dfe2686ae297355e1ff235ecd9cd9",
+          "omitted_input_ids_count": 32,
+          "prefix_count": 31
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "1a2837af2fa6ceebf286a513bad17fbb49d9aca09bc3f353f5b8e8c744419753",
+          "omitted_input_ids_count": 32,
+          "prefix_count": 31
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "359a0c6981616156b9febe24e312d20e1f32b7143a16ef5eb10dfe4dd8746246",
+          "omitted_input_ids_count": 32,
+          "prefix_count": 31
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "f6d48072e604478514355ba8d256598aa1e08f3bbfe1fa4f30c252345f0de48c",
+          "omitted_input_ids_count": 32,
+          "prefix_count": 31
+        }
+      ]
+    },
+    {
+      "source_index": 8,
+      "id": "MCAS_2001_5_19",
+      "answer_key": "C",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "b87d99db754dfe684be0d66decbdc8518c5528c6840cdd2dd3b9909d1e3004ae",
+          "omitted_input_ids_count": 12,
+          "prefix_count": 10
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "604a162a31288c3d3029246ebdc90fe23ca5c62016475e99c68c05dc83966204",
+          "omitted_input_ids_count": 12,
+          "prefix_count": 10
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "44dc6adbfcfa5f1830d147f9bbf6b3cd8243e89fd53e82c27e09ee6b348f6aad",
+          "omitted_input_ids_count": 12,
+          "prefix_count": 10
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "1c14141712efd5b767da93ae63df1affd26657c34826e8869a9790a04f18a918",
+          "omitted_input_ids_count": 12,
+          "prefix_count": 10
+        }
+      ]
+    },
+    {
+      "source_index": 9,
+      "id": "Mercury_SC_413631",
+      "answer_key": "A",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "db22fdc999c274aafca698101a49da373bce9051ee3f13d98281ff1abfbe29a7",
+          "omitted_input_ids_count": 31,
+          "prefix_count": 19
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "8856d7c21dacec4dce5222ec777452b0f97e0e160f304260f13aaf537839256f",
+          "omitted_input_ids_count": 31,
+          "prefix_count": 19
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "3100e0292e995073273b274d44ed47c99d1639678b661ebe24c1fa4f6f5b6b79",
+          "omitted_input_ids_count": 31,
+          "prefix_count": 19
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "da514addab25aef8f80123fea7a49a588547c90976366077a8a4a4d7776fc582",
+          "omitted_input_ids_count": 31,
+          "prefix_count": 19
+        }
+      ]
+    },
+    {
+      "source_index": 10,
+      "id": "MCAS_2005_5_10",
+      "answer_key": "B",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "79377e1a043a3cda30120bd4a26f41f5c62c956f3614f22051d522dc134459f4",
+          "omitted_input_ids_count": 40,
+          "prefix_count": 36
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "7c3f226bc9b45afbfd67f10bd21f52c774e85fc4d2af008b8d0716ede559e9ef",
+          "omitted_input_ids_count": 41,
+          "prefix_count": 36
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "a6d1651b1a52b2a9d8a2c2036e1c1b70eb0790e2ed1dfa98f5e3203047acbd30",
+          "omitted_input_ids_count": 40,
+          "prefix_count": 36
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "7cab849286f59a8ebb4034740fe60275af40a7daf7a15d44e323e23f38277fbc",
+          "omitted_input_ids_count": 41,
+          "prefix_count": 36
+        }
+      ]
+    },
+    {
+      "source_index": 11,
+      "id": "Mercury_7166145",
+      "answer_key": "B",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "c58acfacc40d737104b5a22b4931d2fabeffad74b749b50bd0962247e604b525",
+          "omitted_input_ids_count": 40,
+          "prefix_count": 29
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "be798a119ec9bd93b4b5d4999740fcba223d7d413cb2e27f57c95b0579986879",
+          "omitted_input_ids_count": 39,
+          "prefix_count": 29
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "52340945d27911662bf53d9e6e2af82cfd95eb695c2d558801914220fe80435c",
+          "omitted_input_ids_count": 41,
+          "prefix_count": 29
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "d2124a104334f888c95b792f41fb93d4f729758df8a10091c7f81c76c79d14c9",
+          "omitted_input_ids_count": 42,
+          "prefix_count": 29
+        }
+      ]
+    },
+    {
+      "source_index": 12,
+      "id": "MSA_2013_5_6",
+      "answer_key": "B",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "83b2f9613cdf8fbf7b2b2bad9e792457658025b6e70087d4d2f0d90fcc39f8a1",
+          "omitted_input_ids_count": 39,
+          "prefix_count": 38
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "512f37c1daa0dd1db1acb73155ec6ede95e2a24c0cd988f1f2b9d3ab9acafdbb",
+          "omitted_input_ids_count": 39,
+          "prefix_count": 38
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "f5b5087434f4c5981dbd81571d748d61237d8d15204d458b34d169abb9ad3a43",
+          "omitted_input_ids_count": 39,
+          "prefix_count": 38
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "d846167cbbdbc4a19d1db22eb713290a691347bcefc49bdd287490c2e164b22f",
+          "omitted_input_ids_count": 39,
+          "prefix_count": 38
+        }
+      ]
+    },
+    {
+      "source_index": 13,
+      "id": "Mercury_SC_405199",
+      "answer_key": "B",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "6a23debc694147a6558a3b3545304e43dda4521cbf80cf0f8a287ce79e0e7425",
+          "omitted_input_ids_count": 17,
+          "prefix_count": 15
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "5539145cb7750713359a07d5bb560f60b862b564974d31db3d4d451aee199b8d",
+          "omitted_input_ids_count": 17,
+          "prefix_count": 15
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "53f0b421710d18f4bfd4a9956fa32f232f8f309333d8a8832ba486fabc4374b5",
+          "omitted_input_ids_count": 16,
+          "prefix_count": 15
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "9e8112245867623c837d817404b36b4926658720d725326ed69e25fd97fa296c",
+          "omitted_input_ids_count": 16,
+          "prefix_count": 15
+        }
+      ]
+    },
+    {
+      "source_index": 14,
+      "id": "NYSEDREGENTS_2015_8_28",
+      "answer_key": "2",
+      "choices": [
+        {
+          "label": "1",
+          "omitted_input_ids_sha256": "247ef9febd89d0a7c069b178c5d64074e074598bdddc27bd45e193c90de7e21c",
+          "omitted_input_ids_count": 15,
+          "prefix_count": 14
+        },
+        {
+          "label": "2",
+          "omitted_input_ids_sha256": "beefffb650d61a0447857db434609055d15549ede113b25448db484a7e1a4189",
+          "omitted_input_ids_count": 15,
+          "prefix_count": 14
+        },
+        {
+          "label": "3",
+          "omitted_input_ids_sha256": "37d73f1f560ca7cc9e8121eac320aad96cf6fcbac14166264621aaa9851f7d6f",
+          "omitted_input_ids_count": 15,
+          "prefix_count": 14
+        },
+        {
+          "label": "4",
+          "omitted_input_ids_sha256": "0b5483838bdbfaa76339b0a844e326609a3c3280ea26d01c4cbe5dcb9b2c6b36",
+          "omitted_input_ids_count": 15,
+          "prefix_count": 14
+        }
+      ]
+    },
+    {
+      "source_index": 15,
+      "id": "Mercury_SC_401777",
+      "answer_key": "B",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "5458e55237fe6239e526f3cea43d38be8c035bceaf132081624e74737c7675b1",
+          "omitted_input_ids_count": 18,
+          "prefix_count": 17
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "b3adfc80c815625f364b325b5f359f041479afeb2f6a7fe22cad517d7a61d424",
+          "omitted_input_ids_count": 18,
+          "prefix_count": 17
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "d81ed1fa69a2bd3db060c6bd7c7f5b5f4b98c6894b0ebd121148d177fe20b0ba",
+          "omitted_input_ids_count": 18,
+          "prefix_count": 17
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "5500a6c3f14910fd2184d47696274635316ef57dd97451c27940228e380d6b54",
+          "omitted_input_ids_count": 18,
+          "prefix_count": 17
+        }
+      ]
+    },
+    {
+      "source_index": 16,
+      "id": "Mercury_7198188",
+      "answer_key": "B",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "abfacb6303548ff9aa43721ac35f3f35cac73015504abe32e197bd1aecbe9c2d",
+          "omitted_input_ids_count": 57,
+          "prefix_count": 50
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "426b5303cc66bcdd63995b2cca0c953fc115b0b84a5bdcaa5e64f05fdb30c1ad",
+          "omitted_input_ids_count": 59,
+          "prefix_count": 50
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "8159343470b87dd5817849b6a29bef3ecbce15b5b8b372d5adf3201d1daadb3e",
+          "omitted_input_ids_count": 59,
+          "prefix_count": 50
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "7ee9bb126f765959799de8f0d790afb14ce5be1a6a179d6f474347763defe2d1",
+          "omitted_input_ids_count": 59,
+          "prefix_count": 50
+        }
+      ]
+    },
+    {
+      "source_index": 17,
+      "id": "MCAS_1998_4_11",
+      "answer_key": "D",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "f1fbe2b544b11701ce8a397fd12dfdebd133dc60888ecc01b51ebd5e0f245e5c",
+          "omitted_input_ids_count": 57,
+          "prefix_count": 47
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "9b3e24cb343d50586e90f59df4104c2c5d68430389bc7be3fda333926bcd1c41",
+          "omitted_input_ids_count": 51,
+          "prefix_count": 47
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "82e2ad5e2aadd3133f854e93cff2678f2db3791e8a4cb53bb075480ac1f562bd",
+          "omitted_input_ids_count": 59,
+          "prefix_count": 47
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "8cb124422b669d93c3452d39fa06759a1cd9411cf5586e44f018a9a555fe0130",
+          "omitted_input_ids_count": 51,
+          "prefix_count": 47
+        }
+      ]
+    },
+    {
+      "source_index": 18,
+      "id": "Mercury_SC_LBS10784",
+      "answer_key": "B",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "a02abbfa08a18dba34ad7c19870d3446509b5e9f57d062be9d1c6a658ef56943",
+          "omitted_input_ids_count": 26,
+          "prefix_count": 24
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "e7eba05bf2ff65fbd2723db80490f2d767fd72122018307c07b638676225bbca",
+          "omitted_input_ids_count": 25,
+          "prefix_count": 24
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "646d04f35b40b58395ba8773d339c151c8e6470a64db3975a768c4cbcbcbd519",
+          "omitted_input_ids_count": 26,
+          "prefix_count": 24
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "9b62533c0da9efa93c3da37ccf1a0913a7fc1a3cb722112aa13a1347c495c35e",
+          "omitted_input_ids_count": 27,
+          "prefix_count": 24
+        }
+      ]
+    },
+    {
+      "source_index": 19,
+      "id": "Mercury_7033548",
+      "answer_key": "D",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "be0a7c0b34f3078de74323908a756e5573c2c0fe1ccf7c942f9dd6604a194902",
+          "omitted_input_ids_count": 22,
+          "prefix_count": 20
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "cea54550c5a54113c3344fd96364bed8f9de45580f0e25ef5f21f476789579ad",
+          "omitted_input_ids_count": 23,
+          "prefix_count": 20
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "8bf879d55b3cbca6053bb8c105d046bae63b887f97eebb4640cb8a08f1d6cd64",
+          "omitted_input_ids_count": 22,
+          "prefix_count": 20
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "46692592885a071d7d6ab2647968d1e6af996942f1595a04a0228426c7925f48",
+          "omitted_input_ids_count": 24,
+          "prefix_count": 20
+        }
+      ]
+    },
+    {
+      "source_index": 20,
+      "id": "Mercury_7146195",
+      "answer_key": "D",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "a5ff727e012321424c296b35b64f513eed6f33eeb5eb6edd4b2bcf76011581f9",
+          "omitted_input_ids_count": 40,
+          "prefix_count": 37
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "717d9dc597d2d57ae61006e4ed03402126e8db85a3ac40dbc24d5080172b039f",
+          "omitted_input_ids_count": 40,
+          "prefix_count": 37
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "701e1ee2a5a6a216ac6c1fcd71f85537b4f0519a6679f1a011baec659535b672",
+          "omitted_input_ids_count": 40,
+          "prefix_count": 37
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "9ad41bb39a2a0ef30c260d9fcdcf95b942470da83af62db59606e5e7a482dd6a",
+          "omitted_input_ids_count": 40,
+          "prefix_count": 37
+        }
+      ]
+    },
+    {
+      "source_index": 21,
+      "id": "NCEOGA_2013_8_36",
+      "answer_key": "D",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "8a1f36623a6f9a0f9f45844e53a509342f82708b62658a667334647a2b91a6cb",
+          "omitted_input_ids_count": 21,
+          "prefix_count": 20
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "fdbdbbec2b3939cd66a6f85778e15090393b241552a8f79206f7e42e84078634",
+          "omitted_input_ids_count": 21,
+          "prefix_count": 20
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "6843bbd0dc176dcbddb53ee7b6de2f7feea048eca2193364e0412cced774ea9c",
+          "omitted_input_ids_count": 21,
+          "prefix_count": 20
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "daa01ea08d65396ce571dd77871886e524f9b03fbafaa8359fd82ed31dc5bfdf",
+          "omitted_input_ids_count": 21,
+          "prefix_count": 20
+        }
+      ]
+    },
+    {
+      "source_index": 22,
+      "id": "Mercury_SC_415412",
+      "answer_key": "D",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "a749ba9093a3a3dab747b3420fbaeaae2b5bc47594a1606c06fd99f0cac20791",
+          "omitted_input_ids_count": 23,
+          "prefix_count": 12
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "c67ab293dad99f3d19758059573d81adc3f4ee1c49043b83602a1cab6910c360",
+          "omitted_input_ids_count": 29,
+          "prefix_count": 12
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "3d3ffc84ef22a72d52ee61509aed0c753870a59ab966242141e33ac16e76e3c0",
+          "omitted_input_ids_count": 24,
+          "prefix_count": 12
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "70c1f9e47da46057f0711773e77eba89c4f0f763dc2ddddd9609d7fe506fc31d",
+          "omitted_input_ids_count": 25,
+          "prefix_count": 12
+        }
+      ]
+    },
+    {
+      "source_index": 23,
+      "id": "Mercury_7126840",
+      "answer_key": "C",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "a75ed94f8e2cc299e8e8f171bc97c7c06ef94ea7b6ed9a1557c32d3d9e33fa0c",
+          "omitted_input_ids_count": 35,
+          "prefix_count": 34
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "c9016a8ad04ee46cb9913f71f5d4cfd21c4e1aeacbf5688de78c7563521c4e47",
+          "omitted_input_ids_count": 36,
+          "prefix_count": 34
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "13c0e7156efd827717620faf19fde4fa72392db5b4336898dc51a5739e06ddd2",
+          "omitted_input_ids_count": 36,
+          "prefix_count": 34
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "0548d6a70521254a750144b54fe31ae89a2ddb922edbcddb63b7ca5316180f0e",
+          "omitted_input_ids_count": 36,
+          "prefix_count": 34
+        }
+      ]
+    },
+    {
+      "source_index": 24,
+      "id": "Mercury_SC_408362",
+      "answer_key": "B",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "3430bb386e9848551306e92976ed4a1911abfdf567aa5b3ee3ac89cc78d6a1c2",
+          "omitted_input_ids_count": 30,
+          "prefix_count": 29
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "608a5b1c4579b35cbac2bd3d5e7a3c8b6fe5f1fd87f0489be07e8c3b4c5f09f0",
+          "omitted_input_ids_count": 30,
+          "prefix_count": 29
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "785cae9573f096d1444b3aa99524f74b3a2774d53b8390dfadf03260a4c9fc90",
+          "omitted_input_ids_count": 31,
+          "prefix_count": 29
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "65fba8fa1c0ca69018828449da85ebac5a613cbc219b990edc876279a2c0cb65",
+          "omitted_input_ids_count": 31,
+          "prefix_count": 29
+        }
+      ]
+    },
+    {
+      "source_index": 25,
+      "id": "MDSA_2008_8_35",
+      "answer_key": "C",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "a24a18c7227cfae9587f428892b90dec7492bc8775fe5ef71541388bcc56d288",
+          "omitted_input_ids_count": 33,
+          "prefix_count": 24
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "27c0b5b84fc34aedd9e5dfc0fc998627a40c8b0960c94c118cc5bdc73b7b3e01",
+          "omitted_input_ids_count": 33,
+          "prefix_count": 24
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "bf4d150c967fd59796afa53bf01d13c518a7f0e4025a4c02a2b5f0f4fdd85269",
+          "omitted_input_ids_count": 33,
+          "prefix_count": 24
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "459f6747f6f33d7e77bab2820f9a02f3b8052d3a3a57bc08945849669fce79dd",
+          "omitted_input_ids_count": 34,
+          "prefix_count": 24
+        }
+      ]
+    },
+    {
+      "source_index": 26,
+      "id": "NYSEDREGENTS_2015_8_21",
+      "answer_key": "2",
+      "choices": [
+        {
+          "label": "1",
+          "omitted_input_ids_sha256": "9f8413c8efb49f0c403869314233d8c3d445b05fd846c101b09d77d2077376a5",
+          "omitted_input_ids_count": 25,
+          "prefix_count": 23
+        },
+        {
+          "label": "2",
+          "omitted_input_ids_sha256": "d510f803981e747bf20124de7cfe99a42f2ef967993c769885a6899fccbea676",
+          "omitted_input_ids_count": 25,
+          "prefix_count": 23
+        },
+        {
+          "label": "3",
+          "omitted_input_ids_sha256": "860b320987575bbe96a693f85466371dbb16024a2aa3dfa965038d6bb210f810",
+          "omitted_input_ids_count": 26,
+          "prefix_count": 23
+        },
+        {
+          "label": "4",
+          "omitted_input_ids_sha256": "73a3dfcf5b9806ba869bab7f67f616c26efdfa97e27c9e5c6e3b08751edff5e6",
+          "omitted_input_ids_count": 25,
+          "prefix_count": 23
+        }
+      ]
+    },
+    {
+      "source_index": 27,
+      "id": "VASoL_2008_5_12",
+      "answer_key": "B",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "c14ae1b835aee21449b55266c01eb3be8715764d9d9fefcc45a7e0e7df089e0d",
+          "omitted_input_ids_count": 27,
+          "prefix_count": 26
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "dc2cb39c9406630d057f7add3c38de4e25c2af18fe25ec5e64c9395d35b443c0",
+          "omitted_input_ids_count": 27,
+          "prefix_count": 26
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "705c8544e821e559908e96866ff041ba4956827af975a67c636daae635124889",
+          "omitted_input_ids_count": 27,
+          "prefix_count": 26
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "142a536dfed7608d2184f6eeffc83abf4df50f8f0cda79f4cceb2174c12bfedc",
+          "omitted_input_ids_count": 27,
+          "prefix_count": 26
+        }
+      ]
+    },
+    {
+      "source_index": 28,
+      "id": "Mercury_SC_LBS10680",
+      "answer_key": "A",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "3604800b832cd7e0b40b614b74022246728ca3053399bf1b3b04358d731d68b9",
+          "omitted_input_ids_count": 25,
+          "prefix_count": 15
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "fee65a8524b48e9757f3ba2bb994589e36217407d8830ab6ed15e59e03bbeb5f",
+          "omitted_input_ids_count": 24,
+          "prefix_count": 15
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "0ffd44c44a54a52f670c396cb67b7281012c2aa6fee15c3165378e9bb4075ef8",
+          "omitted_input_ids_count": 21,
+          "prefix_count": 15
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "51d1ae85253edbf6835e8cc7b1b3dc83e268efb70a50371228288f70c3069831",
+          "omitted_input_ids_count": 22,
+          "prefix_count": 15
+        }
+      ]
+    },
+    {
+      "source_index": 29,
+      "id": "MCAS_2003_5_3",
+      "answer_key": "B",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "5367ecb650de96da2802d437818e80a9a804a6289312c5c1fcb92cb669cf9358",
+          "omitted_input_ids_count": 10,
+          "prefix_count": 9
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "97d1a141c4a57f6cca566a6f7d8657be959cbcdd6eae9aa5c79321131ed90db3",
+          "omitted_input_ids_count": 10,
+          "prefix_count": 9
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "dcca2a1f6c588900a42d0fc2534bafee40a36fafdb6ed6619fdc264cb0eef81b",
+          "omitted_input_ids_count": 12,
+          "prefix_count": 9
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "01899fa05040d04435de5ab58ec289e936c5b710d2c6e4c6ab50af7ccabd25e2",
+          "omitted_input_ids_count": 10,
+          "prefix_count": 9
+        }
+      ]
+    },
+    {
+      "source_index": 30,
+      "id": "VASoL_2010_5_18",
+      "answer_key": "A",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "1f32065a5265a834af26fd3066718d256315687366c88f0ef1b3f10f609a972a",
+          "omitted_input_ids_count": 17,
+          "prefix_count": 14
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "f1c7c4205260fcbf9354649f1bb917b8ed3ed806585efca8d54c041e89f13efa",
+          "omitted_input_ids_count": 16,
+          "prefix_count": 14
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "2a0520bb8ad22d1f555bc86b3c96bbd90709211b71d65eb5d0b9c93094f9ca95",
+          "omitted_input_ids_count": 16,
+          "prefix_count": 14
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "7db2a8f0d2b87dbb35ae643ac2a4b870ca4416d775b6e388086f41f772dd320b",
+          "omitted_input_ids_count": 16,
+          "prefix_count": 14
+        }
+      ]
+    },
+    {
+      "source_index": 31,
+      "id": "Mercury_7074900",
+      "answer_key": "C",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "77f2b59f37ed5c859266f5e1f2a90bb084020cb887a476863b7a7b1fe7104f6d",
+          "omitted_input_ids_count": 22,
+          "prefix_count": 18
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "c36dcb3c12d27e58ddd7795355240d1a22434a888fb12543bce1d96a91dcdebc",
+          "omitted_input_ids_count": 21,
+          "prefix_count": 18
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "40e17f6ff9ac4de175b254e17c61714ee7658d08ae663475275057e32161a065",
+          "omitted_input_ids_count": 22,
+          "prefix_count": 18
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "0cc704c103d74cd55a925a090861f9514433b5ccef8f59507505d5c7470ebb5b",
+          "omitted_input_ids_count": 23,
+          "prefix_count": 18
+        }
+      ]
+    },
+    {
+      "source_index": 32,
+      "id": "Mercury_SC_408762",
+      "answer_key": "A",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "3b3a7f16a5d84bed97e02254ce890dec0435c0218f3148fb3dce7a8359961e49",
+          "omitted_input_ids_count": 37,
+          "prefix_count": 35
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "0cc016ff10ae934503e069637c6598d996e1f270dc289516f4c989e2e992c35b",
+          "omitted_input_ids_count": 36,
+          "prefix_count": 35
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "4cd2de90ea6215460ece72ed82814efcf4c53d5f02705faa4044258432259fa0",
+          "omitted_input_ids_count": 36,
+          "prefix_count": 35
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "6475d700061ff55ab086ca6d95cc99b3878452682901c29bda7727a3fe0d2c17",
+          "omitted_input_ids_count": 36,
+          "prefix_count": 35
+        }
+      ]
+    },
+    {
+      "source_index": 33,
+      "id": "ACTAAP_2015_5_8",
+      "answer_key": "A",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "7004416724d15400f6dff35d454c9613c274b67dfd647dff7f287109c8355de4",
+          "omitted_input_ids_count": 58,
+          "prefix_count": 44
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "c79095dba4bcffade087ea55c1454e4e8ed863fc3286589e1619c549a55cf0f3",
+          "omitted_input_ids_count": 58,
+          "prefix_count": 44
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "089e92802107a2886dfe76b2351f3ac1ccda2771d0e11faf411d6268303a3fea",
+          "omitted_input_ids_count": 57,
+          "prefix_count": 44
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "3c062a2d5ebe44b5959ed760bfdf45192846e697e7e606d315aaa9ed12a422c4",
+          "omitted_input_ids_count": 61,
+          "prefix_count": 44
+        }
+      ]
+    },
+    {
+      "source_index": 34,
+      "id": "Mercury_7263008",
+      "answer_key": "C",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "8c88671a9a42688b24ef1c108024cc2b6fc596d6940871038b28d6c9b46d6cd3",
+          "omitted_input_ids_count": 36,
+          "prefix_count": 26
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "c209e46969eb14090d07b311ab8d7d77b6e9275fa23acbbe48da21b4d26421b8",
+          "omitted_input_ids_count": 35,
+          "prefix_count": 26
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "33d090774a3e8629ad8a7b39617509189d515f8f68ea820746c2bcb0ae128b65",
+          "omitted_input_ids_count": 35,
+          "prefix_count": 26
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "d62de8286ecc06447a79ad21a78f75a47cbcf1053bcac2651b01c5bdc10fd0f2",
+          "omitted_input_ids_count": 34,
+          "prefix_count": 26
+        }
+      ]
+    },
+    {
+      "source_index": 35,
+      "id": "MCAS_2000_4_29",
+      "answer_key": "A",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "3aa8ac79472b5929b5ac1d59f12b4c1e60c1bb05de53e6ea617d68ee9696b7a3",
+          "omitted_input_ids_count": 28,
+          "prefix_count": 26
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "d17ef736e0fa4ca08457bcce314ed4a39805b1e6b13d3542b20a68d530908fcf",
+          "omitted_input_ids_count": 28,
+          "prefix_count": 26
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "8b9d8fe0e7123f839a7e925433bb36410194d23012754c9b701a5194d466ac14",
+          "omitted_input_ids_count": 29,
+          "prefix_count": 26
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "5912b5ddda7bb96a632d99d5e5c1c08c484e665d4ae97df29ab426d0511dcb00",
+          "omitted_input_ids_count": 28,
+          "prefix_count": 26
+        }
+      ]
+    },
+    {
+      "source_index": 36,
+      "id": "CSZ_2008_5_CSZ10233",
+      "answer_key": "D",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "6c849c5eab765f483cd0007c2024299f62ec65d09dd02232d0708ad4d29a8722",
+          "omitted_input_ids_count": 35,
+          "prefix_count": 27
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "5436767b64e451256853f1fa84c1a7bf70075196851f7927d4dc7707c22d3cf5",
+          "omitted_input_ids_count": 35,
+          "prefix_count": 27
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "eb413d6170894503bf35a221806fc8a7fe0a9d3714c865bfd36941e7b14b17b2",
+          "omitted_input_ids_count": 38,
+          "prefix_count": 27
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "291a0d78ae233afb2b61da4dda3b2ccbec4673eaaec10b2b83aecc109f412048",
+          "omitted_input_ids_count": 35,
+          "prefix_count": 27
+        }
+      ]
+    },
+    {
+      "source_index": 37,
+      "id": "Mercury_7128660",
+      "answer_key": "C",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "de3a7af8607badf6eb37096a49fa7fd4859d990127d01701df3f4473c4668f11",
+          "omitted_input_ids_count": 41,
+          "prefix_count": 34
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "f2f413e649508d8f228057fa5655b89bb0ac90133d1d5d58df4e378aeca7f8b9",
+          "omitted_input_ids_count": 42,
+          "prefix_count": 34
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "76487c876a709f656323c4df75fa866bc0570ade84998b776310450cbc84009b",
+          "omitted_input_ids_count": 43,
+          "prefix_count": 34
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "abd7bda0916a02eaa452652e4a563a23836bbe788dd12bb9cd96cd5f1cf5d87a",
+          "omitted_input_ids_count": 42,
+          "prefix_count": 34
+        }
+      ]
+    },
+    {
+      "source_index": 38,
+      "id": "Mercury_7100520",
+      "answer_key": "C",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "6a37175df74d78c33c5f96f76c9774281c2b9e3e714dc6997561fefb5ad4a581",
+          "omitted_input_ids_count": 20,
+          "prefix_count": 14
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "2394eab9d73b72965ba9c001484425a66c4a5f0d54ae023102d1d4063f72aade",
+          "omitted_input_ids_count": 20,
+          "prefix_count": 14
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "89ea51db6afdefaf4930227894417e47fcd92f08fc1b5937bd1f3e02d6f9f465",
+          "omitted_input_ids_count": 20,
+          "prefix_count": 14
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "8da8c3f7f45ff3d01faaabaf27309f213317142e967ea52954430e5b83229257",
+          "omitted_input_ids_count": 22,
+          "prefix_count": 14
+        }
+      ]
+    },
+    {
+      "source_index": 39,
+      "id": "Mercury_7017728",
+      "answer_key": "B",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "429f4c4452930a0c763c6354a378d00f35825fd70b7bda2426029cbaadbae6c0",
+          "omitted_input_ids_count": 24,
+          "prefix_count": 15
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "e96fe11c66f2e5ba03303d9eacec367fec32d7694682cec667167e9e16c7b246",
+          "omitted_input_ids_count": 24,
+          "prefix_count": 15
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "97658a517f75e68c63bde2ebbf28ee5afa824cb06fc8e0b0c13345832ae1fe24",
+          "omitted_input_ids_count": 23,
+          "prefix_count": 15
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "c43c84799294d2dc2a9f9f2351e7ee695e48266dcee4309d100405ac9db1607f",
+          "omitted_input_ids_count": 22,
+          "prefix_count": 15
+        }
+      ]
+    },
+    {
+      "source_index": 40,
+      "id": "Mercury_7032865",
+      "answer_key": "A",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "ebcb49931c80c794e56f026df790b38ee63aad7a50124a8c8d1d4a08a865436e",
+          "omitted_input_ids_count": 21,
+          "prefix_count": 18
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "5ab642f079b081e7772584870dcd5b21d8d521ccdcb5cd67e29ec10db267f54b",
+          "omitted_input_ids_count": 20,
+          "prefix_count": 18
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "0940e0548437f053a500e1d9344fd14ee2b869699b5ed62ae0c8d2c2b779e5e8",
+          "omitted_input_ids_count": 20,
+          "prefix_count": 18
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "a3de62bf80d21b054d25aa304dfc9e952e3c0dee573f4905d45f914866921532",
+          "omitted_input_ids_count": 21,
+          "prefix_count": 18
+        }
+      ]
+    },
+    {
+      "source_index": 41,
+      "id": "Mercury_405057",
+      "answer_key": "B",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "d35a428f14b50995bcf6495904bc09e668f178a2dcdac6c12b1070c39f3f897b",
+          "omitted_input_ids_count": 34,
+          "prefix_count": 33
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "743354ba5d7e7a18bf6817becbdd087e3dfddc773529228da7cd366a8d69fb0f",
+          "omitted_input_ids_count": 34,
+          "prefix_count": 33
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "0d576b2a60b82243bc3cfb8e81e31658577d14c2f3612e19c4f0918386cc0a62",
+          "omitted_input_ids_count": 34,
+          "prefix_count": 33
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "359310bf8a9c719f8b6347356d8b8c8e01eb2c621ec0df81e200e3ff5dcaeb22",
+          "omitted_input_ids_count": 34,
+          "prefix_count": 33
+        }
+      ]
+    },
+    {
+      "source_index": 42,
+      "id": "Mercury_7057593",
+      "answer_key": "A",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "ebea01d61f988a4f2eae86338328f42974a41cf6edeac1290f8f17d1b9976145",
+          "omitted_input_ids_count": 32,
+          "prefix_count": 31
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "e9fc16c3863e8dd74d74b50537a6ad54e25accb26fdf1f896702f5e810294c53",
+          "omitted_input_ids_count": 32,
+          "prefix_count": 31
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "bc0b8f280b2e9fe2bef94dd404cd209c572e7dc0cfeb3ee8821acebea1f9b107",
+          "omitted_input_ids_count": 32,
+          "prefix_count": 31
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "77c78fa7ba2fa24e5b43813162ddb0338bd175111aa4e930c3757bebe0019b92",
+          "omitted_input_ids_count": 32,
+          "prefix_count": 31
+        }
+      ]
+    },
+    {
+      "source_index": 43,
+      "id": "Mercury_SC_405231",
+      "answer_key": "C",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "3d071fb3a093dad06143445533f688ccfde987d20af9f23795cc4f509dda19fa",
+          "omitted_input_ids_count": 34,
+          "prefix_count": 28
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "dce5b8119613f61321227e3ee6afa566823b73848ca3559afe20c891f89310ef",
+          "omitted_input_ids_count": 36,
+          "prefix_count": 28
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "9ad9df09a6f9313cbac9a418c77730d2d5549b84021b0b8f50d6f4ca2b865761",
+          "omitted_input_ids_count": 35,
+          "prefix_count": 28
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "5e84cb084681c3c6cd0ee4962cbc9bbcb1e624419b665ec3698396eb353c6206",
+          "omitted_input_ids_count": 36,
+          "prefix_count": 28
+        }
+      ]
+    },
+    {
+      "source_index": 44,
+      "id": "VASoL_2007_5_38",
+      "answer_key": "A",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "fc3d4ceb55b3ff49bdcce411612ab9aae41998cfdc9f9c29afdb5bfd6a6a79c4",
+          "omitted_input_ids_count": 35,
+          "prefix_count": 24
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "435972b535583ea1cd7351a6b8236b688949f437759ae03c62d83fe4038e3a4f",
+          "omitted_input_ids_count": 29,
+          "prefix_count": 24
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "430619dd8da5178342cb06ddea896ff383a6028e67ed401c58ddf02ffbc17cc4",
+          "omitted_input_ids_count": 32,
+          "prefix_count": 24
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "2b7c11464c857a6bebdb53e1881417e4d3b6151e540dc4c4718af057dc98779c",
+          "omitted_input_ids_count": 31,
+          "prefix_count": 24
+        }
+      ]
+    },
+    {
+      "source_index": 45,
+      "id": "Mercury_SC_410895",
+      "answer_key": "D",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "9521408693f08cdadb3e890abecf7dc7caad102bb495dd6b766359f0abdd6b64",
+          "omitted_input_ids_count": 34,
+          "prefix_count": 28
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "b2eeb0a85798408faeb5947c79fb75222824539eec054bd71d16095b5287430c",
+          "omitted_input_ids_count": 34,
+          "prefix_count": 28
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "78d561c3a000f76428722dc1c4d7d7a810ddcae13a295fc182f4fd47195e67ad",
+          "omitted_input_ids_count": 35,
+          "prefix_count": 28
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "e798cf003f5be548b9bead88d7251acf798cbdf84d7190a4a6e06e9ad7172e96",
+          "omitted_input_ids_count": 36,
+          "prefix_count": 28
+        }
+      ]
+    },
+    {
+      "source_index": 46,
+      "id": "Mercury_7015978",
+      "answer_key": "D",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "c021829c2e1a082201c376632f3d65a80d752ec8983f6fe6979441846dd75564",
+          "omitted_input_ids_count": 40,
+          "prefix_count": 33
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "768c38a2f915d59fe82b13afc2467ec8262c203df26d26064c67e56f4b3ed996",
+          "omitted_input_ids_count": 39,
+          "prefix_count": 33
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "cd6761f6c98e89e3272b3e53f4a6d16ce1d6174217a6fc09dd305399cebde8f4",
+          "omitted_input_ids_count": 38,
+          "prefix_count": 33
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "a0d13f6f09c396f7423f7f995f939447c4044a8cbc0e6c9118037dc9ecb0c972",
+          "omitted_input_ids_count": 40,
+          "prefix_count": 33
+        }
+      ]
+    },
+    {
+      "source_index": 47,
+      "id": "ACTAAP_2010_5_5",
+      "answer_key": "C",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "c49e70bdba72cb414ec401ca0bd8f8a95286f4b2d912c435a8e8d5b0a2780111",
+          "omitted_input_ids_count": 67,
+          "prefix_count": 58
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "d21f226c0ac3c94518b999f9b1796b2a169c1bfebf3dc67800d6802b2d8efa95",
+          "omitted_input_ids_count": 68,
+          "prefix_count": 58
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "87f3ba0c76c810dc2544511c967f265bde01c572f3e17bf780c57a7b5da8c4b9",
+          "omitted_input_ids_count": 67,
+          "prefix_count": 58
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "11f84c17574141ce76e23779721cde2e776f0ed37b672b361b781974866aed0e",
+          "omitted_input_ids_count": 74,
+          "prefix_count": 58
+        }
+      ]
+    },
+    {
+      "source_index": 48,
+      "id": "Mercury_7080955",
+      "answer_key": "D",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "7004ba9c56f15b5863ec56e85563378b7d69c10232b7990eb587478a5975e7f0",
+          "omitted_input_ids_count": 49,
+          "prefix_count": 46
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "cd428dec836d0a72ac3d0c6c867c884dec037a8a417d886daa30ba3cda038747",
+          "omitted_input_ids_count": 48,
+          "prefix_count": 46
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "2135741f00d2f2ae4ed4c1efa0b9b1686b9cf0e31260466a57460ae7e7dc00f9",
+          "omitted_input_ids_count": 47,
+          "prefix_count": 46
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "619d0aec7a69c70ba093895dd416184ac75438b4df7440bcdd4b9a252e4d2342",
+          "omitted_input_ids_count": 49,
+          "prefix_count": 46
+        }
+      ]
+    },
+    {
+      "source_index": 49,
+      "id": "ACTAAP_2009_5_4",
+      "answer_key": "D",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "741419a35aff680daeb545a1bea0cdbc59a8a03d9559cdf889c13f9bc377bf75",
+          "omitted_input_ids_count": 36,
+          "prefix_count": 35
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "e3b53fe18856faa61d0adb2f7be0f23b11020d37870d94bc2d14a509b624f668",
+          "omitted_input_ids_count": 37,
+          "prefix_count": 35
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "d79fb8541b30557ffba6cd1ac1d9a36815df0568ce58d02b132c4a12d86b20f4",
+          "omitted_input_ids_count": 37,
+          "prefix_count": 35
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "ef24cef0611c32dd21e7d58c5b716570cae307285998a0b86ef61df95b42e666",
+          "omitted_input_ids_count": 38,
+          "prefix_count": 35
+        }
+      ]
+    },
+    {
+      "source_index": 50,
+      "id": "Mercury_7017010",
+      "answer_key": "A",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "e7ace5e7a26094222c7331edbafe0794bf46a31398d710dbae8b002938857af0",
+          "omitted_input_ids_count": 26,
+          "prefix_count": 21
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "e4442b919f7ce184db4d464b3aa3c585e4f1020d50207f0cbd2e45039636a114",
+          "omitted_input_ids_count": 25,
+          "prefix_count": 21
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "b3763c37a0c16f270047d530f069a075f782c1fff36b9645f0aaf48986b90c52",
+          "omitted_input_ids_count": 25,
+          "prefix_count": 21
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "21aba3d331f55be358676a1efd7364f08e26ee88420cf99bed19749856dec060",
+          "omitted_input_ids_count": 26,
+          "prefix_count": 21
+        }
+      ]
+    },
+    {
+      "source_index": 51,
+      "id": "Mercury_7146108",
+      "answer_key": "B",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "46d82245b2dde595e561cb78935c0f48832776fead9552c6a1435eb22f2d8d19",
+          "omitted_input_ids_count": 32,
+          "prefix_count": 29
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "a0f37e191e2ace76f2be6a5ceded6d8b6b4b9bd8a8f78ba385d4d3837c3b8610",
+          "omitted_input_ids_count": 38,
+          "prefix_count": 29
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "741dbc77b7c66ee454ab0705fab36fd355467a387d2c390d2fa2c932a5c99164",
+          "omitted_input_ids_count": 35,
+          "prefix_count": 29
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "ba155602e9ba2987c4270a37962dd0b660a76731e0c195e4caef3bbf0b25e751",
+          "omitted_input_ids_count": 39,
+          "prefix_count": 29
+        }
+      ]
+    },
+    {
+      "source_index": 52,
+      "id": "NYSEDREGENTS_2012_4_12",
+      "answer_key": "C",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "c145e630582498ac0edb1f62bc9f10d3f6aaeae468a3a5ec0bf80f7ffb5e09b1",
+          "omitted_input_ids_count": 25,
+          "prefix_count": 24
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "509c3bd1344fbba9c171bdea19d38ae02c1a13a71e378fab15109ce226f2ac50",
+          "omitted_input_ids_count": 25,
+          "prefix_count": 24
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "032f90a29cfe6da68d1e732946fa2f3864756537b65b31d0451b8192e277d51b",
+          "omitted_input_ids_count": 25,
+          "prefix_count": 24
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "e318c50da27d1499591d261d6865f4b78bbdda7fde398644d10dca7b125c4ac2",
+          "omitted_input_ids_count": 25,
+          "prefix_count": 24
+        }
+      ]
+    },
+    {
+      "source_index": 53,
+      "id": "VASoL_2009_5_3",
+      "answer_key": "A",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "4b3f3b6e790d94c33656f50ea63b016b2ef7951592f0cddc2ca2d425283cf034",
+          "omitted_input_ids_count": 34,
+          "prefix_count": 30
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "9dae56fca41385d3297b00de394b48ec75d14a217a4eede1f2a7bc66cc05ddb9",
+          "omitted_input_ids_count": 33,
+          "prefix_count": 30
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "2f7840805f6ea12c3ecc024f7d38a841eb5e6e70f29c8e0ef00442f4228c89f9",
+          "omitted_input_ids_count": 33,
+          "prefix_count": 30
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "7ca68cf799204b5ce5ad7ecd16ef2a7214f6e73f07d83c719dd9d1956ba2523e",
+          "omitted_input_ids_count": 33,
+          "prefix_count": 30
+        }
+      ]
+    },
+    {
+      "source_index": 54,
+      "id": "Mercury_SC_401253",
+      "answer_key": "C",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "30a12db37fee6870caa78de53ea820b643bf3486915be08f484a8680243db329",
+          "omitted_input_ids_count": 35,
+          "prefix_count": 32
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "431ec0ca4c85e2b83e9a46140c5870147ccbe19a70a7e7051d4f47848f65a9cb",
+          "omitted_input_ids_count": 35,
+          "prefix_count": 32
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "54852d8673291b0796d3eb065e2fd0a3dc7f39375baf7e8bff5b139459d48ea4",
+          "omitted_input_ids_count": 35,
+          "prefix_count": 32
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "b07fc732ace0d07ac8c6d3b6501e3e2cf36bf3e5f4e0238f3d7808198a6736f4",
+          "omitted_input_ids_count": 35,
+          "prefix_count": 32
+        }
+      ]
+    },
+    {
+      "source_index": 55,
+      "id": "Mercury_7235953",
+      "answer_key": "B",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "e6997ddb1e79cca4665073eda38162c5db09044d05b0fe2178e1819dc412531d",
+          "omitted_input_ids_count": 77,
+          "prefix_count": 75
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "ffad50a17d96a92e3fb9baab6041593081d7c5f05e2c8f30092baf024495ed24",
+          "omitted_input_ids_count": 77,
+          "prefix_count": 75
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "676b0bb508a52702528e5cd767cb74d4cae4b9040cbd4d06df22693f0f0d9fce",
+          "omitted_input_ids_count": 77,
+          "prefix_count": 75
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "ba60dd06cab28d02e08bc2055a5881202b284cd83da9cb7e41da8690de534f8e",
+          "omitted_input_ids_count": 77,
+          "prefix_count": 75
+        }
+      ]
+    },
+    {
+      "source_index": 56,
+      "id": "Mercury_403974",
+      "answer_key": "D",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "82238fb7bab1d3c0c7412a11c22810636d0c34fddb0ba123a784388169636fcc",
+          "omitted_input_ids_count": 32,
+          "prefix_count": 29
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "f00321d681869dab7244f7d7af78c015ee673e691ad73de84fe1ca1ddb7d3bac",
+          "omitted_input_ids_count": 32,
+          "prefix_count": 29
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "825d3d40d38d4ad0a784e14e325903b3909ae6be4d7606ed94338831e6484cc2",
+          "omitted_input_ids_count": 32,
+          "prefix_count": 29
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "cf4054bae7fc5bf66eec62f763f0176f98f05924537f5f0546adce48e43c6a46",
+          "omitted_input_ids_count": 32,
+          "prefix_count": 29
+        }
+      ]
+    },
+    {
+      "source_index": 57,
+      "id": "Mercury_7241063",
+      "answer_key": "C",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "0623900adf392f1cad8652b6d3d073140ae9e1326d36f6c43bef9891c19920da",
+          "omitted_input_ids_count": 27,
+          "prefix_count": 18
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "8d948a93d662ab860549e1b611e7f73fb5aca787d88702c47fa3b88296b1664e",
+          "omitted_input_ids_count": 28,
+          "prefix_count": 18
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "346a264331a0348159e8deae8cbf016b10fc24675f85da330a3e554f6f04a57a",
+          "omitted_input_ids_count": 25,
+          "prefix_count": 18
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "55b7328deffc092aeba670d3f8085b5dcca3bcc06c6484bcf9a4d50acf2e777f",
+          "omitted_input_ids_count": 26,
+          "prefix_count": 18
+        }
+      ]
+    },
+    {
+      "source_index": 58,
+      "id": "MCAS_2010_8_12015",
+      "answer_key": "B",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "087358e148882da797814a48a1ef1519dd9b3eae18dcf81af55e35eb8a930204",
+          "omitted_input_ids_count": 23,
+          "prefix_count": 22
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "3ef5e9ab30ab4a6d837e273ad3fc39a7672b64b0b05e0843240b944111d14e8b",
+          "omitted_input_ids_count": 23,
+          "prefix_count": 22
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "352eedab18655c7ad8a60f0dae98be47318691e39bebcf553ac049811ffd6b96",
+          "omitted_input_ids_count": 23,
+          "prefix_count": 22
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "417f1058d8364f9676dfdc24cb7720de3ab45d996cb3b6d0edf899ea5dfcd635",
+          "omitted_input_ids_count": 23,
+          "prefix_count": 22
+        }
+      ]
+    },
+    {
+      "source_index": 59,
+      "id": "Mercury_7168350",
+      "answer_key": "A",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "7a664e21964c8f3e342cf9d2b2e7515b8dcaf596253545d33e5285827feb90ff",
+          "omitted_input_ids_count": 25,
+          "prefix_count": 24
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "a41484ca073a8da07f75a9e773b939f19f06516c2e2b0df401dd2f801d22adea",
+          "omitted_input_ids_count": 27,
+          "prefix_count": 24
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "14c6f69ec32e360e0dbb33d845b0cc77e58728c8b492dbfd35863a03efc502d3",
+          "omitted_input_ids_count": 25,
+          "prefix_count": 24
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "b1c159c4547fc157098133eeb438cc3eb453cf3d840514a970a758dfd5ea18b9",
+          "omitted_input_ids_count": 25,
+          "prefix_count": 24
+        }
+      ]
+    },
+    {
+      "source_index": 60,
+      "id": "Mercury_SC_402980",
+      "answer_key": "B",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "4eaa760c947108a83b022fc75ca17741964729291ad5f8f6aef584a53dddcf22",
+          "omitted_input_ids_count": 18,
+          "prefix_count": 14
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "95dd68d12805fd817cc55d46a985f3ac4744885a955cdfb25cd59ea88e56c1d6",
+          "omitted_input_ids_count": 19,
+          "prefix_count": 14
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "a6bb639fa2278b37e2b3e67132fae200d56fc88907327747dc08457782ccda36",
+          "omitted_input_ids_count": 20,
+          "prefix_count": 14
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "dd848f7f86aa8c0cd22b9d1da86f727b00546b604c824280151b9d8be88cb75c",
+          "omitted_input_ids_count": 20,
+          "prefix_count": 14
+        }
+      ]
+    },
+    {
+      "source_index": 61,
+      "id": "Mercury_417126",
+      "answer_key": "D",
+      "choices": [
+        {
+          "label": "A",
+          "omitted_input_ids_sha256": "12dcc4cc9b320add8500140d4053f8a8ea5ad4c540308760b57238cc9e19485a",
+          "omitted_input_ids_count": 56,
+          "prefix_count": 55
+        },
+        {
+          "label": "B",
+          "omitted_input_ids_sha256": "66f60b31cc41b1692fab25bf130a3929cc333513e4f6b0ebae812e34273e62b4",
+          "omitted_input_ids_count": 56,
+          "prefix_count": 55
+        },
+        {
+          "label": "C",
+          "omitted_input_ids_sha256": "a5579392f504c75f92923b1e10d6303305bdc7a539ab48998f583b355c8904d8",
+          "omitted_input_ids_count": 56,
+          "prefix_count": 55
+        },
+        {
+          "label": "D",
+          "omitted_input_ids_sha256": "a1bbf383a80e9573cb00ee48e8689488e931d3ef1a6894b131ba8e48af8c9051",
+          "omitted_input_ids_count": 56,
+          "prefix_count": 55
+        }
+      ]
+    },
+    {
+      "source_index": 62,
+      "id": "NYSEDREGENTS_2010_8_2",
+      "answer_key": "4",
+      "choices": [
+        {
+          "label": "1",
+          "omitted_input_ids_sha256": "5715d85ec1e9fa31bfe4764e46dbdc6db276a6fecc0f780061ee5e97765cdaa6",
+          "omitted_input_ids_count": 39,
+          "prefix_count": 37
+        },
+        {
+          "label": "2",
+          "omitted_input_ids_sha256": "4dbfde295bd29eaed9a14b6445b2c5fcd0ff48d6a0857d9a3749cd896a7df371",
+          "omitted_input_ids_count": 39,
+          "prefix_count": 37
+        },
+        {
+          "label": "3",
+          "omitted_input_ids_sha256": "25fbc3223253fa276de23db9d32af79a1f23ef315ad8d886cf04a60c64aa5aa4",
+          "omitted_input_ids_count": 39,
+          "prefix_count": 37
+        },
+        {
+          "label": "4",
+          "omitted_input_ids_sha256": "93ac8fe4488c6d2c9b71c98ec1f5aed4329925134d13d7162f4a988e728afb8f",
+          "omitted_input_ids_count": 39,
+          "prefix_count": 37
+        }
+      ]
+    },
+    {
+      "source_index": 63,
+      "id": "NYSEDREGENTS_2010_8_13",
+      "answer_key": "2",
+      "choices": [
+        {
+          "label": "1",
+          "omitted_input_ids_sha256": "c3b10373f01216b91e981f3963bbe93e69cd4a033f2a920fccd17c266398def2",
+          "omitted_input_ids_count": 12,
+          "prefix_count": 11
+        },
+        {
+          "label": "2",
+          "omitted_input_ids_sha256": "761625707d3369941679ab1e8cf0d07dc3977110c524d443b4521156d433fcd7",
+          "omitted_input_ids_count": 12,
+          "prefix_count": 11
+        },
+        {
+          "label": "3",
+          "omitted_input_ids_sha256": "24d15c8ef42b62fbee26d2e67b2252a746c2f8abb83aea5f3d0ded8dd8cdab65",
+          "omitted_input_ids_count": 12,
+          "prefix_count": 11
+        },
+        {
+          "label": "4",
+          "omitted_input_ids_sha256": "b172bff1b790aaf2620865b93fca888a6e34ade5db98ca59a87fc6d6cd377695",
+          "omitted_input_ids_count": 12,
+          "prefix_count": 11
+        }
+      ]
+    }
+  ]
+}

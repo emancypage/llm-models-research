@@ -1,0 +1,13 @@
+{
+  "torch": "2.13.0a0+9186a08b2c.nv26.07",
+  "transformers": "5.17.0",
+  "cuda": "13.3",
+  "profile": "fp32_eager_tf32_off",
+  "parameters": 124439808,
+  "unchanged_parameter_tensors": 145,
+  "directions": {
+    "0": "c768455861276a4d7db64d5b74103f85d9c2b99c8e983dea7b3f916099674018",
+    "5": "001849bed7bf1166b3bdbe808bcdebb6cf5a84123da5e2c75041c88a8a2695db",
+    "11": "c60ed099b3581fcfa1c87f04a6584bcb65146901e69c725e82c49360386ae7e0"
+  }
+}

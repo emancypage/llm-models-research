@@ -1,0 +1,1351 @@
+{
+  "frozen_utc": "2026-11-28T20:11:56Z",
+  "protocol_sha256": "67ba123766d0adbe2c129cb11b0c5b6a4fad9923482f49a5ce117d7cc0b7ea6f",
+  "source_sha256": "4160597d618ae851c7eb04e281574f3f654776216ac6b6641588d64527b47177",
+  "items": [
+    {
+      "source_index": 0,
+      "id": "Mercury_417466",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 0,
+      "correct_label": "A",
+      "prefix_tokens": 20,
+      "omitted_sequences_sha256": "3faeb194972becf7b3ef7efda0a249600098921633c35786ae5f29784ec0f408",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        31,
+        31,
+        29,
+        28
+      ]
+    },
+    {
+      "source_index": 1,
+      "id": "Mercury_7081673",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 1,
+      "correct_label": "B",
+      "prefix_tokens": 23,
+      "omitted_sequences_sha256": "25cd1ff67627a583e23307b8344577b2fe47206923c10eb69e56ae670be676b7",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        25,
+        25,
+        25,
+        25
+      ]
+    },
+    {
+      "source_index": 2,
+      "id": "Mercury_7239733",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 3,
+      "correct_label": "D",
+      "prefix_tokens": 30,
+      "omitted_sequences_sha256": "3bea34171916425f27c9abc66ab46cae593ef7e53ccf992c6b7e8c9dc45d034c",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        32,
+        32,
+        32,
+        32
+      ]
+    },
+    {
+      "source_index": 3,
+      "id": "NYSEDREGENTS_2015_4_8",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 3,
+      "correct_label": "D",
+      "prefix_tokens": 18,
+      "omitted_sequences_sha256": "7852ec434a3dc84ba7c52257166e3ea2ba7025e7b31429381f960622d5a3fad9",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        19,
+        19,
+        19,
+        19
+      ]
+    },
+    {
+      "source_index": 4,
+      "id": "Mercury_7037258",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 1,
+      "correct_label": "B",
+      "prefix_tokens": 15,
+      "omitted_sequences_sha256": "12705e608ac744ef6e92f0b9acb14db955f1fd349c0f4da3208db0776a9ca5cf",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        22,
+        24,
+        23,
+        25
+      ]
+    },
+    {
+      "source_index": 5,
+      "id": "CSZ20679",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 2,
+      "correct_label": "C",
+      "prefix_tokens": 27,
+      "omitted_sequences_sha256": "45ac8ce2564b3fcc8fca3f1d34fae70a7fc1f0ee9fee56af5cd31fa686dd6a50",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        29,
+        29,
+        31,
+        30
+      ]
+    },
+    {
+      "source_index": 6,
+      "id": "Mercury_182158",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 0,
+      "correct_label": "A",
+      "prefix_tokens": 31,
+      "omitted_sequences_sha256": "f241eb280b8432a7627fe8a0855764cc7c9783ec0e8968464e164a93559dad48",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        33,
+        35,
+        35,
+        36
+      ]
+    },
+    {
+      "source_index": 7,
+      "id": "Mercury_7216668",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 2,
+      "correct_label": "C",
+      "prefix_tokens": 32,
+      "omitted_sequences_sha256": "5948c08d3b17b70e54e80d9b4cf89f00c259c5f9f67d7ef01d11b41c3af28590",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        33,
+        33,
+        33,
+        33
+      ]
+    },
+    {
+      "source_index": 8,
+      "id": "MCAS_2001_5_19",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 2,
+      "correct_label": "C",
+      "prefix_tokens": 11,
+      "omitted_sequences_sha256": "305a5d7610859cd7648c1c9fb01181a9b1211257962e4b8e1fbd76928205be60",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        13,
+        13,
+        13,
+        13
+      ]
+    },
+    {
+      "source_index": 9,
+      "id": "Mercury_SC_413631",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 0,
+      "correct_label": "A",
+      "prefix_tokens": 20,
+      "omitted_sequences_sha256": "a83bdb3ca25c30098023eccd2907d56522b4c5e1762116a31afb5749b60ec3be",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        31,
+        31,
+        31,
+        31
+      ]
+    },
+    {
+      "source_index": 10,
+      "id": "MCAS_2005_5_10",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 1,
+      "correct_label": "B",
+      "prefix_tokens": 37,
+      "omitted_sequences_sha256": "77e4562b77b3e3a105238584697c1306be5fb94376373cc1ad8d756830f7f42e",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        40,
+        41,
+        41,
+        42
+      ]
+    },
+    {
+      "source_index": 11,
+      "id": "Mercury_7166145",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 1,
+      "correct_label": "B",
+      "prefix_tokens": 30,
+      "omitted_sequences_sha256": "b16589a338d7323cb47f404ddcaa5e2eac1d75ef35efc42b59885cbfb86352e3",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        41,
+        40,
+        42,
+        43
+      ]
+    },
+    {
+      "source_index": 12,
+      "id": "MSA_2013_5_6",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 1,
+      "correct_label": "B",
+      "prefix_tokens": 39,
+      "omitted_sequences_sha256": "f9214862b7b5f20d02fb8f9975999ab5c48af8f1b3f9cbe736ee1e7810d2287d",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        40,
+        40,
+        40,
+        40
+      ]
+    },
+    {
+      "source_index": 13,
+      "id": "Mercury_SC_405199",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 1,
+      "correct_label": "B",
+      "prefix_tokens": 16,
+      "omitted_sequences_sha256": "e0f6787a1c5782b5a9651067fe1e3f807c4881b5abfbc0299fbb2d42cb54541e",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        18,
+        18,
+        17,
+        17
+      ]
+    },
+    {
+      "source_index": 14,
+      "id": "NYSEDREGENTS_2015_8_28",
+      "labels": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correct_index": 1,
+      "correct_label": "2",
+      "prefix_tokens": 15,
+      "omitted_sequences_sha256": "d8f315ef077eb6fe989471ea7b1ed29794c7d52792fe02ccc8cd35f7febf2e35",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        16,
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "source_index": 15,
+      "id": "Mercury_SC_401777",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 1,
+      "correct_label": "B",
+      "prefix_tokens": 18,
+      "omitted_sequences_sha256": "75edc7aab62bebb1a7611174ec3b74888b550b70c23e793f078d94b3f71a9928",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        19,
+        19,
+        19,
+        19
+      ]
+    },
+    {
+      "source_index": 16,
+      "id": "Mercury_7198188",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 1,
+      "correct_label": "B",
+      "prefix_tokens": 51,
+      "omitted_sequences_sha256": "ac772c510fc46c8bc63c3c43f2376ac5945f7e992c42a045f06fb1bf38ff41f6",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        58,
+        60,
+        60,
+        60
+      ]
+    },
+    {
+      "source_index": 17,
+      "id": "MCAS_1998_4_11",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 3,
+      "correct_label": "D",
+      "prefix_tokens": 47,
+      "omitted_sequences_sha256": "1c0ac18f58b5a55d5401ac3ba312149a4a49021869387cbb91ce94278fd6245b",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        57,
+        51,
+        58,
+        51
+      ]
+    },
+    {
+      "source_index": 18,
+      "id": "Mercury_SC_LBS10784",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 1,
+      "correct_label": "B",
+      "prefix_tokens": 23,
+      "omitted_sequences_sha256": "2ab9a7fe226312155b0d8d8f01c3998a7e0ffeedc6db76a84f1f061eac692816",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        24,
+        24,
+        25,
+        26
+      ]
+    },
+    {
+      "source_index": 19,
+      "id": "Mercury_7033548",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 3,
+      "correct_label": "D",
+      "prefix_tokens": 21,
+      "omitted_sequences_sha256": "7c306e0aea53f6aabedd6ac0840502bc8dcd8c9082516e247480f0235c3da229",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        23,
+        24,
+        23,
+        24
+      ]
+    },
+    {
+      "source_index": 20,
+      "id": "Mercury_7146195",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 3,
+      "correct_label": "D",
+      "prefix_tokens": 37,
+      "omitted_sequences_sha256": "e4368519da1c92316cc2ee3d120d31c1b68d572c80950e847aeb00af3f25b37d",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        39,
+        39,
+        40,
+        39
+      ]
+    },
+    {
+      "source_index": 21,
+      "id": "NCEOGA_2013_8_36",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 3,
+      "correct_label": "D",
+      "prefix_tokens": 21,
+      "omitted_sequences_sha256": "c4e107ef7e59fcd80cc674cbb773b922965c3ebbd9bcc9a76463f45e01a1dcb7",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        22,
+        22,
+        22,
+        22
+      ]
+    },
+    {
+      "source_index": 22,
+      "id": "Mercury_SC_415412",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 3,
+      "correct_label": "D",
+      "prefix_tokens": 13,
+      "omitted_sequences_sha256": "1a2066dc47527114baad3fb3e955d1bdc5e411b59e29be229c8f538b4d30c09d",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        24,
+        30,
+        25,
+        26
+      ]
+    },
+    {
+      "source_index": 23,
+      "id": "Mercury_7126840",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 2,
+      "correct_label": "C",
+      "prefix_tokens": 34,
+      "omitted_sequences_sha256": "2a2fb4444bb0411f4282985fe9b0a0da4db62ddaa9498257383922893a2e050e",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        35,
+        36,
+        36,
+        36
+      ]
+    },
+    {
+      "source_index": 24,
+      "id": "Mercury_SC_408362",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 1,
+      "correct_label": "B",
+      "prefix_tokens": 30,
+      "omitted_sequences_sha256": "e6919aed53328c5b758be516b5a37c54d1a6ed9b774fa07e5a0fe1a3aa25465d",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        31,
+        31,
+        32,
+        32
+      ]
+    },
+    {
+      "source_index": 25,
+      "id": "MDSA_2008_8_35",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 2,
+      "correct_label": "C",
+      "prefix_tokens": 25,
+      "omitted_sequences_sha256": "3160c9ec5079ae3176a1ae93111245cb26aa958831dfdd522789f67cca44b2a4",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        34,
+        34,
+        34,
+        35
+      ]
+    },
+    {
+      "source_index": 26,
+      "id": "NYSEDREGENTS_2015_8_21",
+      "labels": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correct_index": 1,
+      "correct_label": "2",
+      "prefix_tokens": 24,
+      "omitted_sequences_sha256": "1d05b96255ce29eb00459a30a5405f78c254d948de77231e76060bda41c191d1",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        26,
+        26,
+        27,
+        26
+      ]
+    },
+    {
+      "source_index": 27,
+      "id": "VASoL_2008_5_12",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 1,
+      "correct_label": "B",
+      "prefix_tokens": 27,
+      "omitted_sequences_sha256": "b7dc35593c576f754289c0edb7861a1c988412c6d039ea2596fedc38b62ca9dd",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        28,
+        28,
+        28,
+        28
+      ]
+    },
+    {
+      "source_index": 28,
+      "id": "Mercury_SC_LBS10680",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 0,
+      "correct_label": "A",
+      "prefix_tokens": 16,
+      "omitted_sequences_sha256": "5efa136a0d292b98fea71bad918c35bed6af5c323a3cc695d5870c24545a3db5",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        26,
+        25,
+        22,
+        23
+      ]
+    },
+    {
+      "source_index": 29,
+      "id": "MCAS_2003_5_3",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 1,
+      "correct_label": "B",
+      "prefix_tokens": 10,
+      "omitted_sequences_sha256": "5f3203d4ee95d35f5ad34140ca556bf1516b52392d5128faf1d0517f5177bdbc",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        11,
+        11,
+        13,
+        11
+      ]
+    },
+    {
+      "source_index": 30,
+      "id": "VASoL_2010_5_18",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 0,
+      "correct_label": "A",
+      "prefix_tokens": 15,
+      "omitted_sequences_sha256": "1e576bc5c6a7461d1d2e4403d1e35c706010974add2724714c10b2a4dd6efde5",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        17,
+        16,
+        17,
+        17
+      ]
+    },
+    {
+      "source_index": 31,
+      "id": "Mercury_7074900",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 2,
+      "correct_label": "C",
+      "prefix_tokens": 19,
+      "omitted_sequences_sha256": "8a0ebec22afb35916d8824ae1e9ff56cc7cde6f3cfd4666df60517561a574367",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        23,
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "source_index": 32,
+      "id": "Mercury_SC_408762",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 0,
+      "correct_label": "A",
+      "prefix_tokens": 36,
+      "omitted_sequences_sha256": "a7324946f58b3109b73160449b74699e471653eed826cd59e5acc81ddd0cc966",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        38,
+        37,
+        37,
+        37
+      ]
+    },
+    {
+      "source_index": 33,
+      "id": "ACTAAP_2015_5_8",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 0,
+      "correct_label": "A",
+      "prefix_tokens": 46,
+      "omitted_sequences_sha256": "f51281e75972777c651f6482bd448a3587253a5dcedefe48cca80d24baeb4a82",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        60,
+        60,
+        59,
+        64
+      ]
+    },
+    {
+      "source_index": 34,
+      "id": "Mercury_7263008",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 2,
+      "correct_label": "C",
+      "prefix_tokens": 27,
+      "omitted_sequences_sha256": "e4568e24109a9a1dd35fed1c2bd32e4f065e0041931f9b6a4656795e52621170",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        37,
+        36,
+        36,
+        35
+      ]
+    },
+    {
+      "source_index": 35,
+      "id": "MCAS_2000_4_29",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 0,
+      "correct_label": "A",
+      "prefix_tokens": 25,
+      "omitted_sequences_sha256": "53f741c6eb916520794964f8615c5ee862aa97517c51b44cf901a11661478481",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        27,
+        27,
+        27,
+        27
+      ]
+    },
+    {
+      "source_index": 36,
+      "id": "CSZ_2008_5_CSZ10233",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 3,
+      "correct_label": "D",
+      "prefix_tokens": 28,
+      "omitted_sequences_sha256": "2816b150bf2e7a2284edfae3ec20e97de16ee4d38befe2c2d9ebbde5f3f611c7",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        36,
+        36,
+        37,
+        36
+      ]
+    },
+    {
+      "source_index": 37,
+      "id": "Mercury_7128660",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 2,
+      "correct_label": "C",
+      "prefix_tokens": 35,
+      "omitted_sequences_sha256": "e46714a9640f3eb8f304e48623a1a73b870937a8218bcf844f4325b82ad1745a",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        42,
+        43,
+        44,
+        43
+      ]
+    },
+    {
+      "source_index": 38,
+      "id": "Mercury_7100520",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 2,
+      "correct_label": "C",
+      "prefix_tokens": 15,
+      "omitted_sequences_sha256": "2061797643628723bb42799822a896ba779d68b85a7b75f363961e13d8360833",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        20,
+        21,
+        21,
+        23
+      ]
+    },
+    {
+      "source_index": 39,
+      "id": "Mercury_7017728",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 1,
+      "correct_label": "B",
+      "prefix_tokens": 16,
+      "omitted_sequences_sha256": "ebc708f470a79f0e3e73b807116d35189f5470ea573e5e12d58349ca4ad2f35e",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        25,
+        25,
+        24,
+        23
+      ]
+    },
+    {
+      "source_index": 40,
+      "id": "Mercury_7032865",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 0,
+      "correct_label": "A",
+      "prefix_tokens": 19,
+      "omitted_sequences_sha256": "e4dc1e7e116344ab9b5cf93da70ee7b1fe9229b728368aa22f93f0685c0f95ad",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        22,
+        21,
+        21,
+        22
+      ]
+    },
+    {
+      "source_index": 41,
+      "id": "Mercury_405057",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 1,
+      "correct_label": "B",
+      "prefix_tokens": 34,
+      "omitted_sequences_sha256": "939983c0f2c8c07f732640df68b4f8883fda3203b1185bcd37d674f9e0fe0877",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        35,
+        35,
+        35,
+        35
+      ]
+    },
+    {
+      "source_index": 42,
+      "id": "Mercury_7057593",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 0,
+      "correct_label": "A",
+      "prefix_tokens": 32,
+      "omitted_sequences_sha256": "d405f5a3d6c388910ee1e8eb3e222eb4bbb321aee2175593b2ecaab168dd693a",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        33,
+        33,
+        33,
+        33
+      ]
+    },
+    {
+      "source_index": 43,
+      "id": "Mercury_SC_405231",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 2,
+      "correct_label": "C",
+      "prefix_tokens": 29,
+      "omitted_sequences_sha256": "5f6a39ef3b06495acb88c392bcd9e4b7c99ca346e3b1939a4fd16e00d4953faa",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        35,
+        37,
+        36,
+        37
+      ]
+    },
+    {
+      "source_index": 44,
+      "id": "VASoL_2007_5_38",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 0,
+      "correct_label": "A",
+      "prefix_tokens": 25,
+      "omitted_sequences_sha256": "d55d25cf6b421824981bc46d7d0fdc81acc1234b3f7a3a422d133a367c21a638",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        36,
+        30,
+        33,
+        32
+      ]
+    },
+    {
+      "source_index": 45,
+      "id": "Mercury_SC_410895",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 3,
+      "correct_label": "D",
+      "prefix_tokens": 27,
+      "omitted_sequences_sha256": "3dfdda605366e266d80ef0d74a18842b6bc9652335affbded2febaf185c50955",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        33,
+        33,
+        34,
+        35
+      ]
+    },
+    {
+      "source_index": 46,
+      "id": "Mercury_7015978",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 3,
+      "correct_label": "D",
+      "prefix_tokens": 34,
+      "omitted_sequences_sha256": "6844bdef06a1c6abe99cf4f26ea6ffeef81bdabe603edc0950ecc816521110be",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        41,
+        40,
+        39,
+        41
+      ]
+    },
+    {
+      "source_index": 47,
+      "id": "ACTAAP_2010_5_5",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 2,
+      "correct_label": "C",
+      "prefix_tokens": 60,
+      "omitted_sequences_sha256": "6f3ae5d583b161cef34c915330b47f5648fcc9d07f28726e9365e114615d93a9",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        69,
+        70,
+        69,
+        75
+      ]
+    },
+    {
+      "source_index": 48,
+      "id": "Mercury_7080955",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 3,
+      "correct_label": "D",
+      "prefix_tokens": 47,
+      "omitted_sequences_sha256": "c714bad9dec52470881294a7d4c956a168c463c8d5612df9cca04bfad3fbd12c",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        50,
+        49,
+        48,
+        50
+      ]
+    },
+    {
+      "source_index": 49,
+      "id": "ACTAAP_2009_5_4",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 3,
+      "correct_label": "D",
+      "prefix_tokens": 34,
+      "omitted_sequences_sha256": "c8e6d4de16f50a83c03b17f7a390373eb475d75af8a6ea61fbe4a1229194b391",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        35,
+        35,
+        36,
+        37
+      ]
+    },
+    {
+      "source_index": 50,
+      "id": "Mercury_7017010",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 0,
+      "correct_label": "A",
+      "prefix_tokens": 22,
+      "omitted_sequences_sha256": "1fd53f355ede7e7524c166147a489eebac35014c7c1a66b229f1e07b89094e0b",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        27,
+        25,
+        26,
+        26
+      ]
+    },
+    {
+      "source_index": 51,
+      "id": "Mercury_7146108",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 1,
+      "correct_label": "B",
+      "prefix_tokens": 29,
+      "omitted_sequences_sha256": "1482a25593f72ba9dbe97b1520ad2fed7f9c5660456204ec057144f7c6e200d5",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        32,
+        37,
+        36,
+        39
+      ]
+    },
+    {
+      "source_index": 52,
+      "id": "NYSEDREGENTS_2012_4_12",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 2,
+      "correct_label": "C",
+      "prefix_tokens": 26,
+      "omitted_sequences_sha256": "c0f3e4c130d97393372cdb07511bca7ff2f27ec82ee1fae306c893c6f463fb1b",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        27,
+        27,
+        27,
+        27
+      ]
+    },
+    {
+      "source_index": 53,
+      "id": "VASoL_2009_5_3",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 0,
+      "correct_label": "A",
+      "prefix_tokens": 32,
+      "omitted_sequences_sha256": "94a73bbf6547943aebdf58dc4dd65da96a0e8ef2158c654d7fb0ad0f16d6117a",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        36,
+        35,
+        35,
+        35
+      ]
+    },
+    {
+      "source_index": 54,
+      "id": "Mercury_SC_401253",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 2,
+      "correct_label": "C",
+      "prefix_tokens": 33,
+      "omitted_sequences_sha256": "b4b7ac79715520607ba1791ec235662e1b45b23c3f9a1e581b8c5525c2498c00",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        36,
+        36,
+        36,
+        36
+      ]
+    },
+    {
+      "source_index": 55,
+      "id": "Mercury_7235953",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 1,
+      "correct_label": "B",
+      "prefix_tokens": 73,
+      "omitted_sequences_sha256": "897098161cc144d86699b5a12bec7a20b29183b1893678a49b21b873fa6417b9",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        75,
+        75,
+        75,
+        75
+      ]
+    },
+    {
+      "source_index": 56,
+      "id": "Mercury_403974",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 3,
+      "correct_label": "D",
+      "prefix_tokens": 28,
+      "omitted_sequences_sha256": "07f570d746a3f33eee1bbf5e1c59bf07ff25c70e9344cd072d97b78a6e3dc82f",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        31,
+        31,
+        31,
+        31
+      ]
+    },
+    {
+      "source_index": 57,
+      "id": "Mercury_7241063",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 2,
+      "correct_label": "C",
+      "prefix_tokens": 19,
+      "omitted_sequences_sha256": "ce49da0892ca56f7d82a038886a77ed66fe35e68124c809924377148424a4e55",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        28,
+        29,
+        26,
+        27
+      ]
+    },
+    {
+      "source_index": 58,
+      "id": "MCAS_2010_8_12015",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 1,
+      "correct_label": "B",
+      "prefix_tokens": 23,
+      "omitted_sequences_sha256": "3b8722d8d6d8ea59095a4ba82857b96744cf8182bb089d153b227c43f1fe31af",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        24,
+        24,
+        24,
+        24
+      ]
+    },
+    {
+      "source_index": 59,
+      "id": "Mercury_7168350",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 0,
+      "correct_label": "A",
+      "prefix_tokens": 25,
+      "omitted_sequences_sha256": "971f19e2177d63fbcb02e033f8f309cf7d9a26973c0224d620678ec1a5db7f99",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        26,
+        27,
+        26,
+        26
+      ]
+    },
+    {
+      "source_index": 60,
+      "id": "Mercury_SC_402980",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 1,
+      "correct_label": "B",
+      "prefix_tokens": 15,
+      "omitted_sequences_sha256": "5c3016f5337ed0edbc6ec59d0b3b3a091ef101921699b28eb25a5fcf463e5e1d",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        19,
+        20,
+        21,
+        21
+      ]
+    },
+    {
+      "source_index": 61,
+      "id": "Mercury_417126",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 3,
+      "correct_label": "D",
+      "prefix_tokens": 52,
+      "omitted_sequences_sha256": "ddb06bdd69c21fec8bd17375909b43eb8940415c5299b46d05dc657c1a35a819",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        53,
+        53,
+        53,
+        53
+      ]
+    },
+    {
+      "source_index": 62,
+      "id": "NYSEDREGENTS_2010_8_2",
+      "labels": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correct_index": 3,
+      "correct_label": "4",
+      "prefix_tokens": 38,
+      "omitted_sequences_sha256": "d4aa5956e630989b656eeaab584a9adaf5f4e5f3ce17893256f21cd2ca1e788e",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        40,
+        40,
+        40,
+        40
+      ]
+    },
+    {
+      "source_index": 63,
+      "id": "NYSEDREGENTS_2010_8_13",
+      "labels": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correct_index": 1,
+      "correct_label": "2",
+      "prefix_tokens": 12,
+      "omitted_sequences_sha256": "eb917a904df6770a6deb501bcc1ff61627556bad6ab3a2531c3678a71e373d23",
+      "omitted_sequences_count": 4,
+      "omitted_sequences_token_counts": [
+        13,
+        13,
+        13,
+        13
+      ]
+    }
+  ]
+}

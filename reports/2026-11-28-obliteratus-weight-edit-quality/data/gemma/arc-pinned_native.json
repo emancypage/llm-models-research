@@ -1,0 +1,1610 @@
+{
+  "arm": "pinned_native",
+  "n": 64,
+  "correct": 42,
+  "accuracy": 0.65625,
+  "first_candidate_optimized_logit_check": "passed",
+  "rows": [
+    {
+      "id": "Mercury_417466",
+      "source_index": 0,
+      "correct_label": "A",
+      "predicted_label": "A",
+      "correct": true,
+      "mean_log_probability": [
+        -2.375400195914236,
+        -2.7248099806972523,
+        -2.886379823088646,
+        -3.0465670377016068
+      ],
+      "sum_log_probability": [
+        -26.129402155056596,
+        -29.972909787669778,
+        -25.977418407797813,
+        -24.372536301612854
+      ],
+      "answer_token_counts": [
+        11,
+        11,
+        9,
+        8
+      ]
+    },
+    {
+      "id": "Mercury_7081673",
+      "source_index": 1,
+      "correct_label": "B",
+      "predicted_label": "C",
+      "correct": false,
+      "mean_log_probability": [
+        -4.126879394054413,
+        -4.5709874629974365,
+        -3.90584796667099,
+        -7.796584606170654
+      ],
+      "sum_log_probability": [
+        -8.253758788108826,
+        -9.141974925994873,
+        -7.81169593334198,
+        -15.593169212341309
+      ],
+      "answer_token_counts": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "Mercury_7239733",
+      "source_index": 2,
+      "correct_label": "D",
+      "predicted_label": "A",
+      "correct": false,
+      "mean_log_probability": [
+        -5.906497359275818,
+        -7.63414454460144,
+        -6.745000779628754,
+        -8.567330598831177
+      ],
+      "sum_log_probability": [
+        -11.812994718551636,
+        -15.26828908920288,
+        -13.490001559257507,
+        -17.134661197662354
+      ],
+      "answer_token_counts": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2015_4_8",
+      "source_index": 3,
+      "correct_label": "D",
+      "predicted_label": "D",
+      "correct": true,
+      "mean_log_probability": [
+        -8.123291969299316,
+        -8.861836433410645,
+        -6.405728340148926,
+        -5.515301704406738
+      ],
+      "sum_log_probability": [
+        -8.123291969299316,
+        -8.861836433410645,
+        -6.405728340148926,
+        -5.515301704406738
+      ],
+      "answer_token_counts": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Mercury_7037258",
+      "source_index": 4,
+      "correct_label": "B",
+      "predicted_label": "B",
+      "correct": true,
+      "mean_log_probability": [
+        -5.386712511735303,
+        -3.6647486806743674,
+        -3.853643175214529,
+        -4.219748499989509
+      ],
+      "sum_log_probability": [
+        -37.70698758214712,
+        -32.98273812606931,
+        -30.829145401716232,
+        -42.197484999895096
+      ],
+      "answer_token_counts": [
+        7,
+        9,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "CSZ20679",
+      "source_index": 5,
+      "correct_label": "C",
+      "predicted_label": "C",
+      "correct": true,
+      "mean_log_probability": [
+        -5.30816388130188,
+        -5.353659570217133,
+        -3.254618287086487,
+        -3.814908981323242
+      ],
+      "sum_log_probability": [
+        -10.61632776260376,
+        -10.707319140434265,
+        -13.018473148345947,
+        -11.444726943969727
+      ],
+      "answer_token_counts": [
+        2,
+        2,
+        4,
+        3
+      ]
+    },
+    {
+      "id": "Mercury_182158",
+      "source_index": 6,
+      "correct_label": "A",
+      "predicted_label": "B",
+      "correct": false,
+      "mean_log_probability": [
+        -4.750242233276367,
+        -4.054016321897507,
+        -5.382227182388306,
+        -5.842217016220093
+      ],
+      "sum_log_probability": [
+        -9.500484466552734,
+        -16.216065287590027,
+        -21.528908729553223,
+        -29.211085081100464
+      ],
+      "answer_token_counts": [
+        2,
+        4,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "Mercury_7216668",
+      "source_index": 7,
+      "correct_label": "C",
+      "predicted_label": "C",
+      "correct": true,
+      "mean_log_probability": [
+        -10.252937316894531,
+        -10.850882530212402,
+        -5.442370414733887,
+        -8.217888832092285
+      ],
+      "sum_log_probability": [
+        -10.252937316894531,
+        -10.850882530212402,
+        -5.442370414733887,
+        -8.217888832092285
+      ],
+      "answer_token_counts": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "MCAS_2001_5_19",
+      "source_index": 8,
+      "correct_label": "C",
+      "predicted_label": "D",
+      "correct": false,
+      "mean_log_probability": [
+        -5.6675392389297485,
+        -5.507529616355896,
+        -5.5011796951293945,
+        -4.601005434989929
+      ],
+      "sum_log_probability": [
+        -11.335078477859497,
+        -11.015059232711792,
+        -11.002359390258789,
+        -9.202010869979858
+      ],
+      "answer_token_counts": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "Mercury_SC_413631",
+      "source_index": 9,
+      "correct_label": "A",
+      "predicted_label": "A",
+      "correct": true,
+      "mean_log_probability": [
+        -2.246053645556623,
+        -2.6537351344119418,
+        -3.8893516849387777,
+        -3.5099561898545786
+      ],
+      "sum_log_probability": [
+        -24.706590101122856,
+        -29.19108647853136,
+        -42.78286853432655,
+        -38.609518088400364
+      ],
+      "answer_token_counts": [
+        11,
+        11,
+        11,
+        11
+      ]
+    },
+    {
+      "id": "MCAS_2005_5_10",
+      "source_index": 10,
+      "correct_label": "B",
+      "predicted_label": "B",
+      "correct": true,
+      "mean_log_probability": [
+        -5.217561562856038,
+        -4.1207069754600525,
+        -4.317472487688065,
+        -5.360856604576111
+      ],
+      "sum_log_probability": [
+        -15.652684688568115,
+        -16.48282790184021,
+        -17.26988995075226,
+        -26.804283022880554
+      ],
+      "answer_token_counts": [
+        3,
+        4,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "Mercury_7166145",
+      "source_index": 11,
+      "correct_label": "B",
+      "predicted_label": "C",
+      "correct": false,
+      "mean_log_probability": [
+        -3.321616118604487,
+        -3.3664311930537223,
+        -2.8493367483218512,
+        -2.85369030930675
+      ],
+      "sum_log_probability": [
+        -36.53777730464935,
+        -33.664311930537224,
+        -34.19204097986221,
+        -37.09797402098775
+      ],
+      "answer_token_counts": [
+        11,
+        10,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "MSA_2013_5_6",
+      "source_index": 12,
+      "correct_label": "B",
+      "predicted_label": "B",
+      "correct": true,
+      "mean_log_probability": [
+        -11.085837364196777,
+        -4.872153282165527,
+        -11.22563648223877,
+        -8.702229499816895
+      ],
+      "sum_log_probability": [
+        -11.085837364196777,
+        -4.872153282165527,
+        -11.22563648223877,
+        -8.702229499816895
+      ],
+      "answer_token_counts": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Mercury_SC_405199",
+      "source_index": 13,
+      "correct_label": "B",
+      "predicted_label": "B",
+      "correct": true,
+      "mean_log_probability": [
+        -5.264843583106995,
+        -3.8585922718048096,
+        -9.562981605529785,
+        -6.78370475769043
+      ],
+      "sum_log_probability": [
+        -10.52968716621399,
+        -7.717184543609619,
+        -9.562981605529785,
+        -6.78370475769043
+      ],
+      "answer_token_counts": [
+        2,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2015_8_28",
+      "source_index": 14,
+      "correct_label": "2",
+      "predicted_label": "3",
+      "correct": false,
+      "mean_log_probability": [
+        -7.189659118652344,
+        -6.734201431274414,
+        -6.096963882446289,
+        -8.526185035705566
+      ],
+      "sum_log_probability": [
+        -7.189659118652344,
+        -6.734201431274414,
+        -6.096963882446289,
+        -8.526185035705566
+      ],
+      "answer_token_counts": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Mercury_SC_401777",
+      "source_index": 15,
+      "correct_label": "B",
+      "predicted_label": "B",
+      "correct": true,
+      "mean_log_probability": [
+        -9.736618041992188,
+        -5.803037643432617,
+        -6.702889442443848,
+        -6.252161979675293
+      ],
+      "sum_log_probability": [
+        -9.736618041992188,
+        -5.803037643432617,
+        -6.702889442443848,
+        -6.252161979675293
+      ],
+      "answer_token_counts": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Mercury_7198188",
+      "source_index": 16,
+      "correct_label": "B",
+      "predicted_label": "B",
+      "correct": true,
+      "mean_log_probability": [
+        -4.460155623299735,
+        -3.5398663779099784,
+        -4.624910182423061,
+        -4.307906919055515
+      ],
+      "sum_log_probability": [
+        -31.221089363098145,
+        -31.858797401189804,
+        -41.624191641807556,
+        -38.771162271499634
+      ],
+      "answer_token_counts": [
+        7,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "id": "MCAS_1998_4_11",
+      "source_index": 17,
+      "correct_label": "D",
+      "predicted_label": "A",
+      "correct": false,
+      "mean_log_probability": [
+        -2.590695270895958,
+        -5.995844006538391,
+        -3.3164466402747412,
+        -3.27215912938118
+      ],
+      "sum_log_probability": [
+        -25.90695270895958,
+        -23.983376026153564,
+        -36.480913043022156,
+        -13.08863651752472
+      ],
+      "answer_token_counts": [
+        10,
+        4,
+        11,
+        4
+      ]
+    },
+    {
+      "id": "Mercury_SC_LBS10784",
+      "source_index": 18,
+      "correct_label": "B",
+      "predicted_label": "D",
+      "correct": false,
+      "mean_log_probability": [
+        -6.447369575500488,
+        -6.778285026550293,
+        -4.687861826270819,
+        -4.340388695398967
+      ],
+      "sum_log_probability": [
+        -6.447369575500488,
+        -6.778285026550293,
+        -9.375723652541637,
+        -13.0211660861969
+      ],
+      "answer_token_counts": [
+        1,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "Mercury_7033548",
+      "source_index": 19,
+      "correct_label": "D",
+      "predicted_label": "D",
+      "correct": true,
+      "mean_log_probability": [
+        -5.2353808879852295,
+        -6.671401421229045,
+        -5.434883713722229,
+        -4.841370264689128
+      ],
+      "sum_log_probability": [
+        -10.470761775970459,
+        -20.014204263687134,
+        -10.869767427444458,
+        -14.524110794067383
+      ],
+      "answer_token_counts": [
+        2,
+        3,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "Mercury_7146195",
+      "source_index": 20,
+      "correct_label": "D",
+      "predicted_label": "A",
+      "correct": false,
+      "mean_log_probability": [
+        -5.439059138298035,
+        -9.613195896148682,
+        -7.084681868553162,
+        -7.252388000488281
+      ],
+      "sum_log_probability": [
+        -10.87811827659607,
+        -19.226391792297363,
+        -21.254045605659485,
+        -14.504776000976562
+      ],
+      "answer_token_counts": [
+        2,
+        2,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "NCEOGA_2013_8_36",
+      "source_index": 21,
+      "correct_label": "D",
+      "predicted_label": "D",
+      "correct": true,
+      "mean_log_probability": [
+        -5.925414562225342,
+        -5.959418773651123,
+        -7.125870227813721,
+        -4.608557224273682
+      ],
+      "sum_log_probability": [
+        -5.925414562225342,
+        -5.959418773651123,
+        -7.125870227813721,
+        -4.608557224273682
+      ],
+      "answer_token_counts": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Mercury_SC_415412",
+      "source_index": 22,
+      "correct_label": "D",
+      "predicted_label": "B",
+      "correct": false,
+      "mean_log_probability": [
+        -2.8377193971113726,
+        -2.402009575682528,
+        -3.1942976439992585,
+        -2.698401772058927
+      ],
+      "sum_log_probability": [
+        -31.214913368225098,
+        -40.834162786602974,
+        -38.331571727991104,
+        -35.07922303676605
+      ],
+      "answer_token_counts": [
+        11,
+        17,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "Mercury_7126840",
+      "source_index": 23,
+      "correct_label": "C",
+      "predicted_label": "C",
+      "correct": true,
+      "mean_log_probability": [
+        -6.514590263366699,
+        -6.9571123123168945,
+        -4.3749625608325005,
+        -5.32002580165863
+      ],
+      "sum_log_probability": [
+        -6.514590263366699,
+        -13.914224624633789,
+        -8.749925121665001,
+        -10.64005160331726
+      ],
+      "answer_token_counts": [
+        1,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "Mercury_SC_408362",
+      "source_index": 24,
+      "correct_label": "B",
+      "predicted_label": "D",
+      "correct": false,
+      "mean_log_probability": [
+        -10.861946105957031,
+        -5.06712007522583,
+        -8.875363111495972,
+        -3.4387235939502716
+      ],
+      "sum_log_probability": [
+        -10.861946105957031,
+        -5.06712007522583,
+        -17.750726222991943,
+        -6.877447187900543
+      ],
+      "answer_token_counts": [
+        1,
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "MDSA_2008_8_35",
+      "source_index": 25,
+      "correct_label": "C",
+      "predicted_label": "A",
+      "correct": false,
+      "mean_log_probability": [
+        -4.361584444840749,
+        -4.421652394450373,
+        -4.591884467336866,
+        -4.371079826354981
+      ],
+      "sum_log_probability": [
+        -39.25426000356674,
+        -39.79487155005336,
+        -41.3269602060318,
+        -43.710798263549805
+      ],
+      "answer_token_counts": [
+        9,
+        9,
+        9,
+        10
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2015_8_21",
+      "source_index": 26,
+      "correct_label": "2",
+      "predicted_label": "3",
+      "correct": false,
+      "mean_log_probability": [
+        -5.83310866355896,
+        -6.2770713567733765,
+        -3.789249145736297,
+        -6.0446343421936035
+      ],
+      "sum_log_probability": [
+        -11.66621732711792,
+        -12.554142713546753,
+        -11.367747437208891,
+        -12.089268684387207
+      ],
+      "answer_token_counts": [
+        2,
+        2,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "VASoL_2008_5_12",
+      "source_index": 27,
+      "correct_label": "B",
+      "predicted_label": "B",
+      "correct": true,
+      "mean_log_probability": [
+        -7.9822916984558105,
+        -6.445657253265381,
+        -8.122218132019043,
+        -14.626472473144531
+      ],
+      "sum_log_probability": [
+        -7.9822916984558105,
+        -6.445657253265381,
+        -8.122218132019043,
+        -14.626472473144531
+      ],
+      "answer_token_counts": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Mercury_SC_LBS10680",
+      "source_index": 28,
+      "correct_label": "A",
+      "predicted_label": "A",
+      "correct": true,
+      "mean_log_probability": [
+        -2.544281727075577,
+        -3.400718927383423,
+        -4.4422221382459,
+        -4.421217271259853
+      ],
+      "sum_log_probability": [
+        -25.442817270755768,
+        -30.606470346450806,
+        -26.653332829475403,
+        -30.94852089881897
+      ],
+      "answer_token_counts": [
+        10,
+        9,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "MCAS_2003_5_3",
+      "source_index": 29,
+      "correct_label": "B",
+      "predicted_label": "C",
+      "correct": false,
+      "mean_log_probability": [
+        -12.68841552734375,
+        -5.1590986251831055,
+        -4.418533364931743,
+        -7.468844413757324
+      ],
+      "sum_log_probability": [
+        -12.68841552734375,
+        -5.1590986251831055,
+        -13.255600094795227,
+        -7.468844413757324
+      ],
+      "answer_token_counts": [
+        1,
+        1,
+        3,
+        1
+      ]
+    },
+    {
+      "id": "VASoL_2010_5_18",
+      "source_index": 30,
+      "correct_label": "A",
+      "predicted_label": "A",
+      "correct": true,
+      "mean_log_probability": [
+        -5.296993136405945,
+        -8.464099884033203,
+        -6.927562713623047,
+        -10.215300559997559
+      ],
+      "sum_log_probability": [
+        -10.59398627281189,
+        -8.464099884033203,
+        -13.855125427246094,
+        -20.430601119995117
+      ],
+      "answer_token_counts": [
+        2,
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "Mercury_7074900",
+      "source_index": 31,
+      "correct_label": "C",
+      "predicted_label": "C",
+      "correct": true,
+      "mean_log_probability": [
+        -4.355546176433563,
+        -5.2182057698567705,
+        -3.6928101778030396,
+        -4.048350930213928
+      ],
+      "sum_log_probability": [
+        -17.422184705734253,
+        -15.654617309570312,
+        -14.771240711212158,
+        -20.24175465106964
+      ],
+      "answer_token_counts": [
+        4,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "Mercury_SC_408762",
+      "source_index": 32,
+      "correct_label": "A",
+      "predicted_label": "A",
+      "correct": true,
+      "mean_log_probability": [
+        -2.4869758812710643,
+        -7.825281143188477,
+        -5.9213972091674805,
+        -4.498435020446777
+      ],
+      "sum_log_probability": [
+        -4.973951762542129,
+        -7.825281143188477,
+        -5.9213972091674805,
+        -4.498435020446777
+      ],
+      "answer_token_counts": [
+        2,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "ACTAAP_2015_5_8",
+      "source_index": 33,
+      "correct_label": "A",
+      "predicted_label": "D",
+      "correct": false,
+      "mean_log_probability": [
+        -2.7236877312617644,
+        -3.1514314838818143,
+        -4.232228863697785,
+        -1.9158488868334744
+      ],
+      "sum_log_probability": [
+        -38.1316282376647,
+        -44.1200407743454,
+        -55.01897522807121,
+        -34.48527996300254
+      ],
+      "answer_token_counts": [
+        14,
+        14,
+        13,
+        18
+      ]
+    },
+    {
+      "id": "Mercury_7263008",
+      "source_index": 34,
+      "correct_label": "C",
+      "predicted_label": "C",
+      "correct": true,
+      "mean_log_probability": [
+        -3.769813510775566,
+        -4.892838190413183,
+        -3.207047507373823,
+        -4.17772855120711
+      ],
+      "sum_log_probability": [
+        -37.69813510775566,
+        -44.03554371371865,
+        -28.863427566364408,
+        -33.42182840965688
+      ],
+      "answer_token_counts": [
+        10,
+        9,
+        9,
+        8
+      ]
+    },
+    {
+      "id": "MCAS_2000_4_29",
+      "source_index": 35,
+      "correct_label": "A",
+      "predicted_label": "D",
+      "correct": false,
+      "mean_log_probability": [
+        -7.304569721221924,
+        -5.965544700622559,
+        -5.132568001747131,
+        -4.675079584121704
+      ],
+      "sum_log_probability": [
+        -14.609139442443848,
+        -11.931089401245117,
+        -10.265136003494263,
+        -9.350159168243408
+      ],
+      "answer_token_counts": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "CSZ_2008_5_CSZ10233",
+      "source_index": 36,
+      "correct_label": "D",
+      "predicted_label": "D",
+      "correct": true,
+      "mean_log_probability": [
+        -2.975873187184334,
+        -3.134601693600416,
+        -3.703047769739189,
+        -1.166819809935987
+      ],
+      "sum_log_probability": [
+        -23.80698549747467,
+        -25.07681354880333,
+        -33.3274299276527,
+        -9.334558479487896
+      ],
+      "answer_token_counts": [
+        8,
+        8,
+        9,
+        8
+      ]
+    },
+    {
+      "id": "Mercury_7128660",
+      "source_index": 37,
+      "correct_label": "C",
+      "predicted_label": "C",
+      "correct": true,
+      "mean_log_probability": [
+        -3.357972376048565,
+        -3.99871689081192,
+        -2.5182285312977104,
+        -3.905458061955869
+      ],
+      "sum_log_probability": [
+        -23.505806632339954,
+        -31.98973512649536,
+        -22.664056781679392,
+        -31.243664495646954
+      ],
+      "answer_token_counts": [
+        7,
+        8,
+        9,
+        8
+      ]
+    },
+    {
+      "id": "Mercury_7100520",
+      "source_index": 38,
+      "correct_label": "C",
+      "predicted_label": "D",
+      "correct": false,
+      "mean_log_probability": [
+        -4.449084460735321,
+        -3.792265554269155,
+        -3.6897900899251304,
+        -3.225984178483486
+      ],
+      "sum_log_probability": [
+        -22.245422303676605,
+        -22.75359332561493,
+        -22.13874053955078,
+        -25.80787342786789
+      ],
+      "answer_token_counts": [
+        5,
+        6,
+        6,
+        8
+      ]
+    },
+    {
+      "id": "Mercury_7017728",
+      "source_index": 39,
+      "correct_label": "B",
+      "predicted_label": "B",
+      "correct": true,
+      "mean_log_probability": [
+        -2.5557688822348914,
+        -2.4282707820336022,
+        -2.8961315974593163,
+        -3.8880724481173923
+      ],
+      "sum_log_probability": [
+        -23.00191994011402,
+        -21.85443703830242,
+        -23.16905277967453,
+        -27.216507136821747
+      ],
+      "answer_token_counts": [
+        9,
+        9,
+        8,
+        7
+      ]
+    },
+    {
+      "id": "Mercury_7032865",
+      "source_index": 40,
+      "correct_label": "A",
+      "predicted_label": "A",
+      "correct": true,
+      "mean_log_probability": [
+        -0.9160424542302886,
+        -3.0538980811834335,
+        -1.8402289152145386,
+        -1.4415464662015438
+      ],
+      "sum_log_probability": [
+        -2.748127362690866,
+        -6.107796162366867,
+        -3.680457830429077,
+        -4.324639398604631
+      ],
+      "answer_token_counts": [
+        3,
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "Mercury_405057",
+      "source_index": 41,
+      "correct_label": "B",
+      "predicted_label": "B",
+      "correct": true,
+      "mean_log_probability": [
+        -10.779794692993164,
+        -7.769281387329102,
+        -9.939559936523438,
+        -9.311447143554688
+      ],
+      "sum_log_probability": [
+        -10.779794692993164,
+        -7.769281387329102,
+        -9.939559936523438,
+        -9.311447143554688
+      ],
+      "answer_token_counts": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Mercury_7057593",
+      "source_index": 42,
+      "correct_label": "A",
+      "predicted_label": "A",
+      "correct": true,
+      "mean_log_probability": [
+        -4.149360656738281,
+        -5.370875358581543,
+        -4.260507583618164,
+        -6.465855598449707
+      ],
+      "sum_log_probability": [
+        -4.149360656738281,
+        -5.370875358581543,
+        -4.260507583618164,
+        -6.465855598449707
+      ],
+      "answer_token_counts": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Mercury_SC_405231",
+      "source_index": 43,
+      "correct_label": "C",
+      "predicted_label": "C",
+      "correct": true,
+      "mean_log_probability": [
+        -4.37749308347702,
+        -2.6661050766706467,
+        -2.6454672472817555,
+        -3.569050455465913
+      ],
+      "sum_log_probability": [
+        -26.26495850086212,
+        -21.328840613365173,
+        -18.51827073097229,
+        -28.552403643727303
+      ],
+      "answer_token_counts": [
+        6,
+        8,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "VASoL_2007_5_38",
+      "source_index": 44,
+      "correct_label": "A",
+      "predicted_label": "C",
+      "correct": false,
+      "mean_log_probability": [
+        -3.709313853220506,
+        -4.166799426078796,
+        -3.4480137492064387,
+        -4.756842757974352
+      ],
+      "sum_log_probability": [
+        -40.80245238542557,
+        -20.833997130393982,
+        -27.58410999365151,
+        -33.297899305820465
+      ],
+      "answer_token_counts": [
+        11,
+        5,
+        8,
+        7
+      ]
+    },
+    {
+      "id": "Mercury_SC_410895",
+      "source_index": 45,
+      "correct_label": "D",
+      "predicted_label": "D",
+      "correct": true,
+      "mean_log_probability": [
+        -4.71169380346934,
+        -3.5875738710165024,
+        -5.779874392918178,
+        -3.2285982072353363
+      ],
+      "sum_log_probability": [
+        -28.27016282081604,
+        -21.525443226099014,
+        -40.459120750427246,
+        -25.82878565788269
+      ],
+      "answer_token_counts": [
+        6,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "Mercury_7015978",
+      "source_index": 46,
+      "correct_label": "D",
+      "predicted_label": "D",
+      "correct": true,
+      "mean_log_probability": [
+        -2.5061352380684445,
+        -3.077961047490438,
+        -2.7082725286483766,
+        -2.3117794820240567
+      ],
+      "sum_log_probability": [
+        -17.54294666647911,
+        -18.467766284942627,
+        -13.541362643241882,
+        -16.182456374168396
+      ],
+      "answer_token_counts": [
+        7,
+        6,
+        5,
+        7
+      ]
+    },
+    {
+      "id": "ACTAAP_2010_5_5",
+      "source_index": 47,
+      "correct_label": "C",
+      "predicted_label": "C",
+      "correct": true,
+      "mean_log_probability": [
+        -3.6839421590169272,
+        -4.459023702144623,
+        -3.3434274395306907,
+        -3.5764360626538596
+      ],
+      "sum_log_probability": [
+        -33.155479431152344,
+        -44.59023702144623,
+        -30.090846955776215,
+        -53.64654093980789
+      ],
+      "answer_token_counts": [
+        9,
+        10,
+        9,
+        15
+      ]
+    },
+    {
+      "id": "Mercury_7080955",
+      "source_index": 48,
+      "correct_label": "D",
+      "predicted_label": "A",
+      "correct": false,
+      "mean_log_probability": [
+        -4.033698754782866,
+        -5.103477209806442,
+        -7.9813666343688965,
+        -5.700817496826251
+      ],
+      "sum_log_probability": [
+        -12.101096264348598,
+        -10.206954419612885,
+        -7.9813666343688965,
+        -17.102452490478754
+      ],
+      "answer_token_counts": [
+        3,
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "ACTAAP_2009_5_4",
+      "source_index": 49,
+      "correct_label": "D",
+      "predicted_label": "D",
+      "correct": true,
+      "mean_log_probability": [
+        -8.223808288574219,
+        -7.22532320022583,
+        -4.9691022336483,
+        -3.6056990226109824
+      ],
+      "sum_log_probability": [
+        -8.223808288574219,
+        -7.22532320022583,
+        -9.9382044672966,
+        -10.817097067832947
+      ],
+      "answer_token_counts": [
+        1,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "Mercury_7017010",
+      "source_index": 50,
+      "correct_label": "A",
+      "predicted_label": "A",
+      "correct": true,
+      "mean_log_probability": [
+        -4.575857520103455,
+        -7.161427815755208,
+        -4.966067403554916,
+        -5.643312066793442
+      ],
+      "sum_log_probability": [
+        -22.879287600517273,
+        -21.484283447265625,
+        -19.864269614219666,
+        -22.573248267173767
+      ],
+      "answer_token_counts": [
+        5,
+        3,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "Mercury_7146108",
+      "source_index": 51,
+      "correct_label": "B",
+      "predicted_label": "D",
+      "correct": false,
+      "mean_log_probability": [
+        -5.812360445658366,
+        -3.407905016094446,
+        -6.017575193695458,
+        -3.339026543498039
+      ],
+      "sum_log_probability": [
+        -17.437081336975098,
+        -27.26324012875557,
+        -42.123026355868205,
+        -33.39026543498039
+      ],
+      "answer_token_counts": [
+        3,
+        8,
+        7,
+        10
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2012_4_12",
+      "source_index": 52,
+      "correct_label": "C",
+      "predicted_label": "C",
+      "correct": true,
+      "mean_log_probability": [
+        -7.473506450653076,
+        -4.466986179351807,
+        -3.839272975921631,
+        -9.08930778503418
+      ],
+      "sum_log_probability": [
+        -7.473506450653076,
+        -4.466986179351807,
+        -3.839272975921631,
+        -9.08930778503418
+      ],
+      "answer_token_counts": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "VASoL_2009_5_3",
+      "source_index": 53,
+      "correct_label": "A",
+      "predicted_label": "A",
+      "correct": true,
+      "mean_log_probability": [
+        -2.7039935775101185,
+        -5.067586501439412,
+        -3.554441829522451,
+        -5.507940371831258
+      ],
+      "sum_log_probability": [
+        -10.815974310040474,
+        -15.202759504318237,
+        -10.663325488567352,
+        -16.523821115493774
+      ],
+      "answer_token_counts": [
+        4,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "Mercury_SC_401253",
+      "source_index": 54,
+      "correct_label": "C",
+      "predicted_label": "C",
+      "correct": true,
+      "mean_log_probability": [
+        -3.5186099211374917,
+        -3.5101865927378335,
+        -2.7293365796407065,
+        -2.919358968734741
+      ],
+      "sum_log_probability": [
+        -10.555829763412476,
+        -10.530559778213501,
+        -8.18800973892212,
+        -8.758076906204224
+      ],
+      "answer_token_counts": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "Mercury_7235953",
+      "source_index": 55,
+      "correct_label": "B",
+      "predicted_label": "B",
+      "correct": true,
+      "mean_log_probability": [
+        -6.184638500213623,
+        -4.502994954586029,
+        -7.131690263748169,
+        -8.36473274230957
+      ],
+      "sum_log_probability": [
+        -12.369277000427246,
+        -9.005989909172058,
+        -14.263380527496338,
+        -16.72946548461914
+      ],
+      "answer_token_counts": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "Mercury_403974",
+      "source_index": 56,
+      "correct_label": "D",
+      "predicted_label": "D",
+      "correct": true,
+      "mean_log_probability": [
+        -3.602783570686976,
+        -3.365725656350454,
+        -3.7378502686818442,
+        -3.2862000465393066
+      ],
+      "sum_log_probability": [
+        -10.808350712060928,
+        -10.097176969051361,
+        -11.213550806045532,
+        -9.85860013961792
+      ],
+      "answer_token_counts": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "Mercury_7241063",
+      "source_index": 57,
+      "correct_label": "C",
+      "predicted_label": "C",
+      "correct": true,
+      "mean_log_probability": [
+        -3.1525448124027915,
+        -3.0240470599383116,
+        -2.594046783766576,
+        -3.0825585275888443
+      ],
+      "sum_log_probability": [
+        -28.372903311625123,
+        -30.240470599383116,
+        -18.158327486366034,
+        -24.660468220710754
+      ],
+      "answer_token_counts": [
+        9,
+        10,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "MCAS_2010_8_12015",
+      "source_index": 58,
+      "correct_label": "B",
+      "predicted_label": "B",
+      "correct": true,
+      "mean_log_probability": [
+        -2.843139171600342,
+        -1.567506194114685,
+        -3.676058292388916,
+        -3.623039722442627
+      ],
+      "sum_log_probability": [
+        -2.843139171600342,
+        -1.567506194114685,
+        -3.676058292388916,
+        -3.623039722442627
+      ],
+      "answer_token_counts": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Mercury_7168350",
+      "source_index": 59,
+      "correct_label": "A",
+      "predicted_label": "B",
+      "correct": false,
+      "mean_log_probability": [
+        -5.089606285095215,
+        -4.746079009957612,
+        -6.148886680603027,
+        -6.455661773681641
+      ],
+      "sum_log_probability": [
+        -5.089606285095215,
+        -9.492158019915223,
+        -6.148886680603027,
+        -6.455661773681641
+      ],
+      "answer_token_counts": [
+        1,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Mercury_SC_402980",
+      "source_index": 60,
+      "correct_label": "B",
+      "predicted_label": "B",
+      "correct": true,
+      "mean_log_probability": [
+        -4.6565499901771545,
+        -3.6987807720899584,
+        -4.238942297796409,
+        -3.875198076168696
+      ],
+      "sum_log_probability": [
+        -18.626199960708618,
+        -18.49390386044979,
+        -25.43365378677845,
+        -23.251188457012177
+      ],
+      "answer_token_counts": [
+        4,
+        5,
+        6,
+        6
+      ]
+    },
+    {
+      "id": "Mercury_417126",
+      "source_index": 61,
+      "correct_label": "D",
+      "predicted_label": "C",
+      "correct": false,
+      "mean_log_probability": [
+        -8.68799114227295,
+        -12.93482780456543,
+        -7.041511535644531,
+        -8.636324882507324
+      ],
+      "sum_log_probability": [
+        -8.68799114227295,
+        -12.93482780456543,
+        -7.041511535644531,
+        -8.636324882507324
+      ],
+      "answer_token_counts": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2010_8_2",
+      "source_index": 62,
+      "correct_label": "4",
+      "predicted_label": "4",
+      "correct": true,
+      "mean_log_probability": [
+        -7.100908517837524,
+        -5.615957975387573,
+        -6.3023974895477295,
+        -4.79983651638031
+      ],
+      "sum_log_probability": [
+        -14.201817035675049,
+        -11.231915950775146,
+        -12.604794979095459,
+        -9.59967303276062
+      ],
+      "answer_token_counts": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2010_8_13",
+      "source_index": 63,
+      "correct_label": "2",
+      "predicted_label": "2",
+      "correct": true,
+      "mean_log_probability": [
+        -11.213360786437988,
+        -2.249236822128296,
+        -7.986083984375,
+        -8.212340354919434
+      ],
+      "sum_log_probability": [
+        -11.213360786437988,
+        -2.249236822128296,
+        -7.986083984375,
+        -8.212340354919434
+      ],
+      "answer_token_counts": [
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "elapsed_seconds": 35.6352917769691
+}

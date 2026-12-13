@@ -1,0 +1,7853 @@
+{
+  "geometry": [
+    {
+      "block": 0,
+      "changed_heads": 3,
+      "off_target_fraction": 0.0,
+      "selective_norm": 3.898730379157852e-06,
+      "writer_norm": 6.978145988872737,
+      "writer_hash": "78770dbc18d6b8b3ac376bb041d9d2b5703edba260aacd8d95c042ea09e936c9"
+    },
+    {
+      "block": 5,
+      "changed_heads": 3,
+      "off_target_fraction": 0.0,
+      "selective_norm": 1.5840367309113556e-07,
+      "writer_norm": 2.7494324148029774,
+      "writer_hash": "d862533bcb6fa7453882bfe9d7bbb5a57f060117385de42cc5dc14cf7af316b8"
+    },
+    {
+      "block": 11,
+      "changed_heads": 3,
+      "off_target_fraction": 0.0,
+      "selective_norm": 1.7033663758100474e-06,
+      "writer_norm": 26.598697593086815,
+      "writer_hash": "44054ce2864896da740f67651005f88e34936234803912f7053eae9ca0a3ece2"
+    }
+  ],
+  "squad": [
+    {
+      "id": "56bec6ac3aeaaa14008c93fd",
+      "article": "Super_Bowl_50",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "66dbae68e4f498ba668b52b481891465277f250cd3cb3ced6c14144dbfae52fb"
+    },
+    {
+      "id": "56bec38b3aeaaa14008c9397",
+      "article": "Super_Bowl_50",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "b478028eed6622fc7f406506645b9c8337320cd29733d544ff1b15786560c6fb"
+    },
+    {
+      "id": "5706111a52bb89140068984c",
+      "article": "Southern_California",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "be618b93a8fe9af73430ca93ef5f89defc305d17b6f606d66638d363bc0ca47b"
+    },
+    {
+      "id": "56e7752337bdd419002c3fd5",
+      "article": "Teacher",
+      "em": 0,
+      "f1": 0.2222222222222222,
+      "text_hash": "d0d2b493415196f25d12940c65dfb83acac0e68f764185b0f3f91e0b4f53649a"
+    },
+    {
+      "id": "56de3efccffd8e1900b4b6fe",
+      "article": "Normans",
+      "em": 0,
+      "f1": 0.3333333333333333,
+      "text_hash": "2c51533ed2bcf2461b64f083bc6c292ded8d0a3e39d34249e1ecca23c76e61ab"
+    },
+    {
+      "id": "56e19724cd28a01900c679f6",
+      "article": "Computational_complexity_theory",
+      "em": 0,
+      "f1": 0.25,
+      "text_hash": "8f01a10a8d9e39b2cc0c0dbafac10474759d0f03c5ec6bb9eae57a093c0abd04"
+    },
+    {
+      "id": "56e74bf937bdd419002c3e33",
+      "article": "Teacher",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "63c34f0d4cc58d7eb5719cb1d659cf2624ead9bb792bd8d45ae5f659fd3a62c9"
+    },
+    {
+      "id": "56e12477e3433e1400422c5e",
+      "article": "Nikola_Tesla",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "fb4a379d44cab4220bc5596ffa1f8eb9b169ba098d2c98b20d110881c92b9299"
+    },
+    {
+      "id": "56e1f10ee3433e1400423222",
+      "article": "Computational_complexity_theory",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "e57e998726030b84d971fa8bd41e1ebe0bc4cd40474e79f7e927efb00f9f348f"
+    },
+    {
+      "id": "56de1563cffd8e1900b4b5c2",
+      "article": "Normans",
+      "em": 1,
+      "f1": 1.0,
+      "text_hash": "efec9aaf21433bf806e7681de337cac7dbecfbf17b22ad3bcdfe5e46e564f32f"
+    },
+    {
+      "id": "56f8c43d9b226e1400dd0f61",
+      "article": "Martin_Luther",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "56443fa4f2da05192a358c6545fd311163ff9d2bca15e6e3f85559f2af3d72fd"
+    },
+    {
+      "id": "56e773fa00c9c71400d7714a",
+      "article": "Teacher",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "5611427f1b9c31729777e324d360730de3a3a4144da3023f7b86bc656e8891a9"
+    },
+    {
+      "id": "570602fa52bb89140068979e",
+      "article": "Southern_California",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "1dc95ede668b8299e7cbf1be5cd40ddc4cda29827e64332d7446911ed08efdd3"
+    },
+    {
+      "id": "57273a465951b619008f86ff",
+      "article": "Construction",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "ec673548cc6fbdb472396bdddf874e53d28fb4c546a97fa05e1b82b4fbd76385"
+    },
+    {
+      "id": "56e16182e3433e1400422e28",
+      "article": "Computational_complexity_theory",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "2abc312d35f54f47de37b9c1da2897331f0cf7c6a3948874ca044357d85340a6"
+    },
+    {
+      "id": "570963a5200fba1400367f33",
+      "article": "Sky_(United_Kingdom)",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "e7cf3d12f13ae68f71f53e6578691095e1dc3dce545d40f5df1a0739da979a09"
+    },
+    {
+      "id": "57267b755951b619008f7433",
+      "article": "American_Broadcasting_Company",
+      "em": 0,
+      "f1": 0.5,
+      "text_hash": "f1bcdab997fc0f61c0b87a2f5556e3516ab68d90e90117f52ac4f38675332748"
+    },
+    {
+      "id": "56dfa24a38dc421700152142",
+      "article": "Nikola_Tesla",
+      "em": 1,
+      "f1": 1.0,
+      "text_hash": "153bd22992c7684d78016889be3b1b0699aad25acd8d923c5f3de52df255c534"
+    },
+    {
+      "id": "5726241189a1e219009ac2de",
+      "article": "1973_oil_crisis",
+      "em": 0,
+      "f1": 0.13333333333333333,
+      "text_hash": "870fbaa896566abd971141d7b82b88a57ee8c4aa331e47ec4a9eda1f16a93160"
+    },
+    {
+      "id": "5730a40f396df91900096234",
+      "article": "Imperialism",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "eb25198438a00b734ec6328be8da0b1bd787595b91d391f8ee1cfbd79b45d9dc"
+    },
+    {
+      "id": "5705fec152bb89140068977a",
+      "article": "Southern_California",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "66dbae68e4f498ba668b52b481891465277f250cd3cb3ced6c14144dbfae52fb"
+    },
+    {
+      "id": "5726e08e5951b619008f810f",
+      "article": "Pharmacy",
+      "em": 0,
+      "f1": 0.2,
+      "text_hash": "813089eda4317597a3b43cd4a61671583f3cb0df1da6ea44ae6a829e3ec97e08"
+    },
+    {
+      "id": "5730982f396df919000961e2",
+      "article": "United_Methodist_Church",
+      "em": 0,
+      "f1": 0.4,
+      "text_hash": "a6c9feb58d388cbd5398b3f7f93c4e98aabe9a3950660be030fe8bbea5d0ca2b"
+    },
+    {
+      "id": "5733a2a9d058e614000b5f28",
+      "article": "Warsaw",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "94a4018a3224d53067df2d9609e6b229c8ba901205ed9c67f3cd01f5c13771a3"
+    },
+    {
+      "id": "572fdc34a23a5019007fca93",
+      "article": "Scottish_Parliament",
+      "em": 1,
+      "f1": 1.0,
+      "text_hash": "c66508bc4c7328c19f36927ddc6db006023315b25a39d0b2355fcc83fc18a481"
+    },
+    {
+      "id": "56de17f9cffd8e1900b4b5e0",
+      "article": "Normans",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "190eb3ebae2b41124493ac98ac49717fbd290156ca2e0de5f1d5c25a11e89120"
+    },
+    {
+      "id": "57281940ff5b5019007d9d44",
+      "article": "Jacksonville,_Florida",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "0924d23fec6017a0d043de6458a3b3d4f9e33b3ab930f35fd94eaad1c2b1b9f2"
+    },
+    {
+      "id": "57115ac550c2381900b54a77",
+      "article": "Steam_engine",
+      "em": 0,
+      "f1": 0.4,
+      "text_hash": "728eb2d7846fd1afde50dc10b8974b460379485c8f30301b638957246fd67267"
+    },
+    {
+      "id": "572945b11d0469140077922f",
+      "article": "Intergovernmental_Panel_on_Climate_Change",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "66c7b1a0689adbf0d4d5b0a51e42c7b0d489affb0f0877a25e03099c08f0aebe"
+    },
+    {
+      "id": "572649d8f1498d1400e8db36",
+      "article": "1973_oil_crisis",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "7a1ca4ef7515f7276bae7230545829c27810c9d9e98ab2c06066bee6270d5153"
+    },
+    {
+      "id": "5726219489a1e219009ac2ce",
+      "article": "Packet_switching",
+      "em": 0,
+      "f1": 0.1111111111111111,
+      "text_hash": "2d86aa96405e045ecdb6080dc346ac58b93e3888cd30f15e1f6c2945b07c379e"
+    },
+    {
+      "id": "572814882ca10214002d9d72",
+      "article": "Doctor_Who",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "1135e64453811b847dd6e6c742b72eb7afef4c03e4aa580674b433c37fcdfd32"
+    },
+    {
+      "id": "5725e45689a1e219009ac048",
+      "article": "Fresno,_California",
+      "em": 0,
+      "f1": 0.125,
+      "text_hash": "ab3582714dd9c7d3ae7b5e92dec75fcffe7116e3a39d32dbe589e0bb088326eb"
+    },
+    {
+      "id": "572fdbb004bcaa1900d76dd9",
+      "article": "Scottish_Parliament",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "0a95adbf8581859ae0cc477127abeaf4ad89916405c41855af8fbc482e1634e8"
+    },
+    {
+      "id": "5725b56589a1e219009abd20",
+      "article": "Apollo_program",
+      "em": 0,
+      "f1": 0.46153846153846156,
+      "text_hash": "5c52f70713f29fa7d6006c3c5fdc32970127002c871e9fae9b9879ec7ca2661b"
+    },
+    {
+      "id": "5726934f5951b619008f771d",
+      "article": "Newcastle_upon_Tyne",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "7a412e54660054d33a0cbeefcd2dca9025974f6e84e1d1e7ccc52ee752ba6fab"
+    },
+    {
+      "id": "572753335951b619008f8853",
+      "article": "Construction",
+      "em": 0,
+      "f1": 0.11764705882352941,
+      "text_hash": "34ad3a22e8c109e3aa74789087af30600b449579502b97ad72a1878bc55f5495"
+    },
+    {
+      "id": "56de41504396321400ee2714",
+      "article": "Normans",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "e4d8666e7e828ff702aa9b8c0ba12d546776573157dc12d8e28087bc4894d480"
+    },
+    {
+      "id": "56e059c8231d4119001ac057",
+      "article": "Nikola_Tesla",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "d3b72d4a6080ed10ed3b9c01ae5c591198ede2d88de417a5b28e886a59ab3f1d"
+    },
+    {
+      "id": "56e769dc00c9c71400d770e8",
+      "article": "Teacher",
+      "em": 0,
+      "f1": 0.6153846153846154,
+      "text_hash": "8d68d3b432c6d929b30fb97101c8c17272abdf58ce73f28c7cb9a87f02342cd2"
+    },
+    {
+      "id": "570d50a5fed7b91900d45e7d",
+      "article": "Victoria_(Australia)",
+      "em": 1,
+      "f1": 1.0,
+      "text_hash": "1fefe13afb37635edf3ceb61a59607faebd890b5d966f0b6a1e013e6567a9a26"
+    },
+    {
+      "id": "5727c69d3acd2414000dec13",
+      "article": "Harvard_University",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "d6b5915c46057bcb005f46f6433df65609dd3a7a57af75ac1a5a4a7c299ebffb"
+    },
+    {
+      "id": "572fad30a23a5019007fc86d",
+      "article": "Scottish_Parliament",
+      "em": 1,
+      "f1": 1.0,
+      "text_hash": "da4ec2178dada1d95863481eee3d1c90f4324e5606365300123b6827a691c670"
+    },
+    {
+      "id": "56de3ebc4396321400ee26e6",
+      "article": "Normans",
+      "em": 1,
+      "f1": 1.0,
+      "text_hash": "235aa062e6372588dbae00552abf36b8ff9c315e3da56cf02786980e764630e9"
+    },
+    {
+      "id": "57114b1a2419e31400955575",
+      "article": "Steam_engine",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "6dfc84f41479e459333279bcfff246c6e72bccb394e5b663438605430db9eee5"
+    },
+    {
+      "id": "5733cff84776f419006612b4",
+      "article": "French_and_Indian_War",
+      "em": 0,
+      "f1": 0.14285714285714285,
+      "text_hash": "3cfe9aba6da1b1a6200a69f7dacd942f1656ae4500737de88e97d4c44b0b1ff7"
+    },
+    {
+      "id": "57296977af94a219006aa3bd",
+      "article": "Chloroplast",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "ab557874adb14429a9dda2522470080328db854e934a737d0b0a79ab35ee8700"
+    },
+    {
+      "id": "57302efe04bcaa1900d772f5",
+      "article": "Islamism",
+      "em": 0,
+      "f1": 0.6666666666666666,
+      "text_hash": "7de5c3d8b38a8c51336dca4d69dff87e89435b10cbd61fb196d52ac5b864d18c"
+    },
+    {
+      "id": "56e1066be3433e1400422ae4",
+      "article": "Nikola_Tesla",
+      "em": 0,
+      "f1": 0.16666666666666666,
+      "text_hash": "3366f80c55947e7eff1865eb6b7035903b6eed72be5203ac010b6dc6889913bb"
+    },
+    {
+      "id": "5727c3b02ca10214002d95ba",
+      "article": "Harvard_University",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "569751a67cbcac3318d1202c537fa8a34747971d3e9f65afaa449f8a829b6a60"
+    },
+    {
+      "id": "572867543acd2414000df9a1",
+      "article": "University_of_Chicago",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "f1cbaa67b7b6d6d70f966f550bcbd22fabb501d82182845eeaf1581157972f5a"
+    },
+    {
+      "id": "5725b92e38643c19005acbd3",
+      "article": "1973_oil_crisis",
+      "em": 0,
+      "f1": 0.47058823529411764,
+      "text_hash": "4df094a9814de73576d7f68a5059bcc38d6a4851826318bb3c03c4cbaae982ee"
+    },
+    {
+      "id": "5725c071271a42140099d127",
+      "article": "Amazon_rainforest",
+      "em": 0,
+      "f1": 0.2608695652173913,
+      "text_hash": "8520354fdcfcce848fac0b5d9f6e41f03fa8afca953b0e10b168636476344a76"
+    },
+    {
+      "id": "572629c6271a42140099d6a3",
+      "article": "Packet_switching",
+      "em": 0,
+      "f1": 0.32,
+      "text_hash": "3b83f66e4f3f39d827a216419ce7038f54931e6d923640336b6d9a3a4f98e69c"
+    },
+    {
+      "id": "5737a7351c456719005744f1",
+      "article": "Force",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "381cfb6e1e428419d5d6b5d113be06a9023d6407ebe388791ec3d59100d87ec5"
+    },
+    {
+      "id": "5726f7715951b619008f838d",
+      "article": "Pharmacy",
+      "em": 0,
+      "f1": 0.2222222222222222,
+      "text_hash": "b737dedbf11a56fc3f86ab8b111c3f60b8ddc1af1aa8053077d4733fc32c9a04"
+    },
+    {
+      "id": "5729f799af94a219006aa707",
+      "article": "Immune_system",
+      "em": 0,
+      "f1": 0.4,
+      "text_hash": "f3645a13cdd9c57ba7a2780df30d0b55b2b94c166635c55924c3836cff744407"
+    },
+    {
+      "id": "572758e0f1498d1400e8f6ae",
+      "article": "Private_school",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "2f12f55245efc8865b447e13c259e4c7ef44ddaff768fa41d7394e5340eba064"
+    },
+    {
+      "id": "5727ea45ff5b5019007d986e",
+      "article": "Economic_inequality",
+      "em": 0,
+      "f1": 0.09523809523809523,
+      "text_hash": "7bd8207ed19368efca5fd9a28ac2aa83d2dfbf03f824219266136f1bf7a79af7"
+    },
+    {
+      "id": "573005b9947a6a140053cf6a",
+      "article": "Islamism",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "2369c83934894dcd7461a43c5a2035ca277e85f51076080c348c87f57af5437a"
+    },
+    {
+      "id": "570d2556fed7b91900d45c47",
+      "article": "Victoria_(Australia)",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "c7a11e9a55de2b146e3b2d75e9112ee6af4e5b439658e725e6afca92e93bf0bd"
+    },
+    {
+      "id": "572754dd708984140094dc3b",
+      "article": "Private_school",
+      "em": 1,
+      "f1": 1.0,
+      "text_hash": "3ccce1f4da948035fd36a399576a50a5248ddc02dd008f3c3668df57c0aa75b5"
+    },
+    {
+      "id": "5729582b1d046914007792e3",
+      "article": "Chloroplast",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "74a2e43153f387667a4a5f331386d331887a604607d0f4bc33b233b03ba71aa0"
+    },
+    {
+      "id": "56e11f83cd28a01900c67611",
+      "article": "Nikola_Tesla",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "7805c654d7ee4e96a780726d8d8b7c8f16e726d76aa073b5aed9986e031cf447"
+    },
+    {
+      "id": "57094d489928a8140047150a",
+      "article": "Sky_(United_Kingdom)",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "9a2318b59db972193e60b774d01e1566435afcde47949980c837e0739fdcd9cf"
+    },
+    {
+      "id": "5725b7f389a1e219009abd5c",
+      "article": "European_Union_law",
+      "em": 0,
+      "f1": 0.4444444444444444,
+      "text_hash": "6bd49fd8accf89522838fba4f974272a518abf656ddaad948b97279a8528dbd1"
+    },
+    {
+      "id": "572941273f37b319004781ad",
+      "article": "Intergovernmental_Panel_on_Climate_Change",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "244216f644daa5fcf9df1b1adb54177146b5975a858621b9c5bc46d63509caa6"
+    },
+    {
+      "id": "57282358ff5b5019007d9dde",
+      "article": "Jacksonville,_Florida",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "4ed02c8bca9f11bf7adec78cc53a8f3c98ec760b3e4d11fc56e83aaf61b6cc59"
+    },
+    {
+      "id": "5729fc3d1d0469140077969d",
+      "article": "Immune_system",
+      "em": 0,
+      "f1": 0.4,
+      "text_hash": "094e80065f1bf6c8dacf64187dcccc8d9c88608e0a708ed48d7b1a4c0583bd5b"
+    },
+    {
+      "id": "572976cfaf94a219006aa493",
+      "article": "Chloroplast",
+      "em": 0,
+      "f1": 0.4,
+      "text_hash": "5e51949514e428262d238508e254991ce2d361674e5850d8520c86a0fa18addf"
+    },
+    {
+      "id": "573792ee1c456719005744b9",
+      "article": "Force",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "6214850c785e7a69922a9cdf8d890db8a37a45ee5d48931af1d022803b800a63"
+    },
+    {
+      "id": "5725b33f6a3fe71400b8952d",
+      "article": "1973_oil_crisis",
+      "em": 1,
+      "f1": 1.0,
+      "text_hash": "9baed8fceea6e36d36670d72429d909547165efc038c293a14a41ef2edf83141"
+    },
+    {
+      "id": "571cd11add7acb1400e4c16e",
+      "article": "Oxygen",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "230ae681eabd73859ac8cd1a35005a908e12b02aba6d60a96d60780d9b6a192c"
+    },
+    {
+      "id": "572885c44b864d1900164a78",
+      "article": "Yuan_dynasty",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "5167b4230b11da401b9814f824a37e30e2772d212712d32dc6eacb43b9d13631"
+    },
+    {
+      "id": "572953013f37b3190047824d",
+      "article": "Chloroplast",
+      "em": 0,
+      "f1": 0.1111111111111111,
+      "text_hash": "9311a1cd21be02a48deefb6a9e31eb5ab56d0a16d6a09a381401fa6af1b4d1ba"
+    },
+    {
+      "id": "57293f353f37b3190047819b",
+      "article": "Intergovernmental_Panel_on_Climate_Change",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "8ecf9588df83dca19d8f533d76baf23879dd46011b638bc9bc7fd572a7b0340e"
+    },
+    {
+      "id": "57094b4f9928a814004714f6",
+      "article": "Sky_(United_Kingdom)",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "e1f54a1c1b5d85f9c6f5f96a7d3ff3c127b76ab2ced6453337835a4965c8456c"
+    },
+    {
+      "id": "572756715951b619008f8877",
+      "article": "Genghis_Khan",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "74cd0db2635c83d9ec986047b481fe1f7076887efdee99b4748e78f26c26fdfe"
+    },
+    {
+      "id": "57274f67708984140094dbf5",
+      "article": "Construction",
+      "em": 0,
+      "f1": 0.4,
+      "text_hash": "bc0c6475157787a998059898a71215bc8a9bf2ede2803de7f15e8f5910618c66"
+    },
+    {
+      "id": "572a0d21af94a219006aa783",
+      "article": "Economic_inequality",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "8604c283f1417c1ba2c12f0b368e7ca5b41fe4945bedc97b35dcfd90ec3cb41f"
+    },
+    {
+      "id": "57280757ff5b5019007d9b42",
+      "article": "Doctor_Who",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "8087efca4ad058a276e5ab1f7ba04aee9db9fbcae51a4574cc01d8072be4de4b"
+    },
+    {
+      "id": "5729a3716aef05140015506a",
+      "article": "Prime_number",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "7b7a9adf2fb2ef8b6371dfce7e9e823c0c04958ce16d754ab637676c4944cfc1"
+    },
+    {
+      "id": "5726a09f708984140094cc39",
+      "article": "European_Union_law",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "e1aeaef5d155ed03ec3312e6baca58503508be55b1beb73abbbc0e50d6695df5"
+    },
+    {
+      "id": "5726509bdd62a815002e815a",
+      "article": "Black_Death",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "bda1edb8a100fcf597c0dc311c9a9a6535f681af3dc4fcf1af1ff5d963a9620c"
+    },
+    {
+      "id": "5729f12e3f37b319004785e1",
+      "article": "Immune_system",
+      "em": 0,
+      "f1": 0.25,
+      "text_hash": "cfcaa7697adac17f3d20c974526ab929e6b2896d41d8d9ff1acdb4cfd7c1c13c"
+    },
+    {
+      "id": "5728f5376aef0514001548c4",
+      "article": "Kenya",
+      "em": 0,
+      "f1": 0.4,
+      "text_hash": "53d7e2633f8d377a3107549d07be1e1af089112f7c045167ccb177db502fa17a"
+    },
+    {
+      "id": "572f5875947a6a140053c89a",
+      "article": "Rhine",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "012dc69db42236fbc04a7997c664afe4767b45b63231b4602b325c11bbe46373"
+    },
+    {
+      "id": "572ffb02b2c2fd14005686b7",
+      "article": "Rhine",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "fabd37248e1c4e4e0b0a96d4ea476e5c68b77b64cebe3c014c3dadda5d5c1e12"
+    },
+    {
+      "id": "5725d662ec44d21400f3d687",
+      "article": "Fresno,_California",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "66dbae68e4f498ba668b52b481891465277f250cd3cb3ced6c14144dbfae52fb"
+    },
+    {
+      "id": "571cc8815efbb31900334dee",
+      "article": "Oxygen",
+      "em": 0,
+      "f1": 0.25,
+      "text_hash": "3061f6a3b728cfee748fb44d16e9c24af05216da2a1b2b8cd292b02272f330c1"
+    },
+    {
+      "id": "572647e2dd62a815002e805c",
+      "article": "Packet_switching",
+      "em": 0,
+      "f1": 0.09523809523809523,
+      "text_hash": "d80817f331ecb72f4c3377824ab09ed2963e4ffe145fae832d963035c37d80af"
+    },
+    {
+      "id": "572666d9dd62a815002e83b4",
+      "article": "Newcastle_upon_Tyne",
+      "em": 1,
+      "f1": 1.0,
+      "text_hash": "c0ea960b065c6aa6dd567a1a741fa21aee3972692096e158cebb4309a3b2a716"
+    },
+    {
+      "id": "5726e860708984140094d579",
+      "article": "American_Broadcasting_Company",
+      "em": 1,
+      "f1": 1.0,
+      "text_hash": "da42a9f72d2c16c2585cb6798f3850f06165e33baa9c8c2b6ae0575e1dde8542"
+    },
+    {
+      "id": "5730de74f6cb411900e244fc",
+      "article": "United_Methodist_Church",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "5ea8533da71cf1953090ae0687eb144085c597d8d73d9e8d2dfe66c3a628bd51"
+    },
+    {
+      "id": "5730ea71b54a4f140068cce4",
+      "article": "United_Methodist_Church",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "5bc211842465d0be8df3d7c58420157c885b437c48cc5dc191a9e22e42b98829"
+    },
+    {
+      "id": "5737a84dc3c5551400e51f59",
+      "article": "Force",
+      "em": 0,
+      "f1": 0.09090909090909091,
+      "text_hash": "c17d9be5ebbbf9b341eed2f12ff513cd0478a601f7f4f27c433ce27367611354"
+    },
+    {
+      "id": "5733a45d4776f41900660f23",
+      "article": "Warsaw",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "2384ca4b3822fb11010d7e7acad0f7eabe620ca57ac37b508b2dc4028f4593c1"
+    },
+    {
+      "id": "5726722bdd62a815002e8528",
+      "article": "Amazon_rainforest",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "66dbae68e4f498ba668b52b481891465277f250cd3cb3ced6c14144dbfae52fb"
+    },
+    {
+      "id": "5726a340dd62a815002e8bbc",
+      "article": "Genghis_Khan",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "0589d2746a5c7a007aba1593131992ec2114ba22e6407eb508e377cd2f27fb86"
+    },
+    {
+      "id": "5705eee952bb8914006896de",
+      "article": "Southern_California",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "cad0535decc38b248b40e7aef9a1cfd91ce386fa5c46f05ea622649e7faf18fb"
+    },
+    {
+      "id": "57268066708984140094c821",
+      "article": "Geology",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "c700ece66230dac64edd1986a04461bb9a08727c6203c4403496313c7fd32fa2"
+    },
+    {
+      "id": "5725cda338643c19005acd3f",
+      "article": "Apollo_program",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "c1cfffedb7419ad2cfe66f90c6a54ad1cebea15ddd13a06a2e515e720f1ecad0"
+    },
+    {
+      "id": "57264a0ef1498d1400e8db40",
+      "article": "Ctenophora",
+      "em": 1,
+      "f1": 1.0,
+      "text_hash": "2fc852be91ad23a96b322033bdbbc6a705c533f45e7501b9ad9d7c767ef41ccd"
+    },
+    {
+      "id": "572ffd75b2c2fd14005686e5",
+      "article": "Rhine",
+      "em": 0,
+      "f1": 0.2,
+      "text_hash": "98118e52289632b4fad54fc5eb110685f6ac062828cd61b3701777197d240271"
+    },
+    {
+      "id": "5730c8a1f6cb411900e2449c",
+      "article": "United_Methodist_Church",
+      "em": 0,
+      "f1": 0.4444444444444444,
+      "text_hash": "07450909a5d3e459266a97b4427cc5cb08b6ce9a7c6a846acc66c3971a6e01cc"
+    },
+    {
+      "id": "56e764e200c9c71400d7708e",
+      "article": "Teacher",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "dbdd63ce37436b559ad03f08fc6d4ca2d71512b0c90fdb97f72135025d42c57f"
+    },
+    {
+      "id": "57271c235951b619008f860b",
+      "article": "Civil_disobedience",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "805b489146f7331e15c94c24b5580372c53851155feb4b3ed9a6092527ef41e0"
+    },
+    {
+      "id": "5728eb1a3acd2414000e01c5",
+      "article": "Civil_disobedience",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "85dfbf2298245fbf27514c92518b268a77af4237a7bf16285fef4026edb68623"
+    },
+    {
+      "id": "57300911947a6a140053cfb6",
+      "article": "Rhine",
+      "em": 0,
+      "f1": 0.6666666666666666,
+      "text_hash": "ccd2ade53645a7434bc7d6986191d5f69467b73ea95a9bff4ab7da7c3dd34e63"
+    },
+    {
+      "id": "57274a1edd62a815002e9a9a",
+      "article": "Private_school",
+      "em": 0,
+      "f1": 0.6666666666666666,
+      "text_hash": "f52ef01852db4867e94aad96dbb20ee35601d43fa795f6bfa04844f4ca6cd6e7"
+    },
+    {
+      "id": "56bec8243aeaaa14008c942b",
+      "article": "Super_Bowl_50",
+      "em": 1,
+      "f1": 1.0,
+      "text_hash": "6a58e5b3635495b48feb35e7115e5429fe9174c3a40f4334fa130832ce53341d"
+    },
+    {
+      "id": "572a0e0e1d04691400779707",
+      "article": "Economic_inequality",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "8bf213112223c9fe54002ad2f29819a327072172a6789de24af720e6a7908e1f"
+    },
+    {
+      "id": "571cb010dd7acb1400e4c128",
+      "article": "Oxygen",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "69ccf59b416bc5b36e3bce0b5bb9a8b04c4d5434ef56a18dce4d5aecd9c5ac9f"
+    },
+    {
+      "id": "5725de30ec44d21400f3d6ed",
+      "article": "Apollo_program",
+      "em": 0,
+      "f1": 0.25,
+      "text_hash": "8f7f586ace8948fa2f56a6b09f3fd8819172d5faa93076c0e72c073efcb963c1"
+    },
+    {
+      "id": "571126dfa58dae1900cd6cb2",
+      "article": "Steam_engine",
+      "em": 0,
+      "f1": 0.11764705882352941,
+      "text_hash": "bb872d9eb77594252acd2d9e6875c8ef03e544d38e14c57ad61a824d3c62f7f4"
+    },
+    {
+      "id": "57284456ff5b5019007da05c",
+      "article": "University_of_Chicago",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "afd6b68440a23fd7dbaa3596d59ae27554401b98c682cc5b147383afbf2ecfbf"
+    },
+    {
+      "id": "5726a3c6f1498d1400e8e5ae",
+      "article": "European_Union_law",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "4a4d8b08b5a785926e3d7221469925904fc047c67a16f34a5dd972fc40c7d64b"
+    },
+    {
+      "id": "5725be0f271a42140099d117",
+      "article": "Amazon_rainforest",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "2578cca9cc8baae29f891c4350e6bd6a01dd89aa10ef7345b0288755fc23c7e5"
+    },
+    {
+      "id": "5737534ec3c5551400e51eab",
+      "article": "Force",
+      "em": 0,
+      "f1": 0.16666666666666666,
+      "text_hash": "101746200cf27e903fef840bd45e93752d34c3f0d576abb9baaf28029d4168d4"
+    },
+    {
+      "id": "5729727baf94a219006aa437",
+      "article": "Prime_number",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35"
+    },
+    {
+      "id": "5726da89dd62a815002e92b2",
+      "article": "Pharmacy",
+      "em": 0,
+      "f1": 0.15384615384615385,
+      "text_hash": "2d779df44668071d139bb12689cecb28c66948f765f90e0a712491e025960bc2"
+    },
+    {
+      "id": "572fffb1b2c2fd14005686f9",
+      "article": "Islamism",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "e7194d3dae20e319653bad1f3d9e3461734f45aaa9ca3a8de6f01b8fe4920870"
+    },
+    {
+      "id": "57097141200fba1400367ff9",
+      "article": "Sky_(United_Kingdom)",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "1ee5498dead28728cdf44a2028b339f7a0cde1cab60720501be217a79a2eab82"
+    },
+    {
+      "id": "57300888b2c2fd1400568775",
+      "article": "Rhine",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "38a38df04a69455353ab6824247e71251281a76605390319d25b37cfd8cce4f3"
+    },
+    {
+      "id": "5726eb8bf1498d1400e8efe2",
+      "article": "Immune_system",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "f4d234855d7991036d9616c28bf426fc2f8a61aaa4301d6ff04c18d91ad45ea4"
+    },
+    {
+      "id": "57282f204b864d190016468a",
+      "article": "Doctor_Who",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "e0d2893dc75441aa925964b427c030f5b13a9d9b9be81e7ea0fd7b6b8ee896e3"
+    },
+    {
+      "id": "571097baa58dae1900cd6a98",
+      "article": "Huguenot",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "5e426a140150076d4e5b2f00b8d2b1f09053ec4c7468090b2251fe40d844b2fd"
+    },
+    {
+      "id": "572750e8dd62a815002e9af0",
+      "article": "Construction",
+      "em": 0,
+      "f1": 0.7142857142857143,
+      "text_hash": "2defeaa1100379c11bf5b86ee11a0a099ffff63713db9304a6833ab053b46d36"
+    },
+    {
+      "id": "5727478cf1498d1400e8f59a",
+      "article": "Private_school",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "fda92f9c8eef406da7a0d00a65336555b2ca5f6fcb89176f2eb68277e50cb96a"
+    },
+    {
+      "id": "5733638fd058e614000b59e8",
+      "article": "Warsaw",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "05a3bff352408d278aa6aac0a67e079712eab68613bdc49244e0a08d76f90009"
+    },
+    {
+      "id": "5726bf135951b619008f7ce9",
+      "article": "Genghis_Khan",
+      "em": 0,
+      "f1": 0.125,
+      "text_hash": "875e9b56f542295a9743e26074d4db3a2adb2be835e9f6fdc10cca0057bb5d04"
+    },
+    {
+      "id": "5727b8df3acd2414000dea99",
+      "article": "Harvard_University",
+      "em": 1,
+      "f1": 1.0,
+      "text_hash": "da28719dfd9c4da81f433d4788c3d0e10d97180018d0e32b65c967c45661597e"
+    },
+    {
+      "id": "570d2d68fed7b91900d45cbb",
+      "article": "Victoria_(Australia)",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "955e5ecfb49f615817a05987676155c7756d899027d23edbeeda7aaafcf9bea0"
+    },
+    {
+      "id": "572ffee1947a6a140053cf14",
+      "article": "Islamism",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "bc4b468c906441204486153a01f4bfd5686f8358c66aa1271e81e9da0b28c0ae"
+    },
+    {
+      "id": "57309cd6069b5314008321c3",
+      "article": "United_Methodist_Church",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "124edb7cdad159a48bd7ffee82ad1ee385e8dbeb3ec5ad4279f752fd56fe69f3"
+    },
+    {
+      "id": "572655e5f1498d1400e8dc5e",
+      "article": "Ctenophora",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "55b4c022cac04f7ad3c120ad3c5b5cffdef6c30edfb5917b1592e73cd4dbb798"
+    },
+    {
+      "id": "572fbb04a23a5019007fc8f7",
+      "article": "Scottish_Parliament",
+      "em": 1,
+      "f1": 1.0,
+      "text_hash": "aa41efc0af18b0655f0364dc0817f3ebcf6ae25fe7a260a0159756d0f8a73263"
+    },
+    {
+      "id": "57267de1f1498d1400e8e194",
+      "article": "Newcastle_upon_Tyne",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "49a025b4f1ead580f617c793c89f5524a92badfa4819fa7f1f7d513b472174a5"
+    },
+    {
+      "id": "57378862c3c5551400e51f21",
+      "article": "Force",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "899457b2dc8b25c6d6540fc1109adf8db3b3f52a9261a88638a4782ffe71c1c9"
+    },
+    {
+      "id": "5710f4b8b654c5140001fa45",
+      "article": "Huguenot",
+      "em": 0,
+      "f1": 0.46153846153846156,
+      "text_hash": "3f1ca2d36aa921323e1a630507f0276387a545ee618860188452721fec794330"
+    },
+    {
+      "id": "5733d3cb4776f419006612ea",
+      "article": "French_and_Indian_War",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "1d0c32d56ee56840603a451d1bf655ef36b78f44cc2f906d158128368f1a0cf1"
+    },
+    {
+      "id": "57281ab63acd2414000df493",
+      "article": "Jacksonville,_Florida",
+      "em": 0,
+      "f1": 0.2222222222222222,
+      "text_hash": "04c9ce14639c00e381c6ae7d8c18d42a679bb82722629880d76cb956d29b8158"
+    },
+    {
+      "id": "56f87000aef2371900626071",
+      "article": "Martin_Luther",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "2a790e558d16afee5ecba694d347b987eed79ad3357b19f7b9b0c4c3e21a7827"
+    },
+    {
+      "id": "5725e1c4271a42140099d2d7",
+      "article": "Fresno,_California",
+      "em": 0,
+      "f1": 0.25,
+      "text_hash": "45825524ba6ef592c7b7ef93f702aeeb76497230fd8ffad8ac13ed46f078c3d9"
+    },
+    {
+      "id": "572867d72ca10214002da2fc",
+      "article": "Yuan_dynasty",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "ed594c879c0e802447ba3840b7458291fa616a9f78f0c9c24bc8ce5ad01c5263"
+    },
+    {
+      "id": "5727213c708984140094da35",
+      "article": "Civil_disobedience",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "2d54be250255c0c7bbf9d4b77c15fce10ba884cc0d3a4fdcb7049f3953ee5214"
+    },
+    {
+      "id": "5733fd66d058e614000b6735",
+      "article": "French_and_Indian_War",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "cd237f216337ed1d5ec625ba0f930dc97efef0754c5db8545df41240e857a93d"
+    },
+    {
+      "id": "56e17a7ccd28a01900c679a1",
+      "article": "Computational_complexity_theory",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "aae668886564dac2cfb8c111c5a59a111817d3c6a83d5d93acf7e36973256ff9"
+    },
+    {
+      "id": "5711623e50c2381900b54ab9",
+      "article": "Steam_engine",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "66dbae68e4f498ba668b52b481891465277f250cd3cb3ced6c14144dbfae52fb"
+    },
+    {
+      "id": "571cd3b55efbb31900334e03",
+      "article": "Oxygen",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "3906fc8f5790198fd32dc9bbd0418b1aaa491943c241c2192cc494081a87f758"
+    },
+    {
+      "id": "57286bb84b864d19001649c8",
+      "article": "Yuan_dynasty",
+      "em": 0,
+      "f1": 0.10526315789473684,
+      "text_hash": "9a547253c97b198cbffb19184514f88e986c5e9ea043f7eee5a6c89c1971d4b7"
+    },
+    {
+      "id": "573092088ab72b1400f9c595",
+      "article": "Imperialism",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "249a4ff14552f6e7d410b58d361a6a4a26806b090cc19211f1f7ceda448ee9dd"
+    },
+    {
+      "id": "572663a9f1498d1400e8ddf2",
+      "article": "Geology",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "577ae71fc6d1921c5c1c3de639054a33fb85c44b7f01b582a82dd7b0d70f971a"
+    },
+    {
+      "id": "57296f293f37b319004783a3",
+      "article": "Prime_number",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "dccc5d01dabcd1c0b9fa89c91e7f4bde603121ee0172b4ff394e6bb30d295e41"
+    },
+    {
+      "id": "57096c95200fba1400367fbb",
+      "article": "Sky_(United_Kingdom)",
+      "em": 1,
+      "f1": 1.0,
+      "text_hash": "ba024856e4ecc448a30d2354c2c3878cc97d8f598ef96cc1e2f6855d06cde8c0"
+    },
+    {
+      "id": "5725c123271a42140099d131",
+      "article": "Apollo_program",
+      "em": 1,
+      "f1": 1.0,
+      "text_hash": "765a7214a0670ca5657716739e94f7d447e799d3ce54439fbfbee23da676ea7f"
+    },
+    {
+      "id": "5726398589a1e219009ac58b",
+      "article": "Packet_switching",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "38178a20b470cfd18299fb1593dd4ba706f1a83321dac051d01086efd8b7a96f"
+    },
+    {
+      "id": "57332c1e4776f4190066073a",
+      "article": "Warsaw",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "d67cec4d103e8cfa81ab04d712efec71b7303917c076bd5df4a682437c308170"
+    },
+    {
+      "id": "5726d4a45951b619008f7f69",
+      "article": "Victoria_and_Albert_Museum",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "e26a022fb038e60c6204e6b7dfc395052a22658386e9a8b5e56152b51f10d37e"
+    },
+    {
+      "id": "572a1a5c6aef051400155284",
+      "article": "Economic_inequality",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "19ea43ab23d5a26a608612b788398a527a326613af17e48dc93e8eb1d9ffcd2d"
+    },
+    {
+      "id": "5727d6154b864d1900163e34",
+      "article": "Harvard_University",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "5101c9638b2d2781151db487a22ab4407af938151d891f67c126136f30a0aae9"
+    },
+    {
+      "id": "5728501aff5b5019007da166",
+      "article": "University_of_Chicago",
+      "em": 0,
+      "f1": 0.35294117647058826,
+      "text_hash": "412094c7c0b7e5eece1423f91000d36f55b912c5faf9e0d1ef14a4f839e9e003"
+    },
+    {
+      "id": "57111b95a58dae1900cd6c50",
+      "article": "Huguenot",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "585012a4a2732e33eef698eef447d240e3b31350f17c7d5da4f03a0cd70d27e6"
+    },
+    {
+      "id": "5729276c1d046914007790d7",
+      "article": "Kenya",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "09b259b80740faa642a48c58cb87ddc11c0c20ea80bd598ba6ec3442cab2ff1f"
+    },
+    {
+      "id": "57299a6f6aef051400155016",
+      "article": "Prime_number",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "dccc5d01dabcd1c0b9fa89c91e7f4bde603121ee0172b4ff394e6bb30d295e41"
+    },
+    {
+      "id": "57268bb25951b619008f7645",
+      "article": "Newcastle_upon_Tyne",
+      "em": 0,
+      "f1": 0.5,
+      "text_hash": "be618b93a8fe9af73430ca93ef5f89defc305d17b6f606d66638d363bc0ca47b"
+    },
+    {
+      "id": "57275573708984140094dc45",
+      "article": "American_Broadcasting_Company",
+      "em": 0,
+      "f1": 0.2857142857142857,
+      "text_hash": "44528239e59d0077f235d1c916bd49f765242ff951d701d16ce5a81f39251bb9"
+    },
+    {
+      "id": "5733ffa7d058e614000b674f",
+      "article": "French_and_Indian_War",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "66dbae68e4f498ba668b52b481891465277f250cd3cb3ced6c14144dbfae52fb"
+    },
+    {
+      "id": "56f8507fa6d7ea1400e1754b",
+      "article": "Martin_Luther",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "9891b237df8b36b37205316a8e9a05b2a006cc36ef98e11e4e268b10389a1bd5"
+    },
+    {
+      "id": "570d32e4fed7b91900d45d01",
+      "article": "Victoria_(Australia)",
+      "em": 0,
+      "f1": 0.23529411764705882,
+      "text_hash": "8703ecce6aeb65301174064a423762fae192e55d1b74b2c68ca31c04b455ac6f"
+    },
+    {
+      "id": "57272dd55951b619008f8697",
+      "article": "Genghis_Khan",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "d8027701a072f932221eef09e69a82f6947b0260b9863c0e327f785faf722e80"
+    },
+    {
+      "id": "572745c6708984140094db9a",
+      "article": "Construction",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "cf5053955113d725f32fbf41e07ca974ca99a858053ff32bf12843565045a7bc"
+    },
+    {
+      "id": "5727fed73acd2414000df1a1",
+      "article": "Doctor_Who",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "db52f23e2b5fae1fc4c7e582ce3b12bcdfe2f8a91936ee3123239edf0de4f6aa"
+    },
+    {
+      "id": "572654e2708984140094c2b7",
+      "article": "Black_Death",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "ad9704625eb1699f014dbb4c6540d9018f3319317a486e7a8d3914ad5c40f30f"
+    },
+    {
+      "id": "57287e512ca10214002da3f8",
+      "article": "Yuan_dynasty",
+      "em": 0,
+      "f1": 0.2857142857142857,
+      "text_hash": "531dc6e1bcc4e6988d15908c5f40acf4b72448e297131e17bf034ca8e4b54687"
+    },
+    {
+      "id": "5726431aec44d21400f3dd13",
+      "article": "Packet_switching",
+      "em": 0,
+      "f1": 0.1111111111111111,
+      "text_hash": "0e3752f9d5efedbd55e0750344761078bce05f9cc6e03454f833ea9f2adad2d7"
+    },
+    {
+      "id": "5726e06df1498d1400e8ee52",
+      "article": "Victoria_and_Albert_Museum",
+      "em": 0,
+      "f1": 0.2857142857142857,
+      "text_hash": "5d83a87062d2cef2d5b452d12a74a7c45edf87e6074dc1e14ce48f5ce9b15e8c"
+    },
+    {
+      "id": "57283db6ff5b5019007d9fbc",
+      "article": "University_of_Chicago",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "c78f6c8655d8dd17a111ae587656ab30673ecb64c920a5eaff539cc07d45c3db"
+    },
+    {
+      "id": "57269b165951b619008f77b3",
+      "article": "Newcastle_upon_Tyne",
+      "em": 0,
+      "f1": 0.2857142857142857,
+      "text_hash": "a88315420863bdec51756ff9ac7317f4eb8ae0c85fe8b4e6d5e63335876ff2b8"
+    },
+    {
+      "id": "5725b76389a1e219009abd4a",
+      "article": "1973_oil_crisis",
+      "em": 0,
+      "f1": 0.3333333333333333,
+      "text_hash": "fed41fefe3cdb230efa60434259b5552d58ba05526c5ff26a9d33be7f0fd3695"
+    },
+    {
+      "id": "57111428b654c5140001faff",
+      "article": "Huguenot",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "cb8f1f1b6e3fe2fa8bf0beb4e618090422952995332e4c0ac78064c1848f4fbd"
+    },
+    {
+      "id": "5725f8f5ec44d21400f3d7b1",
+      "article": "Fresno,_California",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "def5fdb06eafd5d7647d54c1cd0929e4e3f7f641370a159179101d76e0bd1901"
+    },
+    {
+      "id": "56f7c651aef2371900625bf5",
+      "article": "Martin_Luther",
+      "em": 1,
+      "f1": 1.0,
+      "text_hash": "a659b60d246dce8d4865d45673963de83d0e49a57e8559da98581c2bc5d7d97f"
+    },
+    {
+      "id": "57266e72f1498d1400e8df8c",
+      "article": "Geology",
+      "em": 0,
+      "f1": 0.2857142857142857,
+      "text_hash": "45a58233b5a455501d11df701570ecf85ccf8463085a5c5efe8df0fd52cad527"
+    },
+    {
+      "id": "572987e46aef051400154fa2",
+      "article": "Prime_number",
+      "em": 0,
+      "f1": 0.11764705882352941,
+      "text_hash": "b3c9797b81afb4b6a1a0142d048c7200b150b8f031b2e34eb307ba65ff77a369"
+    },
+    {
+      "id": "57332562d058e614000b5730",
+      "article": "Warsaw",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "a9e3ab9afcfcb5dd2d1ef8f307d5fc3f984bce0e36d1087ac248d9620e016319"
+    },
+    {
+      "id": "5725c41eec44d21400f3d50b",
+      "article": "Amazon_rainforest",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "ae3e2f9d45c4e3d1691755203cd2eeb95fe1ea10d765076728cd7912f0db430d"
+    },
+    {
+      "id": "572917ff6aef051400154a5e",
+      "article": "Kenya",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "65167d0715628dc9d4893fb5dab59c3373975c110106d1b9b1623ac07bd7dcca"
+    },
+    {
+      "id": "572822233acd2414000df555",
+      "article": "Civil_disobedience",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "67dd3eca34af27efca5f6d821eaa8059c4be683e429d0727302b0a7ecfe2f301"
+    },
+    {
+      "id": "5725bdbe38643c19005acc39",
+      "article": "Ctenophora",
+      "em": 0,
+      "f1": 0.3333333333333333,
+      "text_hash": "5c97862c35108b1043b19eed7d8bd6816ae96f36ace47c817b2b5093a286cb3c"
+    },
+    {
+      "id": "56f86b44a6d7ea1400e175f5",
+      "article": "Martin_Luther",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "a0e5d9f191820feed18b936989a0be887f3110c32568f4b958d70b31c1b63d27"
+    },
+    {
+      "id": "5727d3843acd2414000ded69",
+      "article": "Harvard_University",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+    },
+    {
+      "id": "5725d403ec44d21400f3d65b",
+      "article": "Apollo_program",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "5d3ea9dd4acf03c0b8fbabbc33cba69bdea534cd1c1c41958138402ca2130b66"
+    },
+    {
+      "id": "572856beff5b5019007da190",
+      "article": "University_of_Chicago",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "66dbae68e4f498ba668b52b481891465277f250cd3cb3ced6c14144dbfae52fb"
+    },
+    {
+      "id": "56e1b62ecd28a01900c67aa3",
+      "article": "Computational_complexity_theory",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "336074805fc853987abe6f7fe3ad97a6a6f3077a16391fec744f671a015fbd7e"
+    },
+    {
+      "id": "57265f605951b619008f70db",
+      "article": "Geology",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "53e292c8cb0a3569df2ecf5bdc52258025ec2ed1ad87532ffdb1ce1986eb6333"
+    },
+    {
+      "id": "57296cb21d04691400779403",
+      "article": "Chloroplast",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "25649af1b75a220e4176850187797df2b4abf9ee9aa0da976411216f16f970fe"
+    },
+    {
+      "id": "5706139252bb891400689864",
+      "article": "Southern_California",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "face7531a048b672a25f9d299dfb2274df6653ed7247be5f96a1f42136773771"
+    },
+    {
+      "id": "572800b03acd2414000df1f1",
+      "article": "Doctor_Who",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918"
+    },
+    {
+      "id": "57293b843f37b31900478133",
+      "article": "Intergovernmental_Panel_on_Climate_Change",
+      "em": 1,
+      "f1": 1.0,
+      "text_hash": "3d62691ce6982f59e0b02fdaaecba5fa3ffdfcacc21904ab4049beef0f7dd99a"
+    },
+    {
+      "id": "572fbea404bcaa1900d76c5b",
+      "article": "Scottish_Parliament",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "161b085c0e1f7f4bd12b58791a90d8592916b945badafd04f865a3d3e868bb48"
+    },
+    {
+      "id": "57274eca5951b619008f87ff",
+      "article": "Private_school",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "66dbae68e4f498ba668b52b481891465277f250cd3cb3ced6c14144dbfae52fb"
+    },
+    {
+      "id": "5730ac782461fd1900a9cf73",
+      "article": "Imperialism",
+      "em": 0,
+      "f1": 0.2857142857142857,
+      "text_hash": "ca68100673c0e0f0073e3a84a3136548386d16f6aa1fc5c5ba1c39c4b5321705"
+    },
+    {
+      "id": "57280fd3ff5b5019007d9c26",
+      "article": "Jacksonville,_Florida",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "9efa44c16a4458dd9b55ffd9aa15e7759d984f969860021e4ea8d789180a5992"
+    },
+    {
+      "id": "5728facd4b864d1900165170",
+      "article": "Civil_disobedience",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "b7f55cf29b20244f0d1cbc21dda5bf54f314beec69296bbd3256ead7eb833c82"
+    },
+    {
+      "id": "56bec5233aeaaa14008c93cf",
+      "article": "Super_Bowl_50",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "611b0ede3cdffa89b5a919cf4b71cec2b6d6813489279798108ebe7a824fa1a4"
+    },
+    {
+      "id": "5728de0e2ca10214002da9dc",
+      "article": "Kenya",
+      "em": 1,
+      "f1": 1.0,
+      "text_hash": "16483ee69d8740609947417601985451fce674f30777c24b2227b35ea3cbeb34"
+    },
+    {
+      "id": "570d35b7b3d812140066d54d",
+      "article": "Victoria_(Australia)",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "64bc731a7b5128d3baa988c9e01535ba50de320491f7350ac7c6689a0f0ba0f4"
+    },
+    {
+      "id": "5729046aaf94a219006a9f4d",
+      "article": "Kenya",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "6f318c76d72748221cd34ca92abc3b46dc0c49986096eca7f8e5e701d6e88bf1"
+    },
+    {
+      "id": "5733f9fa4776f4190066161f",
+      "article": "French_and_Indian_War",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "94211bd9a0cde6751aadadda66986c761a5d648b10bb63a563596da4dfc7a849"
+    },
+    {
+      "id": "572647935951b619008f6ec9",
+      "article": "Black_Death",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "0606d4eea2620e476947df66463acc5de47cd8693e3a2e5031d6d35d0c44e9a7"
+    },
+    {
+      "id": "5730b1022461fd1900a9cfa4",
+      "article": "Imperialism",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "662d303da63f89f5ad8168eec0491913f2c15a44b0b89db2f1164863e7657922"
+    },
+    {
+      "id": "5726b6e05951b619008f7b99",
+      "article": "Victoria_and_Albert_Museum",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "fe1d9c7db3762da63c17852f7652e3d4a73154f90bcd90474550c7a552d3d0bf"
+    },
+    {
+      "id": "5727ed2e3acd2414000df001",
+      "article": "Economic_inequality",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "1ce34dc08433cbb6b1e8770c69d86f0ca490d4c0cb81cafc155ee000990d8485"
+    },
+    {
+      "id": "572683f95951b619008f7525",
+      "article": "Geology",
+      "em": 1,
+      "f1": 1.0,
+      "text_hash": "f2f6ac3ee1ffc36a3c1eaa5115c4b512e7790a4a734dd32957b520e41d192f32"
+    },
+    {
+      "id": "572810ec2ca10214002d9d06",
+      "article": "Jacksonville,_Florida",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "95434f8eee6f07a22f4ee6be4068692175d04c6b0242e9b440674bbf1c7e3b6f"
+    },
+    {
+      "id": "57286b003acd2414000df9c1",
+      "article": "Yuan_dynasty",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "a6ccff524c4bc30237a0283925bec3290f8a8684d925eea631a4c3747c41d235"
+    },
+    {
+      "id": "5726d8bd708984140094d35b",
+      "article": "Pharmacy",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "1c1158b205acc3bac93e6d1a6a12a448ce14c75fe37bbc87d898b28ab647bc40"
+    },
+    {
+      "id": "5725f6e138643c19005acf19",
+      "article": "Fresno,_California",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "e96dfe5e8ed73fe28a2172cdd61d01dab0cd3b5037a5744463e78e17610b66c0"
+    },
+    {
+      "id": "5726c19add62a815002e8f8a",
+      "article": "European_Union_law",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "f1cfa5ebb149e8099d561aae57beed6c68f990f45a910ea9d7b460dbcc5350be"
+    },
+    {
+      "id": "56becaf93aeaaa14008c9481",
+      "article": "Super_Bowl_50",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "66dbae68e4f498ba668b52b481891465277f250cd3cb3ced6c14144dbfae52fb"
+    },
+    {
+      "id": "5726a14c708984140094cc51",
+      "article": "European_Union_law",
+      "em": 0,
+      "f1": 0.1111111111111111,
+      "text_hash": "d3d8deda65ccdcf48b9b3f193f61a1670be5255d16f139df9a3f5afdd82a9319"
+    },
+    {
+      "id": "57264f18f1498d1400e8dbae",
+      "article": "Black_Death",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "c8532d180d40944a2b8f274d798131864546fdb5857571f0d4368cd67dc56d31"
+    },
+    {
+      "id": "5730b7ce069b5314008322c3",
+      "article": "Imperialism",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "a5df78d6c3c8a4716ab2f0834aa6a743454992392e0c0784c5186d462791b38b"
+    },
+    {
+      "id": "5729f39a6aef05140015514c",
+      "article": "Immune_system",
+      "em": 0,
+      "f1": 0.3,
+      "text_hash": "4dd23ea9ddc89e18b62aa915bb9d8215ee86307f1b6fadc6809907dffbc810de"
+    },
+    {
+      "id": "57107a3ea58dae1900cd69df",
+      "article": "Huguenot",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "263f194ca2d89a8c8c494dad2f381471e7b86f6f32e637310e2591a868e30853"
+    },
+    {
+      "id": "571c9074dd7acb1400e4c100",
+      "article": "Oxygen",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "4adf8f4791cc56c8be18a198614f7ef78171c427919b6326b6d8d1aea3286013"
+    },
+    {
+      "id": "572763a8708984140094dcd9",
+      "article": "American_Broadcasting_Company",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "7889435366ef404679a2f766c8895f80507e2eb7d0670c697f1995740b72fbac"
+    },
+    {
+      "id": "5727311d5951b619008f86ab",
+      "article": "Genghis_Khan",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "fa3cfb3f1bb823aa9501f88f1f95f732ee6fef2c3a48be7f1d38037b216a549f"
+    },
+    {
+      "id": "5725b81b271a42140099d097",
+      "article": "Amazon_rainforest",
+      "em": 0,
+      "f1": 0.4,
+      "text_hash": "49d2dc07acd9eff540ded01867adfbcbc4139f5fd7cb0eed6c717edb10ffa8fd"
+    },
+    {
+      "id": "57293e983f37b3190047818b",
+      "article": "Intergovernmental_Panel_on_Climate_Change",
+      "em": 0,
+      "f1": 0.6666666666666666,
+      "text_hash": "184af69f176d4c873e44cdfcfd84efb9ba734e830c547df1484ce2a3fcbc1075"
+    },
+    {
+      "id": "57113639a58dae1900cd6d18",
+      "article": "Steam_engine",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "1f790887e4f37b888855dc2cfb26271e807db61e0bb338646a703cb896dcb492"
+    },
+    {
+      "id": "57268da7f1498d1400e8e39c",
+      "article": "Ctenophora",
+      "em": 0,
+      "f1": 0.18181818181818182,
+      "text_hash": "d61b5eb4d801723fcb6eefda3a05e09b6172fca5a03497b6594a19851fa1a269"
+    },
+    {
+      "id": "5726f96ddd62a815002e9698",
+      "article": "Pharmacy",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "eedbe6d96c36d76741be4fcacf11bc2a1a6239536c089d623ab1007494ba997b"
+    },
+    {
+      "id": "5726ed12708984140094d645",
+      "article": "American_Broadcasting_Company",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "29a55db87eab5e81e6bf9f8087a1f33dc065a8ad01364b9d9d9fd0ab3d31f508"
+    },
+    {
+      "id": "57264b1ddd62a815002e80a0",
+      "article": "Ctenophora",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "55b4c022cac04f7ad3c120ad3c5b5cffdef6c30edfb5917b1592e73cd4dbb798"
+    },
+    {
+      "id": "57264c42dd62a815002e80c6",
+      "article": "Black_Death",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "950f82478d2c2e5541875fc08198bc879a384b2ee2fef85b527078df2a940d6d"
+    },
+    {
+      "id": "57302ad804bcaa1900d772af",
+      "article": "Islamism",
+      "em": 0,
+      "f1": 0.6666666666666666,
+      "text_hash": "1011f2e0b2312d9679d12af67f541167783f70820d38286a8949b84c4e0c4505"
+    },
+    {
+      "id": "5726bc505951b619008f7c79",
+      "article": "Victoria_and_Albert_Museum",
+      "em": 0,
+      "f1": 0.0,
+      "text_hash": "f01b1d8b19830d2ed1d592a6564175a693f51e38e1fd96bd4999a072fc45c6da"
+    },
+    {
+      "id": "5726ace8dd62a815002e8c9e",
+      "article": "Victoria_and_Albert_Museum",
+      "em": 0,
+      "f1": 0.11764705882352941,
+      "text_hash": "2b646a8491d9e7c0c26eaa8d7b9d5ccc265404559864525cd23590134d0d5771"
+    }
+  ],
+  "arc": [
+    {
+      "id": "Mercury_7188353",
+      "pred": 3,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -7.973036766052246,
+        -8.490793228149414,
+        -6.492249488830566,
+        -5.792542457580566
+      ]
+    },
+    {
+      "id": "Mercury_400332",
+      "pred": 1,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -5.161569595336914,
+        -4.220376968383789,
+        -5.027534484863281,
+        -4.574360370635986
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2013_4_8",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -5.01304817199707,
+        -4.7058281898498535,
+        -4.926835060119629,
+        -4.567836761474609
+      ]
+    },
+    {
+      "id": "NCEOGA_2013_5_16",
+      "pred": 0,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -14.366044044494629,
+        -15.227494239807129,
+        -15.595810890197754,
+        -15.337861061096191
+      ]
+    },
+    {
+      "id": "TIMSS_2003_4_pg14",
+      "pred": 3,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -7.506638526916504,
+        -5.026227951049805,
+        -5.226491928100586,
+        -3.939915657043457
+      ]
+    },
+    {
+      "id": "Mercury_7168350",
+      "pred": 1,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -15.513920783996582,
+        -6.8007025718688965,
+        -8.422703742980957,
+        -18.658254623413086
+      ]
+    },
+    {
+      "id": "Mercury_7201163",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -6.4352922439575195,
+        -7.226540565490723,
+        -4.484633445739746,
+        -6.729856491088867
+      ]
+    },
+    {
+      "id": "Mercury_SC_408556",
+      "pred": 0,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -5.706943511962891,
+        -5.966573715209961,
+        -6.796234130859375,
+        -6.795004844665527
+      ]
+    },
+    {
+      "id": "Mercury_SC_407608",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -3.1918790340423584,
+        -3.4084951877593994,
+        -3.044393539428711,
+        -3.0671305656433105
+      ]
+    },
+    {
+      "id": "MEA_2013_5_7",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -10.370065689086914,
+        -12.918128967285156,
+        -11.274114608764648,
+        -10.872976303100586
+      ]
+    },
+    {
+      "id": "TIMSS_2003_4_pg8",
+      "pred": 1,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -11.646859169006348,
+        -9.085851669311523,
+        -11.666924476623535,
+        -12.831246376037598
+      ]
+    },
+    {
+      "id": "MCAS_2004_9_21",
+      "pred": 1,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -14.998668670654297,
+        -5.8330559730529785,
+        -15.004497528076172,
+        -16.69900131225586
+      ]
+    },
+    {
+      "id": "MCAS_2006_8_10",
+      "pred": 0,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -5.78883171081543,
+        -8.166088104248047,
+        -12.202415466308594,
+        -6.0337443351745605
+      ]
+    },
+    {
+      "id": "Mercury_SC_401358",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -13.942424774169922,
+        -12.678142547607422,
+        -11.589900970458984,
+        -12.598796844482422
+      ]
+    },
+    {
+      "id": "Mercury_7170853",
+      "pred": 3,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -7.521403789520264,
+        -5.703530311584473,
+        -6.035758972167969,
+        -5.613604545593262
+      ]
+    },
+    {
+      "id": "MCAS_2002_5_7",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -5.987104415893555,
+        -6.580662727355957,
+        -5.93931770324707,
+        -5.630456447601318
+      ]
+    },
+    {
+      "id": "MEAP_2005_8_1",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -4.271302223205566,
+        -7.333653450012207,
+        -5.449583530426025,
+        -5.6737060546875
+      ]
+    },
+    {
+      "id": "Mercury_SC_415350",
+      "pred": 2,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -6.743538856506348,
+        -8.419221878051758,
+        -6.6126532554626465,
+        -7.511533737182617
+      ]
+    },
+    {
+      "id": "Mercury_7222863",
+      "pred": 0,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -7.530436992645264,
+        -12.776118278503418,
+        -7.893871784210205,
+        -11.810297966003418
+      ]
+    },
+    {
+      "id": "Mercury_415085",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -2.050157308578491,
+        -2.144087314605713,
+        -1.8662071228027344,
+        -1.9629967212677002
+      ]
+    },
+    {
+      "id": "MCAS_1999_8_31",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -7.478259086608887,
+        -7.06295919418335,
+        -8.73317813873291,
+        -6.049081802368164
+      ]
+    },
+    {
+      "id": "Mercury_SC_408436",
+      "pred": 1,
+      "gold": 1,
+      "ok": 1,
+      "scores": [
+        -4.951698303222656,
+        -4.18936824798584,
+        -5.769667625427246,
+        -5.735002040863037
+      ]
+    },
+    {
+      "id": "LEAP_2003_8_10393",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -3.329789161682129,
+        -4.310598373413086,
+        -4.790099620819092,
+        -4.397708415985107
+      ]
+    },
+    {
+      "id": "Mercury_7037345",
+      "pred": 0,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -3.6525399684906006,
+        -3.830867290496826,
+        -4.907289028167725,
+        -5.098474025726318
+      ]
+    },
+    {
+      "id": "Mercury_7205468",
+      "pred": 2,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -11.051695823669434,
+        -9.938887596130371,
+        -9.288863182067871,
+        -11.523940086364746
+      ]
+    },
+    {
+      "id": "AKDE&ED_2008_8_18",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -3.4497663974761963,
+        -4.015298843383789,
+        -3.940810203552246,
+        -3.6525089740753174
+      ]
+    },
+    {
+      "id": "Mercury_7246365",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -12.104570388793945,
+        -11.470244407653809,
+        -4.385178565979004,
+        -8.972371101379395
+      ]
+    },
+    {
+      "id": "Mercury_SC_407606",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -4.793033599853516,
+        -4.467255592346191,
+        -3.9302825927734375,
+        -3.003530502319336
+      ]
+    },
+    {
+      "id": "Mercury_416580",
+      "pred": 0,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -4.197383880615234,
+        -7.169771671295166,
+        -7.211068630218506,
+        -7.068519592285156
+      ]
+    },
+    {
+      "id": "Mercury_LBS10778",
+      "pred": 2,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -3.128380298614502,
+        -4.548323631286621,
+        -2.6563801765441895,
+        -3.1079695224761963
+      ]
+    },
+    {
+      "id": "Mercury_SC_402094",
+      "pred": 1,
+      "gold": 1,
+      "ok": 1,
+      "scores": [
+        -9.062285423278809,
+        -7.964725494384766,
+        -9.004093170166016,
+        -9.063736915588379
+      ]
+    },
+    {
+      "id": "Mercury_7097440",
+      "pred": 3,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -3.7795445919036865,
+        -3.5258424282073975,
+        -3.000720977783203,
+        -2.928074836730957
+      ]
+    },
+    {
+      "id": "MDSA_2013_8_33",
+      "pred": 1,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -7.609619140625,
+        -6.38137149810791,
+        -7.4482574462890625,
+        -6.9845757484436035
+      ]
+    },
+    {
+      "id": "MDSA_2009_8_36",
+      "pred": 1,
+      "gold": 1,
+      "ok": 1,
+      "scores": [
+        -6.629432201385498,
+        -4.995776653289795,
+        -5.8208160400390625,
+        -5.6092987060546875
+      ]
+    },
+    {
+      "id": "ACTAAP_2008_7_7",
+      "pred": 0,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -6.3071208000183105,
+        -6.736302375793457,
+        -6.3303680419921875,
+        -6.465599060058594
+      ]
+    },
+    {
+      "id": "Mercury_417472",
+      "pred": 2,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -5.261361598968506,
+        -5.388346195220947,
+        -5.034865856170654,
+        -5.080527305603027
+      ]
+    },
+    {
+      "id": "ACTAAP_2010_5_9",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -4.207523345947266,
+        -4.988303184509277,
+        -4.594579219818115,
+        -4.834673881530762
+      ]
+    },
+    {
+      "id": "Mercury_7269098",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -6.408633708953857,
+        -4.972007751464844,
+        -4.67210054397583,
+        -3.5737321376800537
+      ]
+    },
+    {
+      "id": "CSZ_2005_5_CSZ20517",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -7.667598724365234,
+        -7.880776405334473,
+        -7.003566741943359,
+        -6.882222652435303
+      ]
+    },
+    {
+      "id": "MCAS_2010_8_12013",
+      "pred": 0,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -4.471768856048584,
+        -4.671364784240723,
+        -4.796534538269043,
+        -4.691622734069824
+      ]
+    },
+    {
+      "id": "Mercury_7145548",
+      "pred": 3,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -4.570616245269775,
+        -3.6689207553863525,
+        -3.345064163208008,
+        -3.0616981983184814
+      ]
+    },
+    {
+      "id": "MCAS_2004_8_5",
+      "pred": 3,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -10.656575202941895,
+        -13.333714485168457,
+        -10.853570938110352,
+        -9.620105743408203
+      ]
+    },
+    {
+      "id": "Mercury_7110303",
+      "pred": 1,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -5.4127197265625,
+        -4.387465476989746,
+        -5.4536614418029785,
+        -4.762901306152344
+      ]
+    },
+    {
+      "id": "MCAS_1999_4_32",
+      "pred": 1,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -7.897664546966553,
+        -4.9143242835998535,
+        -5.555784702301025,
+        -5.818359375
+      ]
+    },
+    {
+      "id": "Mercury_7217875",
+      "pred": 3,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -14.698676109313965,
+        -13.806891441345215,
+        -14.29437255859375,
+        -12.5501708984375
+      ]
+    },
+    {
+      "id": "MCAS_2004_9_7",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -5.036423206329346,
+        -5.114960670471191,
+        -4.254312515258789,
+        -5.047118663787842
+      ]
+    },
+    {
+      "id": "Mercury_7043890",
+      "pred": 2,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -3.6962013244628906,
+        -2.8337903022766113,
+        -2.6639084815979004,
+        -3.7987215518951416
+      ]
+    },
+    {
+      "id": "Mercury_SC_407227",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -3.8373782634735107,
+        -5.015251159667969,
+        -4.568540096282959,
+        -3.7053112983703613
+      ]
+    },
+    {
+      "id": "Mercury_SC_405090",
+      "pred": 3,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -4.150733947753906,
+        -5.9735894203186035,
+        -4.975191116333008,
+        -3.8504629135131836
+      ]
+    },
+    {
+      "id": "Mercury_406955",
+      "pred": 1,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -3.572453498840332,
+        -2.4415323734283447,
+        -3.3139543533325195,
+        -3.9448933601379395
+      ]
+    },
+    {
+      "id": "Mercury_7004008",
+      "pred": 3,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -6.158029556274414,
+        -7.213088035583496,
+        -5.798779487609863,
+        -4.333730220794678
+      ]
+    },
+    {
+      "id": "Mercury_400715",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -13.588397979736328,
+        -13.73727798461914,
+        -12.811817169189453,
+        -15.250537872314453
+      ]
+    },
+    {
+      "id": "VASoL_2007_5_31",
+      "pred": 3,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -6.153146743774414,
+        -6.177389144897461,
+        -5.601044178009033,
+        -5.51104736328125
+      ]
+    },
+    {
+      "id": "Mercury_LBS10577",
+      "pred": 1,
+      "gold": 1,
+      "ok": 1,
+      "scores": [
+        -5.821505069732666,
+        -5.524216651916504,
+        -6.739039421081543,
+        -7.247550964355469
+      ]
+    },
+    {
+      "id": "Mercury_7015925",
+      "pred": 0,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -5.420278072357178,
+        -6.329368591308594,
+        -6.924641132354736,
+        -9.441862106323242
+      ]
+    },
+    {
+      "id": "Mercury_7154228",
+      "pred": 2,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -10.115880966186523,
+        -10.009679794311523,
+        -3.241905689239502,
+        -4.028889179229736
+      ]
+    },
+    {
+      "id": "Mercury_SC_408881",
+      "pred": 3,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -13.764338493347168,
+        -14.92475414276123,
+        -15.00965404510498,
+        -12.624347686767578
+      ]
+    },
+    {
+      "id": "NCEOGA_2013_5_13",
+      "pred": 3,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -3.5511231422424316,
+        -3.3525493144989014,
+        -4.092267036437988,
+        -3.160378932952881
+      ]
+    },
+    {
+      "id": "Mercury_404107",
+      "pred": 2,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -9.504243850708008,
+        -12.239520072937012,
+        -5.147643566131592,
+        -12.5548734664917
+      ]
+    },
+    {
+      "id": "Mercury_SC_400843",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -11.990342140197754,
+        -12.605423927307129,
+        -12.455994606018066,
+        -15.384110450744629
+      ]
+    },
+    {
+      "id": "MCAS_2000_8_23",
+      "pred": 3,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -3.9954347610473633,
+        -3.877197742462158,
+        -4.345503330230713,
+        -3.3942012786865234
+      ]
+    },
+    {
+      "id": "Mercury_7235673",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -4.435670375823975,
+        -5.2336015701293945,
+        -6.924511432647705,
+        -5.442944049835205
+      ]
+    },
+    {
+      "id": "CSZ_2008_5_CSZ10233",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -3.939401149749756,
+        -4.64647912979126,
+        -4.096525192260742,
+        -3.037473201751709
+      ]
+    },
+    {
+      "id": "Mercury_178308",
+      "pred": 3,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -8.86882495880127,
+        -8.232095718383789,
+        -5.103970050811768,
+        -5.039469242095947
+      ]
+    },
+    {
+      "id": "MDSA_2009_8_29",
+      "pred": 3,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -16.767457962036133,
+        -14.652666091918945,
+        -14.676210403442383,
+        -5.3808417320251465
+      ]
+    },
+    {
+      "id": "Mercury_400099",
+      "pred": 3,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -18.438798904418945,
+        -8.135355949401855,
+        -9.837615966796875,
+        -5.533620357513428
+      ]
+    },
+    {
+      "id": "Mercury_SC_416124",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -8.72220516204834,
+        -5.936818599700928,
+        -4.924631595611572,
+        -6.698228359222412
+      ]
+    },
+    {
+      "id": "Mercury_SC_402044",
+      "pred": 0,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -3.932666778564453,
+        -4.036407470703125,
+        -4.642976760864258,
+        -6.073099136352539
+      ]
+    },
+    {
+      "id": "Mercury_7138425",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -15.519938468933105,
+        -13.12000560760498,
+        -11.983302116394043,
+        -10.414576530456543
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2010_8_30",
+      "pred": 2,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -4.080061435699463,
+        -4.471257209777832,
+        -3.890353202819824,
+        -4.329957962036133
+      ]
+    },
+    {
+      "id": "MCAS_2004_8_2",
+      "pred": 3,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -4.300585746765137,
+        -4.295016288757324,
+        -4.973405361175537,
+        -3.8563742637634277
+      ]
+    },
+    {
+      "id": "Mercury_7220973",
+      "pred": 2,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -5.549468517303467,
+        -6.629642486572266,
+        -4.1358232498168945,
+        -7.066932678222656
+      ]
+    },
+    {
+      "id": "Mercury_SC_413631",
+      "pred": 1,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -4.1998443603515625,
+        -3.8612194061279297,
+        -4.774917125701904,
+        -3.947908401489258
+      ]
+    },
+    {
+      "id": "Mercury_7228690",
+      "pred": 3,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -6.952916622161865,
+        -6.663066864013672,
+        -6.6898698806762695,
+        -5.416131973266602
+      ]
+    },
+    {
+      "id": "Mercury_SC_400031",
+      "pred": 2,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -6.413008689880371,
+        -6.051165580749512,
+        -4.589282035827637,
+        -4.804240703582764
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2013_4_13",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -15.309473037719727,
+        -16.565927505493164,
+        -6.879760265350342,
+        -15.306238174438477
+      ]
+    },
+    {
+      "id": "Mercury_7166950",
+      "pred": 3,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -6.102578163146973,
+        -5.114492893218994,
+        -4.065217018127441,
+        -3.886899948120117
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2013_4_24",
+      "pred": 2,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -4.661082744598389,
+        -5.007429122924805,
+        -4.29764461517334,
+        -5.7989091873168945
+      ]
+    },
+    {
+      "id": "TIMSS_1995_8_K15",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -8.026119232177734,
+        -7.354561805725098,
+        -5.2969489097595215,
+        -5.039865493774414
+      ]
+    },
+    {
+      "id": "Mercury_SC_LBS11008",
+      "pred": 0,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -4.932516098022461,
+        -8.178579330444336,
+        -7.7847795486450195,
+        -8.295328140258789
+      ]
+    },
+    {
+      "id": "Mercury_7245245",
+      "pred": 0,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -8.908063888549805,
+        -10.969484329223633,
+        -10.160356521606445,
+        -10.107028007507324
+      ]
+    },
+    {
+      "id": "Mercury_SC_401307",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -4.076248645782471,
+        -4.266899585723877,
+        -3.242687940597534,
+        -4.0066094398498535
+      ]
+    },
+    {
+      "id": "MDSA_2012_8_35",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -3.712618112564087,
+        -3.9308292865753174,
+        -3.8604302406311035,
+        -2.628234386444092
+      ]
+    },
+    {
+      "id": "Mercury_SC_LBS10784",
+      "pred": 0,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -8.523152351379395,
+        -15.47827434539795,
+        -15.619682312011719,
+        -9.176122665405273
+      ]
+    },
+    {
+      "id": "ACTAAP_2011_5_14",
+      "pred": 2,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -13.473563194274902,
+        -8.402839660644531,
+        -5.231907844543457,
+        -8.892715454101562
+      ]
+    },
+    {
+      "id": "Mercury_7238893",
+      "pred": 1,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -7.282402992248535,
+        -3.8840317726135254,
+        -4.549707889556885,
+        -6.656512260437012
+      ]
+    },
+    {
+      "id": "Mercury_7001715",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -6.712408065795898,
+        -6.87460470199585,
+        -8.20576000213623,
+        -4.623775482177734
+      ]
+    },
+    {
+      "id": "MDSA_2008_8_25",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -7.629738807678223,
+        -7.29022216796875,
+        -4.2452874183654785,
+        -4.365753650665283
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2013_8_19",
+      "pred": 2,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -9.746233940124512,
+        -7.953318119049072,
+        -4.837470531463623,
+        -10.883227348327637
+      ]
+    },
+    {
+      "id": "Mercury_415686",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -7.179238319396973,
+        -6.598541736602783,
+        -6.680341720581055,
+        -6.340430736541748
+      ]
+    },
+    {
+      "id": "LEAP__7_10346",
+      "pred": 3,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -4.163687705993652,
+        -4.693487167358398,
+        -4.980180263519287,
+        -3.8395333290100098
+      ]
+    },
+    {
+      "id": "Mercury_7077648",
+      "pred": 3,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -10.038684844970703,
+        -10.494159698486328,
+        -13.840824127197266,
+        -6.860877513885498
+      ]
+    },
+    {
+      "id": "MCAS_2000_4_29",
+      "pred": 1,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -6.425320625305176,
+        -4.311851501464844,
+        -4.372716903686523,
+        -5.765353202819824
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2012_8_32",
+      "pred": 3,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -12.192909240722656,
+        -6.796958923339844,
+        -20.39061737060547,
+        -4.955580711364746
+      ]
+    },
+    {
+      "id": "Mercury_SC_401331",
+      "pred": 1,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -6.028017997741699,
+        -6.026269435882568,
+        -8.175300598144531,
+        -6.907954216003418
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2012_4_21",
+      "pred": 0,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -3.568012237548828,
+        -4.209067344665527,
+        -3.79500150680542,
+        -3.889474391937256
+      ]
+    },
+    {
+      "id": "ACTAAP_2012_7_2",
+      "pred": 2,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -14.95005989074707,
+        -14.578393936157227,
+        -14.289178848266602,
+        -14.68925666809082
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2013_4_10",
+      "pred": 1,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -7.376943111419678,
+        -6.452054977416992,
+        -11.510485649108887,
+        -13.105135917663574
+      ]
+    },
+    {
+      "id": "MCAS_2003_8_28",
+      "pred": 1,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -7.3542351722717285,
+        -4.522047519683838,
+        -4.681919574737549,
+        -5.653205871582031
+      ]
+    },
+    {
+      "id": "MCAS_2000_8_2",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -10.08230209350586,
+        -7.1173996925354,
+        -5.7214250564575195,
+        -8.591263771057129
+      ]
+    },
+    {
+      "id": "Mercury_7068600",
+      "pred": 3,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -13.585672378540039,
+        -12.006875991821289,
+        -9.298881530761719,
+        -6.777245044708252
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2010_8_13",
+      "pred": 1,
+      "gold": 1,
+      "ok": 1,
+      "scores": [
+        -13.551887512207031,
+        -4.752830982208252,
+        -11.036163330078125,
+        -11.619712829589844
+      ]
+    },
+    {
+      "id": "VASoL_2009_5_28",
+      "pred": 1,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -6.382068157196045,
+        -4.313477516174316,
+        -7.042784690856934,
+        -5.25568151473999
+      ]
+    },
+    {
+      "id": "Mercury_7137130",
+      "pred": 1,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -4.797622203826904,
+        -4.014768600463867,
+        -4.280189514160156,
+        -5.577131271362305
+      ]
+    },
+    {
+      "id": "Mercury_182928",
+      "pred": 1,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -13.460078239440918,
+        -5.772676467895508,
+        -14.45344066619873,
+        -7.861208438873291
+      ]
+    },
+    {
+      "id": "Mercury_SC_408390",
+      "pred": 2,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -5.328395366668701,
+        -6.2267165184021,
+        -4.443868637084961,
+        -4.898096561431885
+      ]
+    },
+    {
+      "id": "Mercury_416672",
+      "pred": 1,
+      "gold": 1,
+      "ok": 1,
+      "scores": [
+        -5.913167476654053,
+        -3.2347986698150635,
+        -3.4270050525665283,
+        -4.4431352615356445
+      ]
+    },
+    {
+      "id": "Mercury_7188370",
+      "pred": 0,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -6.66807746887207,
+        -7.0431437492370605,
+        -7.678440093994141,
+        -7.631927013397217
+      ]
+    },
+    {
+      "id": "Mercury_SC_406467",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -3.628683090209961,
+        -4.237954139709473,
+        -4.917022705078125,
+        -3.732022285461426
+      ]
+    },
+    {
+      "id": "MDSA_2010_8_8",
+      "pred": 0,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -7.839937210083008,
+        -9.52180290222168,
+        -8.066305160522461,
+        -8.21566390991211
+      ]
+    },
+    {
+      "id": "Mercury_7160545",
+      "pred": 0,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -6.035436153411865,
+        -14.036968231201172,
+        -10.344701766967773,
+        -10.270345687866211
+      ]
+    },
+    {
+      "id": "Mercury_7210630",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -5.356515407562256,
+        -5.450170516967773,
+        -4.229028224945068,
+        -6.5550665855407715
+      ]
+    },
+    {
+      "id": "LEAP__4_10228",
+      "pred": 0,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -3.6814818382263184,
+        -5.588925361633301,
+        -3.9627089500427246,
+        -5.591570854187012
+      ]
+    },
+    {
+      "id": "VASoL_2007_5_17",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -6.916197299957275,
+        -6.3808913230896,
+        -6.81343936920166,
+        -6.324089050292969
+      ]
+    },
+    {
+      "id": "Mercury_SC_413135",
+      "pred": 0,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -3.4573888778686523,
+        -4.599069118499756,
+        -4.222842693328857,
+        -5.56245756149292
+      ]
+    },
+    {
+      "id": "Mercury_SC_400118",
+      "pred": 2,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -5.473177909851074,
+        -5.961430549621582,
+        -4.2809576988220215,
+        -4.626307487487793
+      ]
+    },
+    {
+      "id": "Mercury_SC_408509",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -5.1963210105896,
+        -5.155211448669434,
+        -4.772084712982178,
+        -7.135489463806152
+      ]
+    },
+    {
+      "id": "Mercury_7143360",
+      "pred": 2,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -11.756132125854492,
+        -10.597496032714844,
+        -8.092799186706543,
+        -8.287501335144043
+      ]
+    },
+    {
+      "id": "Mercury_189980",
+      "pred": 0,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -2.6300127506256104,
+        -3.7493722438812256,
+        -3.5112855434417725,
+        -4.098958969116211
+      ]
+    },
+    {
+      "id": "Mercury_7250285",
+      "pred": 1,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -7.119150161743164,
+        -6.283911228179932,
+        -7.758561134338379,
+        -13.114182472229004
+      ]
+    },
+    {
+      "id": "TAKS_2009_8_12",
+      "pred": 1,
+      "gold": 1,
+      "ok": 1,
+      "scores": [
+        -4.9436187744140625,
+        -4.389692306518555,
+        -6.130777359008789,
+        -4.452912330627441
+      ]
+    },
+    {
+      "id": "Mercury_7219520",
+      "pred": 3,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -7.712510108947754,
+        -9.38516902923584,
+        -10.283373832702637,
+        -6.540280818939209
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2013_8_7",
+      "pred": 1,
+      "gold": 1,
+      "ok": 1,
+      "scores": [
+        -13.520731925964355,
+        -5.042603015899658,
+        -7.948003768920898,
+        -8.456598281860352
+      ]
+    },
+    {
+      "id": "Mercury_7140298",
+      "pred": 3,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -10.363473892211914,
+        -6.421611785888672,
+        -6.152040004730225,
+        -5.6999735832214355
+      ]
+    },
+    {
+      "id": "Mercury_SC_400192",
+      "pred": 2,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -10.217162132263184,
+        -10.086867332458496,
+        -7.232686996459961,
+        -9.199082374572754
+      ]
+    },
+    {
+      "id": "Mercury_7188965",
+      "pred": 0,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -7.026082992553711,
+        -14.481999397277832,
+        -8.340757369995117,
+        -14.74358081817627
+      ]
+    },
+    {
+      "id": "Mercury_SC_416110",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -3.6181252002716064,
+        -3.475206136703491,
+        -3.7586159706115723,
+        -3.4216508865356445
+      ]
+    },
+    {
+      "id": "Mercury_SC_LBS10940",
+      "pred": 1,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -16.80577850341797,
+        -13.952842712402344,
+        -15.440879821777344,
+        -14.629035949707031
+      ]
+    },
+    {
+      "id": "Mercury_SC_408871",
+      "pred": 1,
+      "gold": 1,
+      "ok": 1,
+      "scores": [
+        -5.055953502655029,
+        -4.442512035369873,
+        -4.703149318695068,
+        -4.749922275543213
+      ]
+    },
+    {
+      "id": "MEA_2014_8_2",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -4.617720127105713,
+        -4.718739986419678,
+        -5.784022808074951,
+        -3.6731643676757812
+      ]
+    },
+    {
+      "id": "Mercury_400704",
+      "pred": 1,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -8.098875999450684,
+        -7.049201965332031,
+        -7.348818778991699,
+        -8.909246444702148
+      ]
+    },
+    {
+      "id": "ACTAAP_2008_7_16",
+      "pred": 3,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -10.362829208374023,
+        -7.6107497215271,
+        -5.917067527770996,
+        -5.281501293182373
+      ]
+    },
+    {
+      "id": "Mercury_SC_415492",
+      "pred": 0,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -9.84686279296875,
+        -11.635833740234375,
+        -11.538833618164062,
+        -12.575042724609375
+      ]
+    },
+    {
+      "id": "Mercury_7250005",
+      "pred": 0,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -6.360326766967773,
+        -7.176601886749268,
+        -7.696985721588135,
+        -8.734362602233887
+      ]
+    },
+    {
+      "id": "Mercury_SC_409142",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -3.410632371902466,
+        -3.089982748031616,
+        -3.566282033920288,
+        -2.859668493270874
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2010_4_10",
+      "pred": 1,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -6.651732921600342,
+        -6.301790714263916,
+        -6.892334938049316,
+        -6.375874996185303
+      ]
+    },
+    {
+      "id": "Mercury_408093",
+      "pred": 1,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -12.196893692016602,
+        -11.746210098266602,
+        -15.673959732055664,
+        -14.458826065063477
+      ]
+    },
+    {
+      "id": "Mercury_400158",
+      "pred": 2,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -7.471480369567871,
+        -7.877590179443359,
+        -7.292466640472412,
+        -7.775905609130859
+      ]
+    },
+    {
+      "id": "Mercury_SC_401815",
+      "pred": 3,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -9.324514389038086,
+        -8.500662803649902,
+        -9.632028579711914,
+        -7.470698833465576
+      ]
+    },
+    {
+      "id": "Mercury_SC_400017",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -4.351975440979004,
+        -4.2060346603393555,
+        -4.256441593170166,
+        -3.791703224182129
+      ]
+    },
+    {
+      "id": "Mercury_7216090",
+      "pred": 0,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -4.5465312004089355,
+        -4.900300979614258,
+        -6.083078861236572,
+        -6.423456192016602
+      ]
+    },
+    {
+      "id": "Mercury_LBS10254",
+      "pred": 3,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -6.758398056030273,
+        -7.967324256896973,
+        -7.326890468597412,
+        -5.817187309265137
+      ]
+    },
+    {
+      "id": "MDSA_2009_8_38",
+      "pred": 2,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -3.702489137649536,
+        -3.806596517562866,
+        -3.103027820587158,
+        -3.1690990924835205
+      ]
+    },
+    {
+      "id": "Mercury_7270270",
+      "pred": 1,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -6.322379112243652,
+        -5.994451999664307,
+        -6.171124458312988,
+        -7.216933250427246
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2012_4_6",
+      "pred": 1,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -10.087532043457031,
+        -8.452183723449707,
+        -10.411598205566406,
+        -9.487604141235352
+      ]
+    },
+    {
+      "id": "Mercury_SC_400988",
+      "pred": 0,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -3.855315685272217,
+        -6.6620283126831055,
+        -5.064591407775879,
+        -4.762548446655273
+      ]
+    },
+    {
+      "id": "Mercury_7268153",
+      "pred": 3,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -6.42726993560791,
+        -4.27735710144043,
+        -4.489984512329102,
+        -4.157115459442139
+      ]
+    },
+    {
+      "id": "MCAS_1999_8_32",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -3.4568872451782227,
+        -3.108785629272461,
+        -2.574167490005493,
+        -2.9104955196380615
+      ]
+    },
+    {
+      "id": "Mercury_7015575",
+      "pred": 3,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -4.75203800201416,
+        -4.426908493041992,
+        -4.4192352294921875,
+        -4.205547332763672
+      ]
+    },
+    {
+      "id": "Mercury_7058520",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -14.785833358764648,
+        -4.194886207580566,
+        -3.942966938018799,
+        -8.791535377502441
+      ]
+    },
+    {
+      "id": "Mercury_SC_406674",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -2.8596465587615967,
+        -5.385014533996582,
+        -4.760847091674805,
+        -4.487476348876953
+      ]
+    },
+    {
+      "id": "TIMSS_2003_4_pg20",
+      "pred": 1,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -2.8949193954467773,
+        -2.7998464107513428,
+        -4.4822211265563965,
+        -4.15277099609375
+      ]
+    },
+    {
+      "id": "Mercury_406923",
+      "pred": 0,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -15.136465072631836,
+        -16.029088973999023,
+        -15.523458480834961,
+        -15.156347274780273
+      ]
+    },
+    {
+      "id": "Mercury_7017798",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -2.7625463008880615,
+        -3.552743911743164,
+        -2.5130462646484375,
+        -4.353151798248291
+      ]
+    },
+    {
+      "id": "LEAP__5_10309",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -3.79927921295166,
+        -13.911537170410156,
+        -9.973579406738281,
+        -8.134831428527832
+      ]
+    },
+    {
+      "id": "Mercury_407132",
+      "pred": 1,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -4.676902770996094,
+        -2.964195728302002,
+        -3.601287364959717,
+        -3.719499349594116
+      ]
+    },
+    {
+      "id": "Mercury_SC_401283",
+      "pred": 2,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -7.649259090423584,
+        -6.993655681610107,
+        -5.958878517150879,
+        -6.955650806427002
+      ]
+    },
+    {
+      "id": "Mercury_SC_408857",
+      "pred": 2,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -3.303403377532959,
+        -3.4572787284851074,
+        -2.9427034854888916,
+        -3.3658323287963867
+      ]
+    },
+    {
+      "id": "Mercury_7141278",
+      "pred": 1,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -14.069007873535156,
+        -13.228141784667969,
+        -14.993675231933594,
+        -13.928306579589844
+      ]
+    },
+    {
+      "id": "MCAS_2005_9_9",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -2.4181835651397705,
+        -2.94315767288208,
+        -4.5920820236206055,
+        -2.923532009124756
+      ]
+    },
+    {
+      "id": "Mercury_7267488",
+      "pred": 2,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -12.23185920715332,
+        -6.327584266662598,
+        -5.478001594543457,
+        -11.60926342010498
+      ]
+    },
+    {
+      "id": "Mercury_7283465",
+      "pred": 3,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -5.1045966148376465,
+        -6.735604763031006,
+        -3.134225368499756,
+        -2.947584390640259
+      ]
+    },
+    {
+      "id": "Mercury_404898",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -11.509817123413086,
+        -12.420385360717773,
+        -13.876485824584961,
+        -14.236655235290527
+      ]
+    },
+    {
+      "id": "Mercury_7207183",
+      "pred": 2,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -4.84661340713501,
+        -5.093203067779541,
+        -4.467238426208496,
+        -6.017471790313721
+      ]
+    },
+    {
+      "id": "MCAS_2003_8_17",
+      "pred": 3,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -7.205989837646484,
+        -7.192552089691162,
+        -9.162344932556152,
+        -4.775492191314697
+      ]
+    },
+    {
+      "id": "Mercury_SC_400610",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -6.605395793914795,
+        -7.397891998291016,
+        -4.081165313720703,
+        -4.7592363357543945
+      ]
+    },
+    {
+      "id": "Mercury_SC_416138",
+      "pred": 1,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -4.139553070068359,
+        -3.9251601696014404,
+        -4.183774948120117,
+        -4.804655075073242
+      ]
+    },
+    {
+      "id": "ACTAAP_2014_7_10",
+      "pred": 3,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -11.889058113098145,
+        -10.230412483215332,
+        -7.006290435791016,
+        -6.016361236572266
+      ]
+    },
+    {
+      "id": "Mercury_7091858",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -3.9003329277038574,
+        -4.640864849090576,
+        -5.920705795288086,
+        -2.9872846603393555
+      ]
+    },
+    {
+      "id": "Mercury_7238928",
+      "pred": 2,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -13.987934112548828,
+        -14.161197662353516,
+        -4.261738300323486,
+        -10.780948638916016
+      ]
+    },
+    {
+      "id": "Mercury_7001435",
+      "pred": 3,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -5.554351806640625,
+        -5.839460849761963,
+        -6.198365211486816,
+        -5.013938903808594
+      ]
+    },
+    {
+      "id": "Mercury_7016415",
+      "pred": 3,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -16.276296615600586,
+        -7.894042015075684,
+        -11.036124229431152,
+        -7.559955596923828
+      ]
+    },
+    {
+      "id": "AKDE&ED_2008_8_43",
+      "pred": 1,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -4.2130842208862305,
+        -2.7854981422424316,
+        -3.8800673484802246,
+        -3.2961175441741943
+      ]
+    },
+    {
+      "id": "Mercury_7211505",
+      "pred": 3,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -4.857732772827148,
+        -4.609279632568359,
+        -4.824024677276611,
+        -4.609044075012207
+      ]
+    },
+    {
+      "id": "CSZ30768",
+      "pred": 2,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -5.172378063201904,
+        -4.787980079650879,
+        -4.6617560386657715,
+        -5.330672264099121
+      ]
+    },
+    {
+      "id": "Mercury_SC_410877",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -9.339815139770508,
+        -8.87519645690918,
+        -7.546552658081055,
+        -6.423334121704102
+      ]
+    },
+    {
+      "id": "MCAS_1998_8_22",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -2.5266594886779785,
+        -3.703915596008301,
+        -4.600325584411621,
+        -3.528439521789551
+      ]
+    },
+    {
+      "id": "Mercury_7194268",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -13.023234367370605,
+        -13.44507884979248,
+        -11.009806632995605,
+        -12.089739799499512
+      ]
+    },
+    {
+      "id": "Mercury_179130",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -3.495445489883423,
+        -3.655203104019165,
+        -2.8959269523620605,
+        -3.6703429222106934
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2008_8_10",
+      "pred": 1,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -13.74736499786377,
+        -6.481691360473633,
+        -7.104433536529541,
+        -12.959709167480469
+      ]
+    },
+    {
+      "id": "Mercury_183768",
+      "pred": 2,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -5.592529773712158,
+        -5.953990936279297,
+        -5.158761978149414,
+        -5.523736000061035
+      ]
+    },
+    {
+      "id": "Mercury_403681",
+      "pred": 1,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -7.604157447814941,
+        -5.323737621307373,
+        -5.743171691894531,
+        -7.421853065490723
+      ]
+    },
+    {
+      "id": "Mercury_7236320",
+      "pred": 0,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -4.005311012268066,
+        -6.162746429443359,
+        -4.444433689117432,
+        -5.1347246170043945
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2015_8_45",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -14.514734268188477,
+        -16.9017276763916,
+        -16.617990493774414,
+        -14.836214065551758
+      ]
+    },
+    {
+      "id": "MCAS_2000_8_28",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -4.172759056091309,
+        -6.477102279663086,
+        -5.425711631774902,
+        -4.16249418258667
+      ]
+    },
+    {
+      "id": "Mercury_7135853",
+      "pred": 1,
+      "gold": 1,
+      "ok": 1,
+      "scores": [
+        -3.4366776943206787,
+        -3.138639450073242,
+        -4.040858268737793,
+        -4.623655319213867
+      ]
+    },
+    {
+      "id": "Mercury_7239313",
+      "pred": 3,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -9.676082611083984,
+        -15.908146858215332,
+        -6.874135971069336,
+        -5.951507568359375
+      ]
+    },
+    {
+      "id": "Mercury_SC_415363",
+      "pred": 3,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -5.56845760345459,
+        -6.093013763427734,
+        -6.066878318786621,
+        -5.034121990203857
+      ]
+    },
+    {
+      "id": "Mercury_412695",
+      "pred": 1,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -4.053217887878418,
+        -3.668010711669922,
+        -4.089393615722656,
+        -4.92757511138916
+      ]
+    },
+    {
+      "id": "Mercury_7026933",
+      "pred": 1,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -5.974234104156494,
+        -2.8341763019561768,
+        -3.5266706943511963,
+        -3.1744236946105957
+      ]
+    },
+    {
+      "id": "AIMS_2008_4_18",
+      "pred": 1,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -15.79898738861084,
+        -9.176800727844238,
+        -13.012152671813965,
+        -9.509746551513672
+      ]
+    },
+    {
+      "id": "Mercury_7008155",
+      "pred": 3,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -5.1493988037109375,
+        -5.571008682250977,
+        -5.155044078826904,
+        -4.373838424682617
+      ]
+    },
+    {
+      "id": "Mercury_7171955",
+      "pred": 1,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -3.8692820072174072,
+        -3.4392783641815186,
+        -4.275791168212891,
+        -3.6730239391326904
+      ]
+    },
+    {
+      "id": "TIMSS_2011_4_pg51",
+      "pred": 1,
+      "gold": 1,
+      "ok": 1,
+      "scores": [
+        -3.262190341949463,
+        -2.922783374786377,
+        -4.142587184906006,
+        -3.9568824768066406
+      ]
+    },
+    {
+      "id": "Mercury_402144",
+      "pred": 0,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -6.687845706939697,
+        -8.365402221679688,
+        -9.097467422485352,
+        -7.992928504943848
+      ]
+    },
+    {
+      "id": "Mercury_187093",
+      "pred": 0,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -7.929220199584961,
+        -8.385004043579102,
+        -9.323238372802734,
+        -8.970368385314941
+      ]
+    },
+    {
+      "id": "MCAS_2003_5_28",
+      "pred": 1,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -5.504574775695801,
+        -4.85087776184082,
+        -6.288271427154541,
+        -5.0250983238220215
+      ]
+    },
+    {
+      "id": "Mercury_7176103",
+      "pred": 3,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -11.112951278686523,
+        -12.356283187866211,
+        -7.819925785064697,
+        -5.179549694061279
+      ]
+    },
+    {
+      "id": "Mercury_SC_LBS10620",
+      "pred": 2,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -7.725241661071777,
+        -7.484103202819824,
+        -6.735108375549316,
+        -9.72189998626709
+      ]
+    },
+    {
+      "id": "Mercury_7201058",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -9.582890510559082,
+        -9.832225799560547,
+        -9.235509872436523,
+        -7.376507759094238
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2015_4_28",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -14.553253173828125,
+        -16.00421142578125,
+        -16.194107055664062,
+        -7.2828369140625
+      ]
+    },
+    {
+      "id": "Mercury_SC_402116",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -8.068811416625977,
+        -8.207307815551758,
+        -7.875149726867676,
+        -8.566452026367188
+      ]
+    },
+    {
+      "id": "TAKS_2009_5_28",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -2.737865447998047,
+        -3.2512314319610596,
+        -2.6898624897003174,
+        -3.1711769104003906
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2015_4_15",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -12.514970779418945,
+        -10.191934585571289,
+        -9.25053596496582,
+        -10.770883560180664
+      ]
+    },
+    {
+      "id": "Mercury_SC_LBS10606",
+      "pred": 1,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -7.830235481262207,
+        -5.745870113372803,
+        -8.019571304321289,
+        -7.111062049865723
+      ]
+    },
+    {
+      "id": "WASL_2003_5_8",
+      "pred": 2,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -4.956302165985107,
+        -5.470583438873291,
+        -3.6597399711608887
+      ]
+    },
+    {
+      "id": "Mercury_7098053",
+      "pred": 3,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -5.424737930297852,
+        -7.055142879486084,
+        -6.67997407913208,
+        -5.3499627113342285
+      ]
+    },
+    {
+      "id": "Mercury_7010973",
+      "pred": 1,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -2.6068801879882812,
+        -2.5812346935272217,
+        -3.4514882564544678,
+        -3.571312665939331
+      ]
+    },
+    {
+      "id": "Mercury_SC_LBS10588",
+      "pred": 1,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -5.914089202880859,
+        -4.442723274230957,
+        -7.322713851928711,
+        -4.7945451736450195
+      ]
+    },
+    {
+      "id": "Mercury_7004988",
+      "pred": 0,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -2.6955270767211914,
+        -3.766902446746826,
+        -4.270172119140625,
+        -3.465763807296753
+      ]
+    },
+    {
+      "id": "AKDE&ED_2008_4_33",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -3.712186336517334,
+        -3.954930067062378,
+        -3.039795398712158,
+        -3.8752102851867676
+      ]
+    },
+    {
+      "id": "NCEOGA_2013_5_27",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -2.5506601333618164,
+        -3.0116512775421143,
+        -2.6149837970733643,
+        -1.967420220375061
+      ]
+    },
+    {
+      "id": "Mercury_7001575",
+      "pred": 1,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -8.257116317749023,
+        -7.853293418884277,
+        -9.708831787109375,
+        -7.89748477935791
+      ]
+    },
+    {
+      "id": "VASoL_2008_5_14",
+      "pred": 0,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -5.577828884124756,
+        -7.531627655029297,
+        -13.077542304992676,
+        -12.080212593078613
+      ]
+    },
+    {
+      "id": "Mercury_406917",
+      "pred": 2,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -11.615171432495117,
+        -7.832500457763672,
+        -6.320501327514648,
+        -10.05057144165039
+      ]
+    },
+    {
+      "id": "LEAP__5_10317",
+      "pred": 1,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -4.16578483581543,
+        -3.5823593139648438,
+        -5.694987773895264,
+        -3.7279701232910156
+      ]
+    },
+    {
+      "id": "MCAS_2006_9_38",
+      "pred": 0,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -10.85525131225586,
+        -13.225383758544922,
+        -15.184444427490234,
+        -11.992382049560547
+      ]
+    },
+    {
+      "id": "MCAS_2000_8_37",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -11.331354141235352,
+        -14.159509658813477,
+        -15.610300064086914,
+        -14.319040298461914
+      ]
+    },
+    {
+      "id": "Mercury_SC_406724",
+      "pred": 1,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -4.747039318084717,
+        -4.681387901306152,
+        -4.985818862915039,
+        -5.874070167541504
+      ]
+    },
+    {
+      "id": "Mercury_402634",
+      "pred": 1,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -14.07351016998291,
+        -13.157891273498535,
+        -14.987648963928223,
+        -13.660149574279785
+      ]
+    },
+    {
+      "id": "Mercury_7030783",
+      "pred": 3,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -5.621228218078613,
+        -5.218253135681152,
+        -6.832866668701172,
+        -4.08310604095459
+      ]
+    },
+    {
+      "id": "Mercury_7183523",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -4.520997047424316,
+        -4.716050148010254,
+        -6.018367767333984,
+        -6.783158779144287
+      ]
+    },
+    {
+      "id": "Mercury_7056875",
+      "pred": 3,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -15.36689281463623,
+        -14.551936149597168,
+        -15.233439445495605,
+        -7.121974945068359
+      ]
+    },
+    {
+      "id": "Mercury_7144498",
+      "pred": 2,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -6.4072980880737305,
+        -7.56719970703125,
+        -5.977343559265137,
+        -6.4127516746521
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2012_8_43",
+      "pred": 1,
+      "gold": 1,
+      "ok": 1,
+      "scores": [
+        -8.137077331542969,
+        -6.263828277587891,
+        -11.32924747467041,
+        -10.120691299438477
+      ]
+    },
+    {
+      "id": "Mercury_7068705",
+      "pred": 3,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -13.052523612976074,
+        -18.41916275024414,
+        -14.118700981140137,
+        -6.782366752624512
+      ]
+    },
+    {
+      "id": "Mercury_7024675",
+      "pred": 2,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -8.055392265319824,
+        -9.342334747314453,
+        -7.485611915588379,
+        -8.155447006225586
+      ]
+    },
+    {
+      "id": "Mercury_7238910",
+      "pred": 1,
+      "gold": 1,
+      "ok": 1,
+      "scores": [
+        -3.7202110290527344,
+        -2.002157211303711,
+        -6.342791557312012,
+        -5.006720066070557
+      ]
+    },
+    {
+      "id": "Mercury_7007840",
+      "pred": 1,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -5.263607501983643,
+        -3.4447948932647705,
+        -3.9495530128479004,
+        -3.587710380554199
+      ]
+    },
+    {
+      "id": "Mercury_404987",
+      "pred": 3,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -14.555662155151367,
+        -12.696210861206055,
+        -10.444076538085938,
+        -10.247740745544434
+      ]
+    },
+    {
+      "id": "Mercury_7009835",
+      "pred": 3,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -7.033370494842529,
+        -5.939471244812012,
+        -5.351298809051514,
+        -4.188440799713135
+      ]
+    },
+    {
+      "id": "Mercury_7032848",
+      "pred": 3,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -13.787559509277344,
+        -12.858420372009277,
+        -7.904669761657715,
+        -6.579177379608154
+      ]
+    },
+    {
+      "id": "CSZ_2009_8_CSZ30764",
+      "pred": 1,
+      "gold": 1,
+      "ok": 1,
+      "scores": [
+        -3.981924057006836,
+        -3.636763572692871,
+        -4.993718147277832,
+        -4.888998031616211
+      ]
+    },
+    {
+      "id": "MEA_2016_8_20",
+      "pred": 2,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -8.609513282775879,
+        -7.747401714324951,
+        -7.62034273147583,
+        -9.887269020080566
+      ]
+    },
+    {
+      "id": "Mercury_7063980",
+      "pred": 1,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -13.686726570129395,
+        -7.5416083335876465,
+        -14.89507007598877,
+        -8.127747535705566
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2010_8_28",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -5.338639259338379,
+        -5.271500587463379,
+        -3.2921464443206787,
+        -4.435182571411133
+      ]
+    },
+    {
+      "id": "Mercury_7071960",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -12.110532760620117,
+        -15.977903366088867,
+        -13.673855781555176,
+        -14.227551460266113
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2010_4_7",
+      "pred": 2,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -11.482148170471191,
+        -12.464286804199219,
+        -6.90938663482666,
+        -11.495536804199219
+      ]
+    },
+    {
+      "id": "TIMSS_2003_8_pg33",
+      "pred": 0,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -5.607583045959473,
+        -7.81025505065918,
+        -6.517561912536621,
+        -8.04638671875
+      ]
+    },
+    {
+      "id": "Mercury_7041300",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -5.145709991455078,
+        -4.834771633148193,
+        -4.325743675231934,
+        -3.654564619064331
+      ]
+    },
+    {
+      "id": "Mercury_7213308",
+      "pred": 1,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -9.238006591796875,
+        -8.960958480834961,
+        -9.074350357055664,
+        -10.656393051147461
+      ]
+    },
+    {
+      "id": "ACTAAP_2015_7_1",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -3.9544179439544678,
+        -3.6875159740448,
+        -3.42527174949646,
+        -2.7672476768493652
+      ]
+    },
+    {
+      "id": "Mercury_400808",
+      "pred": 2,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -14.684453964233398,
+        -5.211433410644531,
+        -4.916812896728516,
+        -4.9708356857299805
+      ]
+    },
+    {
+      "id": "MCAS_2002_8_7",
+      "pred": 3,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -2.7300586700439453,
+        -3.1514315605163574,
+        -3.8320417404174805,
+        -2.6527066230773926
+      ]
+    },
+    {
+      "id": "MCAS_2000_4_24",
+      "pred": 0,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -2.1480965614318848,
+        -3.054231643676758,
+        -2.9429190158843994,
+        -3.490579843521118
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2012_8_16",
+      "pred": 0,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -5.715895652770996,
+        -5.727944374084473,
+        -14.178092956542969,
+        -15.087471008300781
+      ]
+    },
+    {
+      "id": "Mercury_400806",
+      "pred": 0,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -6.632251739501953,
+        -6.756702899932861,
+        -7.626590728759766,
+        -7.935749053955078
+      ]
+    },
+    {
+      "id": "MCAS_2010_5_11995",
+      "pred": 1,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -3.9433023929595947,
+        -3.4696831703186035,
+        -4.105223655700684,
+        -3.684220314025879
+      ]
+    },
+    {
+      "id": "Mercury_7007543",
+      "pred": 3,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -12.611030578613281,
+        -12.879005432128906,
+        -11.211479187011719,
+        -10.769157409667969
+      ]
+    },
+    {
+      "id": "MCAS_1999_4_10",
+      "pred": 3,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -6.977710247039795,
+        -6.883291721343994,
+        -4.947078704833984,
+        -3.865992307662964
+      ]
+    },
+    {
+      "id": "Mercury_7239138",
+      "pred": 1,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -4.892394542694092,
+        -3.718851089477539,
+        -4.8973894119262695,
+        -5.292595863342285
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2013_4_19",
+      "pred": 3,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -7.890261650085449,
+        -9.163163185119629,
+        -8.476487159729004,
+        -7.243142127990723
+      ]
+    },
+    {
+      "id": "MCAS_2002_8_14",
+      "pred": 1,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -5.785391330718994,
+        -3.171947956085205,
+        -5.6246819496154785,
+        -7.7574968338012695
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2012_4_23",
+      "pred": 1,
+      "gold": 1,
+      "ok": 1,
+      "scores": [
+        -7.754518985748291,
+        -6.370599746704102,
+        -8.275823593139648,
+        -7.708188533782959
+      ]
+    },
+    {
+      "id": "Mercury_7007788",
+      "pred": 3,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -4.5126519203186035,
+        -6.900626182556152,
+        -7.383538722991943,
+        -4.303707599639893
+      ]
+    },
+    {
+      "id": "Mercury_SC_LBS10042",
+      "pred": 1,
+      "gold": 1,
+      "ok": 1,
+      "scores": [
+        -6.679872035980225,
+        -6.307147026062012,
+        -6.516570091247559,
+        -14.355158805847168
+      ]
+    },
+    {
+      "id": "Mercury_7212503",
+      "pred": 0,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -3.2597336769104004,
+        -9.522643089294434,
+        -5.350848197937012,
+        -5.774833679199219
+      ]
+    },
+    {
+      "id": "Mercury_7034825",
+      "pred": 3,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -8.4872465133667,
+        -5.561400413513184,
+        -7.602902889251709,
+        -4.626993656158447
+      ]
+    },
+    {
+      "id": "Mercury_7016520",
+      "pred": 0,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -5.679940700531006,
+        -11.582672119140625,
+        -6.672745704650879,
+        -6.957657814025879
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2012_4_3",
+      "pred": 2,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -16.770343780517578,
+        -16.336902618408203,
+        -13.24307632446289,
+        -13.63730239868164
+      ]
+    },
+    {
+      "id": "Mercury_7044240",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -14.713309288024902,
+        -8.057195663452148,
+        -6.852005958557129,
+        -5.079923152923584
+      ]
+    },
+    {
+      "id": "Mercury_409465",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -3.9992716312408447,
+        -4.71638822555542,
+        -5.809317111968994,
+        -3.592604875564575
+      ]
+    },
+    {
+      "id": "Mercury_7216860",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -11.816335678100586,
+        -12.203207015991211,
+        -10.316213607788086,
+        -12.635839462280273
+      ]
+    },
+    {
+      "id": "MCAS_2011_5_10",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -5.365394592285156,
+        -6.955918312072754,
+        -5.833956718444824,
+        -7.736848831176758
+      ]
+    },
+    {
+      "id": "Mercury_407359",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -15.838447570800781,
+        -6.886600494384766,
+        -7.36211633682251,
+        -5.982147693634033
+      ]
+    },
+    {
+      "id": "MCAS_2012_8_23648",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -11.502421379089355,
+        -11.456034660339355,
+        -5.959256649017334,
+        -4.081569194793701
+      ]
+    },
+    {
+      "id": "Mercury_7136150",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -7.785123825073242,
+        -7.558191299438477,
+        -7.487848281860352,
+        -8.097707748413086
+      ]
+    },
+    {
+      "id": "Mercury_7205590",
+      "pred": 3,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -4.717021942138672,
+        -6.695703506469727,
+        -4.582082748413086,
+        -3.5283737182617188
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2008_4_18",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -11.125360488891602,
+        -16.016061782836914,
+        -13.656473159790039,
+        -12.132135391235352
+      ]
+    },
+    {
+      "id": "Mercury_7042543",
+      "pred": 1,
+      "gold": 1,
+      "ok": 1,
+      "scores": [
+        -6.049788475036621,
+        -5.155756950378418,
+        -7.493417739868164,
+        -7.62744140625
+      ]
+    },
+    {
+      "id": "Mercury_SC_402053",
+      "pred": 1,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -3.922314167022705,
+        -3.6041438579559326,
+        -3.8318030834198,
+        -3.913456678390503
+      ]
+    },
+    {
+      "id": "Mercury_405595",
+      "pred": 2,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -5.34663200378418,
+        -5.538046836853027,
+        -5.212087631225586,
+        -5.390632152557373
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2010_8_31",
+      "pred": 1,
+      "gold": 1,
+      "ok": 1,
+      "scores": [
+        -4.1142897605896,
+        -3.1603782176971436,
+        -4.730011463165283,
+        -4.306696891784668
+      ]
+    },
+    {
+      "id": "Mercury_SC_408250",
+      "pred": 1,
+      "gold": 1,
+      "ok": 1,
+      "scores": [
+        -13.295369148254395,
+        -13.14806079864502,
+        -14.754735946655273,
+        -13.445515632629395
+      ]
+    },
+    {
+      "id": "TIMSS_2003_8_pg48",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -2.706040859222412,
+        -2.800717830657959,
+        -2.9543399810791016,
+        -2.8474478721618652
+      ]
+    },
+    {
+      "id": "Mercury_7216580",
+      "pred": 3,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -8.732917785644531,
+        -10.656417846679688,
+        -7.383955955505371,
+        -6.344435691833496
+      ]
+    },
+    {
+      "id": "Mercury_SC_408709",
+      "pred": 2,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -3.8503189086914062,
+        -3.904775381088257,
+        -3.5352466106414795,
+        -4.684362888336182
+      ]
+    },
+    {
+      "id": "Mercury_7141890",
+      "pred": 1,
+      "gold": 1,
+      "ok": 1,
+      "scores": [
+        -7.988908767700195,
+        -3.8984665870666504,
+        -4.1444525718688965,
+        -4.793097496032715
+      ]
+    },
+    {
+      "id": "Mercury_7007648",
+      "pred": 2,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -3.2822306156158447,
+        -3.6195971965789795,
+        -2.1627304553985596,
+        -2.49483585357666
+      ]
+    },
+    {
+      "id": "Mercury_SC_400675",
+      "pred": 0,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -6.269527435302734,
+        -8.078784942626953,
+        -6.43401575088501,
+        -6.856938362121582
+      ]
+    },
+    {
+      "id": "Mercury_SC_407155",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -16.49602699279785,
+        -14.808816909790039,
+        -11.850214004516602,
+        -15.823999404907227
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2010_4_21",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -3.413496494293213,
+        -4.128200531005859,
+        -4.0146074295043945,
+        -5.888917922973633
+      ]
+    },
+    {
+      "id": "Mercury_7069388",
+      "pred": 3,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -2.9137814044952393,
+        -2.875943899154663,
+        -2.756709337234497,
+        -2.6762421131134033
+      ]
+    },
+    {
+      "id": "MCAS_2006_8_25",
+      "pred": 0,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -13.601404190063477,
+        -13.807962417602539,
+        -13.913263320922852,
+        -13.906396865844727
+      ]
+    },
+    {
+      "id": "Mercury_176820",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -12.175297737121582,
+        -13.784977912902832,
+        -6.822718143463135,
+        -7.508774757385254
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2013_8_43",
+      "pred": 3,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -11.687920570373535,
+        -13.082070350646973,
+        -13.022774696350098,
+        -10.947518348693848
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2008_4_24",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -4.65188455581665,
+        -4.459158897399902,
+        -4.477327823638916,
+        -4.093557834625244
+      ]
+    },
+    {
+      "id": "Mercury_SC_409272",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -5.220900535583496,
+        -5.43367338180542,
+        -3.507810592651367,
+        -4.1977057456970215
+      ]
+    },
+    {
+      "id": "Mercury_400837",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -5.370960235595703,
+        -6.138289928436279,
+        -6.830934524536133,
+        -5.998368263244629
+      ]
+    },
+    {
+      "id": "Mercury_7219118",
+      "pred": 3,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -8.13607406616211,
+        -6.976136684417725,
+        -6.801077842712402,
+        -5.8494954109191895
+      ]
+    },
+    {
+      "id": "Mercury_7014560",
+      "pred": 1,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -4.558438777923584,
+        -4.230072498321533,
+        -5.938530921936035,
+        -4.391369819641113
+      ]
+    },
+    {
+      "id": "Mercury_400256",
+      "pred": 1,
+      "gold": 1,
+      "ok": 1,
+      "scores": [
+        -4.210183143615723,
+        -3.932406187057495,
+        -4.590820789337158,
+        -5.009860515594482
+      ]
+    },
+    {
+      "id": "VASoL_2007_5_38",
+      "pred": 2,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -4.630704402923584,
+        -4.921203136444092,
+        -2.985518455505371,
+        -4.711922645568848
+      ]
+    },
+    {
+      "id": "Mercury_7100643",
+      "pred": 1,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -5.1944780349731445,
+        -3.28462290763855,
+        -5.1464080810546875,
+        -3.8912904262542725
+      ]
+    },
+    {
+      "id": "Mercury_7114923",
+      "pred": 1,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -7.305191993713379,
+        -5.250085830688477,
+        -8.438138961791992,
+        -9.995017051696777
+      ]
+    },
+    {
+      "id": "Mercury_SC_405482",
+      "pred": 1,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -3.117281675338745,
+        -2.624868154525757,
+        -3.372525691986084,
+        -3.956310272216797
+      ]
+    },
+    {
+      "id": "Mercury_7090563",
+      "pred": 1,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -8.236711502075195,
+        -6.652976989746094,
+        -7.34335994720459,
+        -7.151789665222168
+      ]
+    },
+    {
+      "id": "Mercury_178815",
+      "pred": 1,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -5.095444679260254,
+        -3.536369800567627,
+        -4.441003799438477,
+        -3.952565908432007
+      ]
+    },
+    {
+      "id": "LEAP_2009_8_10429",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -3.0664913654327393,
+        -4.668427467346191,
+        -3.927168369293213,
+        -3.3139729499816895
+      ]
+    },
+    {
+      "id": "Mercury_SC_400021",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -6.563724040985107,
+        -5.552098751068115,
+        -3.6486048698425293,
+        -4.921365737915039
+      ]
+    },
+    {
+      "id": "Mercury_7175805",
+      "pred": 2,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -8.920571327209473,
+        -7.915865898132324,
+        -5.598733901977539,
+        -6.377988815307617
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2012_4_11",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -14.40306282043457,
+        -13.93278694152832,
+        -9.794944763183594,
+        -7.532565593719482
+      ]
+    },
+    {
+      "id": "Mercury_7123533",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -3.7579212188720703,
+        -4.176394939422607,
+        -4.7279205322265625,
+        -4.388744354248047
+      ]
+    },
+    {
+      "id": "Mercury_7221393",
+      "pred": 3,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -11.923757553100586,
+        -13.130849838256836,
+        -12.691015243530273,
+        -11.485921859741211
+      ]
+    },
+    {
+      "id": "Mercury_7250128",
+      "pred": 0,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -5.457862854003906,
+        -15.045523643493652,
+        -13.117148399353027,
+        -8.241171836853027
+      ]
+    },
+    {
+      "id": "Mercury_SC_405081",
+      "pred": 0,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -5.850709915161133,
+        -6.8896379470825195,
+        -6.039760112762451,
+        -7.107232570648193
+      ]
+    },
+    {
+      "id": "VASoL_2009_5_17",
+      "pred": 3,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -14.864907264709473,
+        -13.376748085021973,
+        -13.59517765045166,
+        -5.161860466003418
+      ]
+    },
+    {
+      "id": "MCAS_2004_8_20",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -8.554527282714844,
+        -9.631675720214844,
+        -9.856788635253906,
+        -9.543753623962402
+      ]
+    },
+    {
+      "id": "MDSA_2007_8_6",
+      "pred": 3,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -4.1515913009643555,
+        -3.48153018951416,
+        -3.5401053428649902,
+        -2.7260615825653076
+      ]
+    },
+    {
+      "id": "CSZ_2004_5_CSZ10100",
+      "pred": 0,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -4.035118579864502,
+        -4.5778656005859375,
+        -4.920215606689453,
+        -4.856736183166504
+      ]
+    },
+    {
+      "id": "Mercury_7008348",
+      "pred": 1,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -5.221835136413574,
+        -2.9197254180908203,
+        -5.669835090637207,
+        -4.621853351593018
+      ]
+    },
+    {
+      "id": "Mercury_405948",
+      "pred": 2,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -5.239893913269043,
+        -5.612981796264648,
+        -4.626687049865723,
+        -7.281155109405518
+      ]
+    },
+    {
+      "id": "NCEOGA_2013_8_6",
+      "pred": 1,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -10.39073371887207,
+        -10.260499954223633,
+        -11.26432991027832,
+        -10.357454299926758
+      ]
+    },
+    {
+      "id": "Mercury_400471",
+      "pred": 0,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -2.811854124069214,
+        -3.795273542404175,
+        -7.627601623535156,
+        -6.171334743499756
+      ]
+    },
+    {
+      "id": "Mercury_7211260",
+      "pred": 1,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -8.010272979736328,
+        -5.782628536224365,
+        -6.137696266174316,
+        -8.347813606262207
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2008_8_15",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -13.804265975952148,
+        -12.869482040405273,
+        -6.616854667663574,
+        -9.143354415893555
+      ]
+    },
+    {
+      "id": "Mercury_401583",
+      "pred": 2,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -3.8460302352905273,
+        -4.117423057556152,
+        -3.4010486602783203,
+        -3.4731857776641846
+      ]
+    },
+    {
+      "id": "Mercury_7197890",
+      "pred": 2,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -12.528608322143555,
+        -12.81184196472168,
+        -4.475849151611328,
+        -8.090510368347168
+      ]
+    },
+    {
+      "id": "Mercury_7013685",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -6.2179694175720215,
+        -7.544777870178223,
+        -11.157320976257324,
+        -6.829991817474365
+      ]
+    },
+    {
+      "id": "Mercury_7262850",
+      "pred": 3,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -4.274977207183838,
+        -4.128650665283203,
+        -3.7574331760406494,
+        -3.6828842163085938
+      ]
+    },
+    {
+      "id": "Mercury_7092488",
+      "pred": 0,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -6.279893398284912,
+        -15.790289878845215,
+        -10.491560935974121,
+        -16.360891342163086
+      ]
+    },
+    {
+      "id": "Mercury_7094675",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -2.1829001903533936,
+        -4.125234603881836,
+        -4.034152507781982,
+        -4.389727592468262
+      ]
+    },
+    {
+      "id": "Mercury_SC_415584",
+      "pred": 3,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -3.237161636352539,
+        -2.632155656814575,
+        -3.038052558898926,
+        -2.5428106784820557
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2010_4_15",
+      "pred": 2,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -7.773899078369141,
+        -6.335178375244141,
+        -4.05336332321167
+      ]
+    },
+    {
+      "id": "Mercury_SC_410835",
+      "pred": 3,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -5.0673017501831055,
+        -6.411783218383789,
+        -4.5937180519104,
+        -4.586879730224609
+      ]
+    },
+    {
+      "id": "Mercury_7234168",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -11.816703796386719,
+        -9.9221773147583,
+        -7.188365936279297,
+        -8.281325340270996
+      ]
+    },
+    {
+      "id": "Mercury_400758",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -4.677369594573975,
+        -4.973175048828125,
+        -3.726977825164795,
+        -3.7751903533935547
+      ]
+    },
+    {
+      "id": "TIMSS_2007_8_pg34",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -5.672576427459717,
+        -4.036893844604492,
+        -3.8299942016601562,
+        -5.509169101715088
+      ]
+    },
+    {
+      "id": "MSA_2013_5_15",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -14.367231369018555,
+        -12.49348258972168,
+        -6.02658748626709,
+        -7.777430534362793
+      ]
+    },
+    {
+      "id": "OHAT_2009_5_1",
+      "pred": 3,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -4.3860273361206055,
+        -4.5395050048828125,
+        -3.8387858867645264,
+        -3.6556172370910645
+      ]
+    },
+    {
+      "id": "Mercury_7017010",
+      "pred": 3,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -8.247614860534668,
+        -7.535094738006592,
+        -9.2667236328125,
+        -6.663039684295654
+      ]
+    },
+    {
+      "id": "Mercury_SC_408919",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -6.31009578704834,
+        -5.4518327713012695,
+        -6.6782546043396,
+        -4.2913079261779785
+      ]
+    },
+    {
+      "id": "Mercury_SC_400848",
+      "pred": 2,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -16.290170669555664,
+        -12.013422012329102,
+        -8.679400444030762,
+        -12.262163162231445
+      ]
+    },
+    {
+      "id": "Mercury_7005828",
+      "pred": 1,
+      "gold": 1,
+      "ok": 1,
+      "scores": [
+        -6.182965278625488,
+        -3.310546636581421,
+        -5.0888495445251465,
+        -4.099721908569336
+      ]
+    },
+    {
+      "id": "Mercury_7186935",
+      "pred": 1,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -4.989202976226807,
+        -3.582918882369995,
+        -4.3333845138549805,
+        -6.986470699310303
+      ]
+    },
+    {
+      "id": "Mercury_7216983",
+      "pred": 1,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -11.881817817687988,
+        -6.64195442199707,
+        -8.097576141357422,
+        -8.290369987487793
+      ]
+    },
+    {
+      "id": "Mercury_SC_408434",
+      "pred": 2,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -5.180964946746826,
+        -5.32981014251709,
+        -4.339013576507568,
+        -6.029752731323242
+      ]
+    },
+    {
+      "id": "Mercury_SC_416134",
+      "pred": 2,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -9.716787338256836,
+        -8.22037124633789,
+        -6.077031135559082,
+        -6.08636999130249
+      ]
+    },
+    {
+      "id": "MCAS_2000_8_32",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -4.424686431884766,
+        -4.8626861572265625,
+        -5.383284568786621,
+        -5.652316093444824
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2015_8_8",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -10.439613342285156,
+        -13.988689422607422,
+        -7.975034236907959,
+        -7.717282295227051
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2015_8_5",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -14.335620880126953,
+        -8.044468879699707,
+        -7.745383262634277,
+        -8.813982009887695
+      ]
+    },
+    {
+      "id": "MDSA_2013_8_7",
+      "pred": 3,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -5.875380516052246,
+        -6.430356025695801,
+        -4.837965965270996,
+        -4.43646240234375
+      ]
+    },
+    {
+      "id": "MDSA_2011_8_33",
+      "pred": 3,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -4.913520812988281,
+        -5.455186367034912,
+        -6.3501200675964355,
+        -3.367506504058838
+      ]
+    },
+    {
+      "id": "MCAS_2005_8_17",
+      "pred": 0,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -5.569308757781982,
+        -7.511136531829834,
+        -7.810085296630859,
+        -7.885177135467529
+      ]
+    },
+    {
+      "id": "Mercury_SC_400663",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -8.325849533081055,
+        -9.007522583007812,
+        -10.227384567260742,
+        -10.292652130126953
+      ]
+    },
+    {
+      "id": "Mercury_SC_400857",
+      "pred": 1,
+      "gold": 1,
+      "ok": 1,
+      "scores": [
+        -3.6232547760009766,
+        -3.214689016342163,
+        -3.8137130737304688,
+        -3.437333822250366
+      ]
+    },
+    {
+      "id": "Mercury_7090930",
+      "pred": 0,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -3.949476718902588,
+        -3.9883346557617188,
+        -4.846473693847656,
+        -3.9623842239379883
+      ]
+    },
+    {
+      "id": "Mercury_SC_400173",
+      "pred": 1,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -4.582058906555176,
+        -2.828674793243408,
+        -4.4959611892700195,
+        -2.972177505493164
+      ]
+    },
+    {
+      "id": "Mercury_7056910",
+      "pred": 2,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -18.74056625366211,
+        -14.221874237060547,
+        -14.026317596435547,
+        -15.356258392333984
+      ]
+    },
+    {
+      "id": "ACTAAP_2014_5_12",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -3.0448615550994873,
+        -3.094207763671875,
+        -2.3690428733825684,
+        -2.5298399925231934
+      ]
+    },
+    {
+      "id": "VASoL_2007_5_30",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -4.1145339012146,
+        -4.662535190582275,
+        -4.459883213043213,
+        -3.594325065612793
+      ]
+    },
+    {
+      "id": "Mercury_SC_401658",
+      "pred": 3,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -9.123867988586426,
+        -14.328696250915527,
+        -12.146307945251465,
+        -5.765433311462402
+      ]
+    },
+    {
+      "id": "VASoL_2009_5_23",
+      "pred": 3,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -13.648618698120117,
+        -11.062955856323242,
+        -9.06804084777832,
+        -6.636867523193359
+      ]
+    },
+    {
+      "id": "MCAS_2005_8_1",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -6.1814775466918945,
+        -4.936433792114258,
+        -3.2370498180389404,
+        -8.782310485839844
+      ]
+    },
+    {
+      "id": "Mercury_7268030",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -5.194128036499023,
+        -4.697830677032471,
+        -4.49527645111084,
+        -7.833595275878906
+      ]
+    },
+    {
+      "id": "AKDE&ED_2008_4_39",
+      "pred": 2,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -4.222622871398926,
+        -4.726833343505859,
+        -3.555746078491211,
+        -4.079563140869141
+      ]
+    },
+    {
+      "id": "Mercury_188948",
+      "pred": 3,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -8.439801216125488,
+        -8.562822341918945,
+        -8.083330154418945,
+        -7.667476654052734
+      ]
+    },
+    {
+      "id": "Mercury_7179865",
+      "pred": 3,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -5.192105770111084,
+        -5.010669231414795,
+        -5.195600509643555,
+        -4.485551357269287
+      ]
+    },
+    {
+      "id": "TIMSS_2007_8_pg125",
+      "pred": 3,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -11.171236038208008,
+        -7.597620010375977,
+        -8.687021255493164,
+        -7.075719833374023
+      ]
+    },
+    {
+      "id": "Mercury_7165813",
+      "pred": 2,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -16.76641845703125,
+        -15.462432861328125,
+        -15.263900756835938,
+        -17.397933959960938
+      ]
+    },
+    {
+      "id": "Mercury_7271320",
+      "pred": 3,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -2.994068145751953,
+        -3.723123550415039,
+        -3.216917037963867,
+        -2.884054183959961
+      ]
+    },
+    {
+      "id": "Mercury_416374",
+      "pred": 1,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -5.750080108642578,
+        -4.946022987365723,
+        -5.6712446212768555,
+        -5.289674282073975
+      ]
+    },
+    {
+      "id": "MDSA_2010_5_3",
+      "pred": 1,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -3.7708687782287598,
+        -3.06443452835083,
+        -4.536074161529541,
+        -3.5773110389709473
+      ]
+    },
+    {
+      "id": "LEAP_2012_8_10440",
+      "pred": 2,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -4.351833820343018,
+        -3.3461079597473145,
+        -3.182027816772461,
+        -3.503319501876831
+      ]
+    },
+    {
+      "id": "Mercury_SC_LBS10020",
+      "pred": 1,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -5.229914665222168,
+        -4.808425426483154,
+        -5.044063568115234,
+        -5.260817050933838
+      ]
+    },
+    {
+      "id": "Mercury_SC_409595",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -17.76266098022461,
+        -18.993846893310547,
+        -14.78827953338623,
+        -15.629923820495605
+      ]
+    },
+    {
+      "id": "MCAS_2000_8_34",
+      "pred": 3,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -14.249720573425293,
+        -10.35419750213623,
+        -8.282051086425781,
+        -6.980048179626465
+      ]
+    },
+    {
+      "id": "Mercury_7176208",
+      "pred": 0,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -4.080573558807373,
+        -4.556645393371582,
+        -5.360594749450684,
+        -5.125982284545898
+      ]
+    },
+    {
+      "id": "Mercury_7008033",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -6.008724212646484,
+        -6.624803066253662,
+        -7.7706451416015625,
+        -5.378248691558838
+      ]
+    },
+    {
+      "id": "CSZ20334",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -4.475325584411621,
+        -4.694385051727295,
+        -5.914531230926514,
+        -7.776813983917236
+      ]
+    },
+    {
+      "id": "Mercury_7210018",
+      "pred": 1,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -3.967928409576416,
+        -3.320478916168213,
+        -3.4321482181549072,
+        -5.057406902313232
+      ]
+    },
+    {
+      "id": "MCAS_2009_5_6511",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -10.554825782775879,
+        -12.431594848632812,
+        -8.993127822875977,
+        -7.834376811981201
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2013_8_41",
+      "pred": 2,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -13.87386703491211,
+        -12.037410736083984,
+        -11.75356674194336,
+        -14.185527801513672
+      ]
+    },
+    {
+      "id": "Mercury_SC_LBS10939",
+      "pred": 3,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -9.069921493530273,
+        -5.191495895385742,
+        -5.254502773284912,
+        -4.438287734985352
+      ]
+    },
+    {
+      "id": "ACTAAP_2010_7_17",
+      "pred": 1,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -4.025903224945068,
+        -3.3898894786834717,
+        -3.9817347526550293,
+        -4.040931701660156
+      ]
+    },
+    {
+      "id": "MCAS_2011_8_17685",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -2.995206832885742,
+        -2.6649553775787354,
+        -3.824880361557007,
+        -2.3872766494750977
+      ]
+    },
+    {
+      "id": "Mercury_SC_415071",
+      "pred": 3,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -9.26076602935791,
+        -7.067914009094238,
+        -8.93316650390625,
+        -5.844419002532959
+      ]
+    },
+    {
+      "id": "Mercury_7214585",
+      "pred": 2,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -13.192509651184082,
+        -12.679280281066895,
+        -12.028968811035156,
+        -12.476371765136719
+      ]
+    },
+    {
+      "id": "Mercury_416504",
+      "pred": 1,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -5.02583122253418,
+        -4.054732799530029,
+        -4.111480712890625,
+        -4.766019821166992
+      ]
+    },
+    {
+      "id": "ACTAAP_2010_7_10",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -7.040486812591553,
+        -3.150031089782715,
+        -3.068087339401245,
+        -4.019773006439209
+      ]
+    },
+    {
+      "id": "Mercury_401785",
+      "pred": 0,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -4.943074703216553,
+        -6.775326728820801,
+        -6.986878871917725,
+        -6.907278537750244
+      ]
+    },
+    {
+      "id": "Mercury_401215",
+      "pred": 0,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -3.2539167404174805,
+        -6.065661430358887,
+        -3.391000747680664,
+        -6.319333076477051
+      ]
+    },
+    {
+      "id": "Mercury_7263008",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -4.6741943359375,
+        -5.439713478088379,
+        -4.082345962524414,
+        -4.958590507507324
+      ]
+    },
+    {
+      "id": "Mercury_412701",
+      "pred": 1,
+      "gold": 1,
+      "ok": 1,
+      "scores": [
+        -4.275691509246826,
+        -4.092328071594238,
+        -6.85366153717041,
+        -4.909214019775391
+      ]
+    },
+    {
+      "id": "Mercury_7005093",
+      "pred": 2,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -5.371510028839111,
+        -5.294185161590576,
+        -5.011748313903809,
+        -5.105299949645996
+      ]
+    },
+    {
+      "id": "Mercury_SC_400658",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -15.008065223693848,
+        -5.27963924407959,
+        -7.716407775878906,
+        -4.871008396148682
+      ]
+    },
+    {
+      "id": "MCAS_1999_4_4",
+      "pred": 0,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -2.494511127471924,
+        -2.8743882179260254,
+        -3.192714214324951,
+        -3.219494104385376
+      ]
+    },
+    {
+      "id": "TIMSS_2007_8_pg26",
+      "pred": 0,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -9.52321720123291,
+        -15.878374099731445,
+        -14.194490432739258,
+        -15.749147415161133
+      ]
+    },
+    {
+      "id": "Mercury_412755",
+      "pred": 1,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -2.6539194583892822,
+        -2.452099323272705,
+        -2.762699842453003,
+        -3.0290818214416504
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2015_8_33",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -6.719491481781006,
+        -5.634469985961914,
+        -6.1474504470825195,
+        -5.008220672607422
+      ]
+    },
+    {
+      "id": "MEA_2014_8_18",
+      "pred": 3,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -6.148580551147461,
+        -6.121188163757324,
+        -3.6017606258392334,
+        -3.5679378509521484
+      ]
+    },
+    {
+      "id": "Mercury_SC_413242",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -2.6552090644836426,
+        -2.7970893383026123,
+        -2.6615638732910156,
+        -4.070487022399902
+      ]
+    },
+    {
+      "id": "Mercury_177153",
+      "pred": 0,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -2.7589478492736816,
+        -2.9110536575317383,
+        -3.0474345684051514,
+        -4.484419345855713
+      ]
+    },
+    {
+      "id": "Mercury_7040758",
+      "pred": 3,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -8.803886413574219,
+        -7.638022422790527,
+        -7.520925998687744,
+        -6.998291015625
+      ]
+    },
+    {
+      "id": "MEA_2010_8_9",
+      "pred": 0,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -6.349639415740967,
+        -12.758193969726562,
+        -7.064609050750732,
+        -6.68528413772583
+      ]
+    },
+    {
+      "id": "Mercury_416414",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -11.95527172088623,
+        -13.195857048034668,
+        -12.46479320526123,
+        -4.380422592163086
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2012_8_18",
+      "pred": 1,
+      "gold": 1,
+      "ok": 1,
+      "scores": [
+        -11.846548080444336,
+        -10.549825668334961,
+        -13.453374862670898,
+        -12.953222274780273
+      ]
+    },
+    {
+      "id": "Mercury_7003623",
+      "pred": 3,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -6.6831817626953125,
+        -5.771878242492676,
+        -6.024795055389404,
+        -4.603867530822754
+      ]
+    },
+    {
+      "id": "Mercury_SC_409682",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -16.723453521728516,
+        -16.822574615478516,
+        -13.207736015319824,
+        -14.236010551452637
+      ]
+    },
+    {
+      "id": "TIMSS_2011_4_pg42",
+      "pred": 1,
+      "gold": 1,
+      "ok": 1,
+      "scores": [
+        -4.300065994262695,
+        -4.106967926025391,
+        -5.4009222984313965,
+        -5.37146520614624
+      ]
+    },
+    {
+      "id": "Mercury_7015680",
+      "pred": 3,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -7.796379089355469,
+        -6.511849880218506,
+        -8.274142265319824,
+        -6.414882659912109
+      ]
+    },
+    {
+      "id": "NCEOGA_2013_8_53",
+      "pred": 1,
+      "gold": 1,
+      "ok": 1,
+      "scores": [
+        -5.418050765991211,
+        -4.184948921203613,
+        -5.781440258026123,
+        -5.173007011413574
+      ]
+    },
+    {
+      "id": "Mercury_182700",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -3.5349557399749756,
+        -5.48419713973999,
+        -4.237709999084473,
+        -4.286482810974121
+      ]
+    },
+    {
+      "id": "Mercury_SC_409576",
+      "pred": 1,
+      "gold": 1,
+      "ok": 1,
+      "scores": [
+        -4.885738372802734,
+        -4.431403160095215,
+        -5.327908515930176,
+        -4.5219926834106445
+      ]
+    },
+    {
+      "id": "Mercury_7215478",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -8.816433906555176,
+        -11.364904403686523,
+        -15.501686096191406,
+        -12.315211296081543
+      ]
+    },
+    {
+      "id": "VASoL_2010_3_6",
+      "pred": 1,
+      "gold": 1,
+      "ok": 1,
+      "scores": [
+        -4.274721622467041,
+        -4.107120990753174,
+        -5.07276725769043,
+        -4.208998680114746
+      ]
+    },
+    {
+      "id": "Mercury_SC_405062",
+      "pred": 1,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -10.744524002075195,
+        -10.276750564575195,
+        -10.53245735168457,
+        -10.50755500793457
+      ]
+    },
+    {
+      "id": "Mercury_7092330",
+      "pred": 0,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -4.204416275024414,
+        -4.926699161529541,
+        -5.151284694671631,
+        -4.557277679443359
+      ]
+    },
+    {
+      "id": "Mercury_7041265",
+      "pred": 2,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -2.5805296897888184,
+        -2.516056537628174,
+        -2.38409686088562,
+        -2.6694912910461426
+      ]
+    },
+    {
+      "id": "MEA_2010_8_15-v1",
+      "pred": 1,
+      "gold": 1,
+      "ok": 1,
+      "scores": [
+        -6.013072490692139,
+        -4.376946449279785,
+        -5.173684120178223,
+        -6.9994025230407715
+      ]
+    },
+    {
+      "id": "Mercury_7271198",
+      "pred": 1,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -2.622427463531494,
+        -2.263274669647217,
+        -3.8002326488494873,
+        -4.083081245422363
+      ]
+    },
+    {
+      "id": "Mercury_416375",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -8.95724105834961,
+        -14.752994537353516,
+        -10.248794555664062,
+        -9.476150512695312
+      ]
+    },
+    {
+      "id": "Mercury_176558",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -3.448319911956787,
+        -4.013665676116943,
+        -4.310781478881836,
+        -4.960134029388428
+      ]
+    },
+    {
+      "id": "Mercury_SC_416173",
+      "pred": 0,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -4.472931861877441,
+        -4.623749732971191,
+        -4.898960590362549,
+        -6.408064842224121
+      ]
+    },
+    {
+      "id": "TIMSS_2003_4_pg34",
+      "pred": 2,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -6.323707580566406,
+        -5.254181861877441,
+        -5.057307243347168,
+        -5.1840643882751465
+      ]
+    },
+    {
+      "id": "Mercury_7222670",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -4.746345520019531,
+        -4.2993998527526855,
+        -3.9271693229675293,
+        -7.533845901489258
+      ]
+    },
+    {
+      "id": "Mercury_7234518",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -5.82880973815918,
+        -6.395778656005859,
+        -5.5399603843688965,
+        -7.9993791580200195
+      ]
+    },
+    {
+      "id": "Mercury_SC_414361",
+      "pred": 2,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -10.08404541015625,
+        -8.400216102600098,
+        -6.569732189178467,
+        -10.281099319458008
+      ]
+    },
+    {
+      "id": "Mercury_SC_405059",
+      "pred": 2,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -9.203383445739746,
+        -10.557860374450684,
+        -5.451766014099121,
+        -8.964027404785156
+      ]
+    },
+    {
+      "id": "AIMS_2009_4_20",
+      "pred": 2,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -3.5534963607788086,
+        -4.038808822631836,
+        -3.0896267890930176,
+        -3.5065793991088867
+      ]
+    },
+    {
+      "id": "Mercury_7122850",
+      "pred": 1,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -8.798604011535645,
+        -6.019425392150879,
+        -10.214458465576172,
+        -8.727663040161133
+      ]
+    },
+    {
+      "id": "MCAS_2011_8_17696",
+      "pred": 2,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -11.418474197387695,
+        -14.309816360473633,
+        -4.559570789337158,
+        -4.815688133239746
+      ]
+    },
+    {
+      "id": "Mercury_7084315",
+      "pred": 3,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -7.968570232391357,
+        -6.883477210998535,
+        -7.325901985168457,
+        -4.799513816833496
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2015_4_13",
+      "pred": 1,
+      "gold": 1,
+      "ok": 1,
+      "scores": [
+        -10.87741470336914,
+        -8.18960952758789,
+        -9.32632827758789,
+        -10.39303970336914
+      ]
+    },
+    {
+      "id": "Mercury_SC_402122",
+      "pred": 1,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -5.9718756675720215,
+        -3.8021461963653564,
+        -5.402874946594238,
+        -5.2167558670043945
+      ]
+    },
+    {
+      "id": "MSA_2013_5_6",
+      "pred": 2,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -15.327763557434082,
+        -12.419590950012207,
+        -8.349651336669922,
+        -15.218297004699707
+      ]
+    },
+    {
+      "id": "Mercury_7092190",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -12.67245101928711,
+        -16.50832748413086,
+        -13.319759368896484,
+        -15.158458709716797
+      ]
+    },
+    {
+      "id": "Mercury_401643",
+      "pred": 1,
+      "gold": 1,
+      "ok": 1,
+      "scores": [
+        -4.570362091064453,
+        -3.5758352279663086,
+        -4.525755405426025,
+        -4.984709739685059
+      ]
+    },
+    {
+      "id": "ACTAAP_2013_5_5",
+      "pred": 2,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -14.100061416625977,
+        -9.051655769348145,
+        -8.26906681060791,
+        -17.289527893066406
+      ]
+    },
+    {
+      "id": "Mercury_7016363",
+      "pred": 1,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -6.0389790534973145,
+        -3.8466787338256836,
+        -4.5360798835754395,
+        -4.820158958435059
+      ]
+    },
+    {
+      "id": "Mercury_SC_400132",
+      "pred": 2,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -5.9410200119018555,
+        -8.5374755859375,
+        -4.6661248207092285,
+        -10.215755462646484
+      ]
+    },
+    {
+      "id": "Mercury_SC_401774",
+      "pred": 1,
+      "gold": 1,
+      "ok": 1,
+      "scores": [
+        -4.484309673309326,
+        -2.263333559036255,
+        -2.6185638904571533,
+        -2.929903745651245
+      ]
+    },
+    {
+      "id": "Mercury_178553",
+      "pred": 0,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -13.28164291381836,
+        -14.530651092529297,
+        -14.838085174560547,
+        -14.683589935302734
+      ]
+    },
+    {
+      "id": "VASoL_2009_5_36",
+      "pred": 2,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -7.492557525634766,
+        -8.80153751373291,
+        -6.58540153503418,
+        -7.476716041564941
+      ]
+    },
+    {
+      "id": "Mercury_177188",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -3.0467162132263184,
+        -3.401585578918457,
+        -3.346776008605957,
+        -4.160887718200684
+      ]
+    },
+    {
+      "id": "MCAS_2004_8_22",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -5.986741065979004,
+        -12.445144653320312,
+        -9.49256420135498,
+        -10.293888092041016
+      ]
+    },
+    {
+      "id": "Mercury_411737",
+      "pred": 0,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -8.340022087097168,
+        -9.265559196472168,
+        -9.902338981628418,
+        -8.703974723815918
+      ]
+    },
+    {
+      "id": "Mercury_SC_414356",
+      "pred": 3,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -4.279175758361816,
+        -5.792273044586182,
+        -4.550297260284424,
+        -3.9879162311553955
+      ]
+    },
+    {
+      "id": "Mercury_407661",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -4.5384321212768555,
+        -4.472831726074219,
+        -3.69187593460083,
+        -3.204477548599243
+      ]
+    },
+    {
+      "id": "Mercury_SC_405865",
+      "pred": 0,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -7.759407043457031,
+        -8.678911209106445,
+        -8.4857759475708,
+        -10.319300651550293
+      ]
+    },
+    {
+      "id": "Mercury_7044520",
+      "pred": 2,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -13.435772895812988,
+        -13.812893867492676,
+        -11.812816619873047,
+        -12.723093032836914
+      ]
+    },
+    {
+      "id": "ACTAAP_2007_7_18",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -16.988792419433594,
+        -14.502693176269531,
+        -8.419013023376465,
+        -6.925645351409912
+      ]
+    },
+    {
+      "id": "Mercury_190803",
+      "pred": 0,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -8.559487342834473,
+        -9.942813873291016,
+        -11.189361572265625,
+        -9.218733787536621
+      ]
+    },
+    {
+      "id": "Mercury_400347",
+      "pred": 3,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -3.6898741722106934,
+        -3.7751452922821045,
+        -3.682237148284912,
+        -3.545060873031616
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2008_8_29",
+      "pred": 0,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -6.605920791625977,
+        -7.127885818481445,
+        -10.1122465133667,
+        -8.6035795211792
+      ]
+    },
+    {
+      "id": "Mercury_7016853",
+      "pred": 1,
+      "gold": 1,
+      "ok": 1,
+      "scores": [
+        -13.131674766540527,
+        -7.090866565704346,
+        -10.182182312011719,
+        -10.401754379272461
+      ]
+    },
+    {
+      "id": "Mercury_SC_408925",
+      "pred": 1,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -3.4687862396240234,
+        -3.267742156982422,
+        -3.4303481578826904,
+        -3.4883410930633545
+      ]
+    },
+    {
+      "id": "Mercury_7141418",
+      "pred": 1,
+      "gold": 1,
+      "ok": 1,
+      "scores": [
+        -4.543857097625732,
+        -3.024515151977539,
+        -5.155917644500732,
+        -3.4163737297058105
+      ]
+    },
+    {
+      "id": "MEAP_2005_8_33",
+      "pred": 1,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -6.207486629486084,
+        -4.350888252258301,
+        -7.234877586364746,
+        -5.379307746887207
+      ]
+    },
+    {
+      "id": "Mercury_7248150",
+      "pred": 1,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -4.656721115112305,
+        -4.1331706047058105,
+        -6.068065643310547,
+        -4.552017688751221
+      ]
+    },
+    {
+      "id": "Mercury_7041528",
+      "pred": 2,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -4.980404376983643,
+        -4.9909820556640625,
+        -4.578967571258545,
+        -5.406217575073242
+      ]
+    },
+    {
+      "id": "Mercury_7212853",
+      "pred": 3,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -6.112035274505615,
+        -7.210919380187988,
+        -6.103677272796631,
+        -4.404877185821533
+      ]
+    },
+    {
+      "id": "MEA_2013_5_9",
+      "pred": 1,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -7.036440849304199,
+        -4.770859241485596,
+        -8.394549369812012,
+        -5.990758419036865
+      ]
+    },
+    {
+      "id": "Mercury_7161473",
+      "pred": 1,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -4.0175676345825195,
+        -3.453343391418457,
+        -4.386970043182373,
+        -3.5002121925354004
+      ]
+    },
+    {
+      "id": "Mercury_7003990",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -6.166726112365723,
+        -3.337435483932495,
+        -4.671393394470215,
+        -2.623338460922241
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2015_8_22",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -6.698413848876953,
+        -9.901422500610352,
+        -9.098321914672852,
+        -6.998589992523193
+      ]
+    },
+    {
+      "id": "Mercury_SC_400041",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -7.1183366775512695,
+        -6.589665412902832,
+        -6.216975688934326,
+        -7.375424385070801
+      ]
+    },
+    {
+      "id": "MCAS_2010_8_12012",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -4.230548858642578,
+        -4.839007377624512,
+        -3.7213778495788574,
+        -3.250230550765991
+      ]
+    },
+    {
+      "id": "Mercury_7161298",
+      "pred": 1,
+      "gold": 1,
+      "ok": 1,
+      "scores": [
+        -2.9700684547424316,
+        -2.61684250831604,
+        -3.3851706981658936,
+        -3.336599826812744
+      ]
+    },
+    {
+      "id": "Mercury_7124355",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -4.3102569580078125,
+        -10.151029586791992,
+        -7.098367214202881,
+        -6.277721405029297
+      ]
+    },
+    {
+      "id": "Mercury_7108238",
+      "pred": 1,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -11.993085861206055,
+        -6.519350528717041,
+        -14.472837448120117,
+        -8.76833724975586
+      ]
+    },
+    {
+      "id": "Mercury_177678",
+      "pred": 0,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -6.38041353225708,
+        -8.469018936157227,
+        -7.459563732147217,
+        -7.37128210067749
+      ]
+    },
+    {
+      "id": "Mercury_7206133",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -10.474809646606445,
+        -11.494001388549805,
+        -17.80448341369629,
+        -9.939098358154297
+      ]
+    },
+    {
+      "id": "MDSA_2011_4_5",
+      "pred": 1,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -7.3747100830078125,
+        -6.52766752243042,
+        -7.258232116699219,
+        -6.845254421234131
+      ]
+    },
+    {
+      "id": "Mercury_7027108",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -4.5170464515686035,
+        -6.526980400085449,
+        -6.445137023925781,
+        -5.810826301574707
+      ]
+    },
+    {
+      "id": "Mercury_182368",
+      "pred": 3,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -10.328296661376953,
+        -9.8720703125,
+        -7.597809791564941,
+        -6.93234920501709
+      ]
+    },
+    {
+      "id": "Mercury_7056665",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -6.92951774597168,
+        -7.701233386993408,
+        -4.787964820861816,
+        -6.4396209716796875
+      ]
+    },
+    {
+      "id": "Mercury_7159880",
+      "pred": 3,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -14.540433883666992,
+        -14.310819625854492,
+        -12.878629684448242,
+        -8.408336639404297
+      ]
+    },
+    {
+      "id": "Mercury_SC_416097",
+      "pred": 0,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -5.161995887756348,
+        -6.596009254455566,
+        -6.406651496887207,
+        -5.868060111999512
+      ]
+    },
+    {
+      "id": "Mercury_176610",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -5.123586177825928,
+        -5.205173969268799,
+        -3.5905590057373047,
+        -3.758492946624756
+      ]
+    },
+    {
+      "id": "Mercury_7077490",
+      "pred": 1,
+      "gold": 1,
+      "ok": 1,
+      "scores": [
+        -6.5414137840271,
+        -5.803973197937012,
+        -6.060573577880859,
+        -7.22212553024292
+      ]
+    },
+    {
+      "id": "Mercury_404720",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -6.9974164962768555,
+        -3.4880120754241943,
+        -3.393576145172119,
+        -2.887744426727295
+      ]
+    },
+    {
+      "id": "NCEOGA_2013_8_3",
+      "pred": 3,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -2.6777877807617188,
+        -2.490941286087036,
+        -2.3857128620147705,
+        -2.126858949661255
+      ]
+    },
+    {
+      "id": "TIMSS_2003_4_pg12",
+      "pred": 2,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -5.345653533935547,
+        -6.538688659667969,
+        -4.170296669006348,
+        -4.314921855926514
+      ]
+    },
+    {
+      "id": "Mercury_SC_414155",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -12.615218162536621,
+        -15.367079734802246,
+        -14.272246360778809,
+        -5.413862705230713
+      ]
+    },
+    {
+      "id": "Mercury_SC_401771",
+      "pred": 2,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -10.699219703674316,
+        -10.134292602539062,
+        -7.752564430236816,
+        -11.476836204528809
+      ]
+    },
+    {
+      "id": "Mercury_7092400",
+      "pred": 2,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -9.882392883300781,
+        -9.822937965393066,
+        -4.770876884460449,
+        -10.417491912841797
+      ]
+    },
+    {
+      "id": "Mercury_SC_401296",
+      "pred": 2,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -8.272346496582031,
+        -10.240446090698242,
+        -7.347454071044922,
+        -11.67489242553711
+      ]
+    },
+    {
+      "id": "MDSA_2007_8_25",
+      "pred": 1,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -4.494187831878662,
+        -3.3346893787384033,
+        -4.401805400848389,
+        -4.814014434814453
+      ]
+    },
+    {
+      "id": "CSZ_2009_8_CSZ30585",
+      "pred": 1,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -3.761382818222046,
+        -3.276130437850952,
+        -3.8679330348968506,
+        -4.099522113800049
+      ]
+    },
+    {
+      "id": "Mercury_SC_401155",
+      "pred": 2,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -9.907059669494629,
+        -11.407173156738281,
+        -5.566001892089844,
+        -9.138771057128906
+      ]
+    },
+    {
+      "id": "Mercury_7174668",
+      "pred": 2,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -5.151660919189453,
+        -4.385641098022461,
+        -4.077336311340332,
+        -4.23827600479126
+      ]
+    },
+    {
+      "id": "TAKS_2009_5_21",
+      "pred": 3,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -8.448196411132812,
+        -8.167747497558594,
+        -6.2416486740112305,
+        -4.968160629272461
+      ]
+    },
+    {
+      "id": "Mercury_403974",
+      "pred": 1,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -4.723294734954834,
+        -3.897913694381714,
+        -4.549899101257324,
+        -5.199802398681641
+      ]
+    },
+    {
+      "id": "Mercury_7217683",
+      "pred": 2,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -8.604475975036621,
+        -9.878690719604492,
+        -5.5304059982299805,
+        -7.208216667175293
+      ]
+    },
+    {
+      "id": "NYSEDREGENTS_2010_4_23",
+      "pred": 1,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -6.604034423828125,
+        -5.920055866241455,
+        -6.101278305053711
+      ]
+    },
+    {
+      "id": "MCAS_2012_8_23645",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -3.08236026763916,
+        -3.4202470779418945,
+        -3.4443137645721436,
+        -4.591979503631592
+      ]
+    },
+    {
+      "id": "Mercury_SC_405883",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -8.533531188964844,
+        -7.557366371154785,
+        -5.919395923614502,
+        -3.9919326305389404
+      ]
+    },
+    {
+      "id": "Mercury_403937",
+      "pred": 0,
+      "gold": 0,
+      "ok": 1,
+      "scores": [
+        -2.6576690673828125,
+        -4.113758563995361,
+        -3.4578020572662354,
+        -3.0280895233154297
+      ]
+    },
+    {
+      "id": "VASoL_2009_3_21",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -8.729124069213867,
+        -6.4365057945251465,
+        -3.1209778785705566,
+        -4.822542667388916
+      ]
+    },
+    {
+      "id": "Mercury_400089",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -5.5575714111328125,
+        -5.486438751220703,
+        -4.312975883483887,
+        -6.092572212219238
+      ]
+    },
+    {
+      "id": "Mercury_SC_415738",
+      "pred": 2,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -14.633262634277344,
+        -8.94113540649414,
+        -6.5023112297058105,
+        -14.971961975097656
+      ]
+    },
+    {
+      "id": "Mercury_7068985",
+      "pred": 3,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -7.786355495452881,
+        -9.351211547851562,
+        -10.685687065124512,
+        -6.3480377197265625
+      ]
+    },
+    {
+      "id": "MCAS_2003_5_10",
+      "pred": 1,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -6.36366081237793,
+        -3.170917510986328,
+        -3.665358066558838,
+        -4.6988325119018555
+      ]
+    },
+    {
+      "id": "Mercury_416579",
+      "pred": 2,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -9.353347778320312,
+        -7.833056449890137,
+        -5.902472019195557,
+        -6.180755615234375
+      ]
+    },
+    {
+      "id": "TIMSS_2003_4_pg81",
+      "pred": 1,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -9.877097129821777,
+        -8.555891036987305,
+        -12.111034393310547,
+        -13.517620086669922
+      ]
+    },
+    {
+      "id": "Mercury_7210385",
+      "pred": 1,
+      "gold": 1,
+      "ok": 1,
+      "scores": [
+        -2.8291237354278564,
+        -2.627742052078247,
+        -3.1132683753967285,
+        -3.022306442260742
+      ]
+    },
+    {
+      "id": "Mercury_7271355",
+      "pred": 1,
+      "gold": 1,
+      "ok": 1,
+      "scores": [
+        -16.472148895263672,
+        -6.087272644042969,
+        -14.838329315185547,
+        -13.115596771240234
+      ]
+    },
+    {
+      "id": "Mercury_7098928",
+      "pred": 0,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -5.58473539352417,
+        -6.475439071655273,
+        -6.307002067565918,
+        -6.798122406005859
+      ]
+    },
+    {
+      "id": "Mercury_400574",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -5.075929641723633,
+        -5.00616979598999,
+        -5.442499160766602,
+        -4.03573751449585
+      ]
+    },
+    {
+      "id": "Mercury_7001540",
+      "pred": 3,
+      "gold": 2,
+      "ok": 0,
+      "scores": [
+        -4.373080730438232,
+        -4.700021743774414,
+        -5.221698760986328,
+        -4.203774452209473
+      ]
+    },
+    {
+      "id": "Mercury_SC_400842",
+      "pred": 3,
+      "gold": 3,
+      "ok": 1,
+      "scores": [
+        -7.826603889465332,
+        -6.8583807945251465,
+        -7.105251789093018,
+        -6.775300979614258
+      ]
+    },
+    {
+      "id": "LEAP_2004_4_10260",
+      "pred": 2,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -7.069555282592773,
+        -7.433218002319336,
+        -5.592077255249023,
+        -6.428426265716553
+      ]
+    },
+    {
+      "id": "TIMSS_2003_4_pg13",
+      "pred": 2,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -6.764535427093506,
+        -9.386964797973633,
+        -4.723278522491455,
+        -7.04367208480835
+      ]
+    },
+    {
+      "id": "Mercury_SC_408426",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -6.09203577041626,
+        -2.9255552291870117,
+        -2.4071755409240723,
+        -7.072518348693848
+      ]
+    },
+    {
+      "id": "Mercury_7082670",
+      "pred": 2,
+      "gold": 2,
+      "ok": 1,
+      "scores": [
+        -4.84157657623291,
+        -5.021669864654541,
+        -3.9561173915863037,
+        -4.723351001739502
+      ]
+    },
+    {
+      "id": "ACTAAP_2010_5_15",
+      "pred": 0,
+      "gold": 3,
+      "ok": 0,
+      "scores": [
+        -5.3999409675598145,
+        -7.178682327270508,
+        -5.433420658111572,
+        -7.046523571014404
+      ]
+    },
+    {
+      "id": "Mercury_7239890",
+      "pred": 3,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -8.972700119018555,
+        -8.556258201599121,
+        -8.146956443786621,
+        -7.83383846282959
+      ]
+    },
+    {
+      "id": "Mercury_7235970",
+      "pred": 3,
+      "gold": 1,
+      "ok": 0,
+      "scores": [
+        -8.34016227722168,
+        -11.19760513305664,
+        -8.509048461914062,
+        -6.788410186767578
+      ]
+    },
+    {
+      "id": "Mercury_402102",
+      "pred": 1,
+      "gold": 1,
+      "ok": 1,
+      "scores": [
+        -16.464902877807617,
+        -12.28993034362793,
+        -15.62666130065918,
+        -14.816389083862305
+      ]
+    },
+    {
+      "id": "Mercury_7217595",
+      "pred": 1,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -9.280590057373047,
+        -5.921938896179199,
+        -7.830777168273926,
+        -7.849606990814209
+      ]
+    },
+    {
+      "id": "OHAT_2011_5_37",
+      "pred": 3,
+      "gold": 0,
+      "ok": 0,
+      "scores": [
+        -5.182812690734863,
+        -6.13957405090332,
+        -4.920258522033691,
+        -4.4654340744018555
+      ]
+    }
+  ]
+}

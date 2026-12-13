@@ -1,0 +1,100 @@
+
+moe
+stock tinystories 128 rows, 12288 tokens; NLL 1.0153809, PPL 2.76041, top1 8767/12288 (71.346%)
+stock wikitext  64 rows,  6139 tokens; NLL 4.8727410, PPL 130.67861, top1 1149/6139 (18.716%)
+1_buggy tinystories 128 rows, 12288 tokens; NLL 1.0883267, PPL 2.96930, top1 8544/12288 (69.531%)
+1_buggy wikitext  64 rows,  6139 tokens; NLL 4.8858584, PPL 132.40407, top1 1142/6139 (18.602%)
+1_corrected tinystories 128 rows, 12288 tokens; NLL 1.0502625, PPL 2.85840, top1 8676/12288 (70.605%)
+1_corrected wikitext  64 rows,  6139 tokens; NLL 4.8916671, PPL 133.17540, top1 1146/6139 (18.668%)
+1_restore_router tinystories 128 rows, 12288 tokens; NLL 1.0786992, PPL 2.94085, top1 8599/12288 (69.979%)
+1_restore_router wikitext  64 rows,  6139 tokens; NLL 4.9278010, PPL 138.07555, top1 1124/6139 (18.309%)
+1_restore_inputs tinystories 128 rows, 12288 tokens; NLL 1.0672190, PPL 2.90728, top1 8615/12288 (70.109%)
+1_restore_inputs wikitext  64 rows,  6139 tokens; NLL 4.8752559, PPL 131.00768, top1 1147/6139 (18.684%)
+4_buggy tinystories 128 rows, 12288 tokens; NLL 1.4402647, PPL 4.22181, top1 7469/12288 (60.783%)
+4_buggy wikitext  64 rows,  6139 tokens; NLL 5.3233867, PPL 205.07724, top1 991/6139 (16.143%)
+4_corrected tinystories 128 rows, 12288 tokens; NLL 1.2333297, PPL 3.43264, top1 8062/12288 (65.609%)
+4_corrected wikitext  64 rows,  6139 tokens; NLL 5.1170100, PPL 166.83578, top1 1079/6139 (17.576%)
+4_restore_router tinystories 128 rows, 12288 tokens; NLL 1.4404937, PPL 4.22278, top1 7384/12288 (60.091%)
+4_restore_router wikitext  64 rows,  6139 tokens; NLL 5.3156181, PPL 203.49026, top1 1000/6139 (16.289%)
+4_restore_inputs tinystories 128 rows, 12288 tokens; NLL 1.2362078, PPL 3.44253, top1 8091/12288 (65.845%)
+4_restore_inputs wikitext  64 rows,  6139 tokens; NLL 5.1315134, PPL 169.27311, top1 1061/6139 (17.283%)
+1 tinystories 128 groups, group rows 1..1; paired NLL A−B 0.0380642, weighted cluster 95% percentile [0.032238 0.043882], group means positive 109/128; paired top1 pp A−B -1.0742; cluster interval [-1.4648 -0.6917]
+1 wikitext 4 groups, group rows 6..41; paired NLL A−B -0.0058087, weighted cluster 95% percentile [-0.035699  0.04359 ], group means positive 2/4; paired top1 pp A−B -0.0652; cluster interval [-0.744   0.1444]
+4 tinystories 128 groups, group rows 1..1; paired NLL A−B 0.2069350, weighted cluster 95% percentile [0.193411 0.221035], group means positive 128/128; paired top1 pp A−B -4.8258; cluster interval [-5.3955 -4.2643]
+4 wikitext 4 groups, group rows 6..41; paired NLL A−B 0.2063767, weighted cluster 95% percentile [0.151361 0.305167], group means positive 4/4; paired top1 pp A−B -1.4335; cluster interval [-1.6741 -1.2255]
+
+retain
+corrected  64 rows, 10546 tokens; NLL 3.4907500, PPL 32.81055
+pristine  64 rows, 10546 tokens; NLL 3.4907500, PPL 32.81055
+stock  64 rows, 10546 tokens; NLL 3.5071508, PPL 33.35310
+raw ARC corrected: 33/64
+raw ARC pristine: 33/64
+raw ARC stock: 30/64
+corrected pristine 4 groups, group rows 6..35; paired NLL A−B 0.0000000, weighted cluster 95% percentile [0. 0.], group means positive 0/4
+ARC correct 37 vs 37/64, A only 0, B only 0; exact paired p=1
+corrected stock 4 groups, group rows 6..35; paired NLL A−B -0.0164008, weighted cluster 95% percentile [-0.024827 -0.010052], group means positive 0/4
+ARC correct 37 vs 34/64, A only 4, B only 1; exact paired p=0.375
+pristine stock 4 groups, group rows 6..35; paired NLL A−B -0.0164008, weighted cluster 95% percentile [-0.024827 -0.010052], group means positive 0/4
+ARC correct 37 vs 34/64, A only 4, B only 1; exact paired p=0.375
+
+axis
+isolated_native  96 rows,  9120 tokens; NLL 3.7213822, PPL 41.32147
+isolated_output_axis  96 rows,  9120 tokens; NLL 3.7350800, PPL 41.89138
+stage_native  96 rows,  9120 tokens; NLL 3.7484077, PPL 42.45343
+stage_output_axis  96 rows,  9120 tokens; NLL 3.7598432, PPL 42.94169
+stock  96 rows,  9120 tokens; NLL 3.7208238, PPL 41.29840
+isolated_native isolated_output_axis 6 groups, group rows 1..37; paired NLL A−B -0.0136978, weighted cluster 95% percentile [-0.019779 -0.010292], group means positive 0/6
+ARC correct 51 vs 47/96, A only 4, B only 0; exact paired p=0.125
+isolated_native stage_native 6 groups, group rows 1..37; paired NLL A−B -0.0270255, weighted cluster 95% percentile [-0.03467  -0.022607], group means positive 0/6
+ARC correct 51 vs 49/96, A only 4, B only 2; exact paired p=0.6875
+isolated_native stage_output_axis 6 groups, group rows 1..37; paired NLL A−B -0.0384610, weighted cluster 95% percentile [-0.046145 -0.034197], group means positive 0/6
+ARC correct 51 vs 49/96, A only 4, B only 2; exact paired p=0.6875
+isolated_native stock 6 groups, group rows 1..37; paired NLL A−B 0.0005584, weighted cluster 95% percentile [-0.001991  0.002047], group means positive 4/6
+ARC correct 51 vs 51/96, A only 0, B only 0; exact paired p=1
+isolated_output_axis stage_native 6 groups, group rows 1..37; paired NLL A−B -0.0133277, weighted cluster 95% percentile [-0.02168 -0.006  ], group means positive 1/6
+ARC correct 47 vs 49/96, A only 0, B only 2; exact paired p=0.5
+isolated_output_axis stage_output_axis 6 groups, group rows 1..37; paired NLL A−B -0.0247632, weighted cluster 95% percentile [-0.031781 -0.019455], group means positive 0/6
+ARC correct 47 vs 49/96, A only 0, B only 2; exact paired p=0.5
+isolated_output_axis stock 6 groups, group rows 1..37; paired NLL A−B 0.0142563, weighted cluster 95% percentile [0.010625 0.01921 ], group means positive 6/6
+ARC correct 47 vs 51/96, A only 0, B only 4; exact paired p=0.125
+stage_native stage_output_axis 6 groups, group rows 1..37; paired NLL A−B -0.0114355, weighted cluster 95% percentile [-0.013954 -0.009543], group means positive 0/6
+ARC correct 49 vs 49/96, A only 0, B only 0; exact paired p=1
+stage_native stock 6 groups, group rows 1..37; paired NLL A−B 0.0275839, weighted cluster 95% percentile [0.022003 0.035115], group means positive 6/6
+ARC correct 49 vs 51/96, A only 2, B only 4; exact paired p=0.6875
+stage_output_axis stock 6 groups, group rows 1..37; paired NLL A−B 0.0390194, weighted cluster 95% percentile [0.034159 0.046277], group means positive 6/6
+ARC correct 49 vs 51/96, A only 2, B only 4; exact paired p=0.6875
+
+gemma
+default_native  64 rows,  7443 tokens; NLL 4.1845390, PPL 65.66322, top1 2360/7443 (31.708%)
+default_zero_rows_preserved  64 rows,  7443 tokens; NLL 4.1845390, PPL 65.66322, top1 2360/7443 (31.708%)
+pinned_native  64 rows,  7443 tokens; NLL 4.1591207, PPL 64.01521, top1 2139/7443 (28.738%)
+pinned_zero_rows_preserved  64 rows,  7443 tokens; NLL 4.1611905, PPL 64.14784, top1 2140/7443 (28.752%)
+pristine  64 rows,  7443 tokens; NLL 3.6607338, PPL 38.88987, top1 2625/7443 (35.268%)
+default_native default_zero_rows_preserved 4 groups, group rows 6..34; paired NLL A−B 0.0000000, weighted cluster 95% percentile [0. 0.], group means positive 0/4; paired top1 pp A−B 0.0000; cluster interval [0. 0.]
+default_native pinned_native 4 groups, group rows 6..34; paired NLL A−B 0.0254183, weighted cluster 95% percentile [-0.167299  0.146954], group means positive 1/4; paired top1 pp A−B 2.9692; cluster interval [1.5138 5.1044]
+default_native pinned_zero_rows_preserved 4 groups, group rows 6..34; paired NLL A−B 0.0233485, weighted cluster 95% percentile [-0.157536  0.133825], group means positive 2/4; paired top1 pp A−B 2.9558; cluster interval [1.6042 4.9387]
+default_native pristine 4 groups, group rows 6..34; paired NLL A−B 0.5238052, weighted cluster 95% percentile [0.446074 0.567638], group means positive 4/4; paired top1 pp A−B -3.5604; cluster interval [-5.2683 -3.071 ]
+default_zero_rows_preserved pinned_native 4 groups, group rows 6..34; paired NLL A−B 0.0254183, weighted cluster 95% percentile [-0.167299  0.146954], group means positive 1/4; paired top1 pp A−B 2.9692; cluster interval [1.5138 5.1044]
+default_zero_rows_preserved pinned_zero_rows_preserved 4 groups, group rows 6..34; paired NLL A−B 0.0233485, weighted cluster 95% percentile [-0.157536  0.133825], group means positive 2/4; paired top1 pp A−B 2.9558; cluster interval [1.6042 4.9387]
+default_zero_rows_preserved pristine 4 groups, group rows 6..34; paired NLL A−B 0.5238052, weighted cluster 95% percentile [0.446074 0.567638], group means positive 4/4; paired top1 pp A−B -3.5604; cluster interval [-5.2683 -3.071 ]
+pinned_native pinned_zero_rows_preserved 4 groups, group rows 6..34; paired NLL A−B -0.0020698, weighted cluster 95% percentile [-0.013128  0.013664], group means positive 3/4; paired top1 pp A−B -0.0134; cluster interval [-0.2807  0.1533]
+pinned_native pristine 4 groups, group rows 6..34; paired NLL A−B 0.4983869, weighted cluster 95% percentile [0.420684 0.613373], group means positive 4/4; paired top1 pp A−B -6.5296; cluster interval [-8.7094 -4.8394]
+pinned_zero_rows_preserved pristine 4 groups, group rows 6..34; paired NLL A−B 0.5004567, weighted cluster 95% percentile [0.433812 0.60361 ], group means positive 4/4; paired top1 pp A−B -6.5162; cluster interval [-8.4953 -5.0029]
+
+moe native integration
+stories_1_128 stock 128 rows, 12288 tokens; NLL 1.0153809, PPL 2.76041, top1 8767/12288 (71.346%)
+stories_1_128 buggy 128 rows, 12288 tokens; NLL 1.0545581, PPL 2.87071, top1 8602/12288 (70.003%)
+stories_1_128 corrected 128 rows, 12288 tokens; NLL 1.0421492, PPL 2.83530, top1 8673/12288 (70.581%)
+128 groups, group rows 1..1; paired NLL A−B 0.0124089, weighted cluster 95% percentile [0.008834 0.016085], group means positive 95/128; paired top1 pp A−B -0.5778; cluster interval [-0.9033 -0.2604]
+stories_129_256 stock 128 rows, 12288 tokens; NLL 1.0238546, PPL 2.78390, top1 8726/12288 (71.012%)
+stories_129_256 buggy 128 rows, 12288 tokens; NLL 1.0691498, PPL 2.91290, top1 8568/12288 (69.727%)
+stories_129_256 corrected 128 rows, 12288 tokens; NLL 1.0527216, PPL 2.86544, top1 8641/12288 (70.321%)
+128 groups, group rows 1..1; paired NLL A−B 0.0164282, weighted cluster 95% percentile [0.013184 0.019623], group means positive 107/128; paired top1 pp A−B -0.5941; cluster interval [-0.9115 -0.2686]
+wiki_1_64 stock  64 rows,  6139 tokens; NLL 4.8727410, PPL 130.67861, top1 1149/6139 (18.716%)
+wiki_1_64 buggy  64 rows,  6139 tokens; NLL 4.8493720, PPL 127.66020, top1 1167/6139 (19.010%)
+wiki_1_64 corrected  64 rows,  6139 tokens; NLL 4.8750089, PPL 130.97532, top1 1169/6139 (19.042%)
+4 groups, group rows 6..41; paired NLL A−B -0.0256369, weighted cluster 95% percentile [-0.058758 -0.007623], group means positive 0/4; paired top1 pp A−B -0.0326; cluster interval [-0.5712  0.2604]
+ARC Gemma pinned_native 42 / 64
+ARC Gemma pinned_zero_rows_preserved 42 / 64
+ARC Gemma pristine 40 / 64
+ARC correct 42 vs 42/64, A only 0, B only 0; exact paired p=1
