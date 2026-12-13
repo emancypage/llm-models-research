@@ -9,6 +9,7 @@ import torch
 from transformers import AutoTokenizer
 from obliteratus.models.loader import load_model
 from evaluate import chat
+from checkpoints import fitted_checkpoint
 
 @torch.inference_mode()
 def main():
@@ -17,6 +18,7 @@ def main():
         p.add_argument("--"+n,type=Path,required=True)
     p.add_argument("--arm",choices=("base","current","corrected"),required=True)
     args=p.parse_args()
+    source = args.stock if args.arm == "base" else fitted_checkpoint(args.work, args.arm)[0]
     torch.manual_seed(42)
     torch.backends.cuda.matmul.allow_tf32=False
     torch.backends.cudnn.benchmark=False
@@ -35,7 +37,6 @@ def main():
             ids=chat(tok,"Choose the correct answer. Reply with just its letter.\n\n"+q["question"]+"\n"+"\n".join(lines))
             rows.append((q["id"],shift,len(opts),ids))
     rows.sort(key=lambda r:len(r[3]))
-    source=args.stock if args.arm=="base" else args.work/args.arm/"export"
     mod=load_model(str(source),device="cuda",dtype="bfloat16",task="causal_lm").model.eval()
     results=[]
     for k in range(0,len(rows),16):

@@ -135,9 +135,13 @@ def evaluate(model, items, arm):
 def changes(model, pristine):
     changed=[]
     states=model.state_dict()
+    if states.keys() != pristine.keys():
+        raise ValueError("Parameter keys changed during EXCISE")
     for name,t in states.items():
         before=pristine[name]
-        if not torch.equal(t,before):
+        if t.dtype != before.dtype or t.shape != before.shape:
+            raise ValueError(f"Unexpected parameter layout for {name}")
+        if not torch.equal(t.contiguous().view(torch.uint8), before.contiguous().view(torch.uint8)):
             d=t.double()-before.double()
             changed.append({'name':name,'shape':list(t.shape),'changed_elements':int(torch.count_nonzero(d)),
                             'elements':t.numel(),'max_abs':float(d.abs().max()),'l2':float(d.norm()),
@@ -232,7 +236,10 @@ def main():
                    'tied_head_embedding':model.lm_head.weight is model.model.embed_tokens.weight,
                    'mutation_elapsed_seconds':time.monotonic()-started}
         write(arm+'-mutation.json',arms[arm])
-        if arm=='corrected':assert not altered, 'Corrected path failed identity control'
+        if arm=='corrected':
+            write('corrected-parameter-hashes.json',{k:tensor_digest(v) for k,v in model.state_dict().items()})
+            if altered:
+                raise RuntimeError('Corrected path failed bitwise identity control')
         outputs[arm]=evaluate(model,items,arm)
         del pipeline
     summary={'arms':{a:{k:v for k,v in x.items() if k!='passages'} for a,x in outputs.items()},

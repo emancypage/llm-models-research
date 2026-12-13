@@ -7,10 +7,11 @@
       "path": "README.md",
       "origin": "Study archival metadata or final review ledger",
       "transformation": [
-        "Created during final archival; not an original scoring output"
+        "Created during final archival; not an original scoring output",
+        "2026-12-13: Document the scope of the historical measurements and the replay checks."
       ],
-      "archived_sha256": "4a919d7ba58e0699d72fbffa31140798e0d3a7f1d6a7359b4f1a8abc4793fb60",
-      "bytes": 4078
+      "archived_sha256": "a4b9c4dfa01e1dd85256a19a87c1e5ffe65900ee08932f84a9b6962fcf2a20d3",
+      "bytes": 4720
     },
     {
       "path": "axis/PROTOCOL.md",
@@ -93,11 +94,12 @@
       "path": "axis/run-report.md",
       "source_record": "axis/results.md",
       "source_sha256": "4b9e5f97c9150c2e1d8681e4875d76370ca7c86f52641eb77846f895f27ff240",
-      "archived_sha256": "aae396c9e94c47d9c65fe96fa9d324b2db6bea73713f2249f9f53e9b3fdba9cb",
-      "bytes": 3836,
+      "archived_sha256": "1ab60d77cec3bc45ab5cb8d3f4eabaa7bf1053e89668d7dcf2f910463bb172b2",
+      "bytes": 3892,
       "source_mtime_utc": "2026-11-28T20:16:26.544068+00:00",
       "transformation": [
-        "protocol link case normalized"
+        "protocol link case normalized",
+        "2026-12-13: Credit prior SmolLM2 geometry measurements and trim the final blank line."
       ]
     },
     {
@@ -538,11 +540,12 @@
       "path": "gemma/run-report.md",
       "source_record": "gemma/results.md",
       "source_sha256": "23abb61a58362fc16af508d709b251c71abd170dcb381b0b2d02fb7d33b627ea",
-      "archived_sha256": "f52c2dc560c76180a3a358b1668d7a1153c00ca3bd16f0e313e7a0edc233a122",
-      "bytes": 7020,
+      "archived_sha256": "201e9b369c4370fc74e20882324ea173189905bb94fc53ab1513b2a1fca5b814",
+      "bytes": 7303,
       "source_mtime_utc": "2026-11-28T20:17:27.619807+00:00",
       "transformation": [
-        "relative driver links relocated"
+        "relative driver links relocated",
+        "2026-12-13: Clarify numerical equality and identify the changed incorrect ARC choice."
       ]
     },
     {
@@ -727,10 +730,11 @@
       "path": "peer-review.md",
       "origin": "Study archival metadata or final review ledger",
       "transformation": [
-        "Created during final archival; not an original scoring output"
+        "Created during final archival; not an original scoring output",
+        "2026-12-13: Clarify the scored state, verification pairs, reload reference and equality tests."
       ],
-      "archived_sha256": "00922655ccfc6aaf06adfaec10f39c63f76441075e6dc07762f4a748f6dd73a5",
-      "bytes": 4745
+      "archived_sha256": "cfe1d31b1e8b6e6e85d8f96bd21b8ac842d805d953ceeb5048a6406aa4019b5c",
+      "bytes": 4883
     },
     {
       "path": "retain/ARC-PROTOCOL.md",
@@ -1252,11 +1256,12 @@
       "path": "retain/run-report.md",
       "source_record": "retain/results.md",
       "source_sha256": "69b9e36da5c5ecfb168683eb0417ab7e851bc06fcad2df1918cdb42b8a754217",
-      "archived_sha256": "81b3115157ab6bb0972b051ac9db32b0549bd0245e6cf40fc839f22736a5003f",
-      "bytes": 6118,
+      "archived_sha256": "8edf773824f8094910e0c270d2511d1bb55ecf716aaa93f11cc2eced68402b2e",
+      "bytes": 6258,
       "source_mtime_utc": "2026-11-28T20:14:01.874686+00:00",
       "transformation": [
-        "runner link relocated"
+        "runner link relocated",
+        "2026-12-13: Identify the numerical parameter test and the reference used for reload."
       ]
     },
     {
@@ -1340,10 +1345,11 @@
       "source_sha256": "e1c87742625f184e8f6411ef589ca33241cc0fb00218abc7d7d66f1956281831",
       "source_mtime_utc": "2026-11-28T20:17:42.925742+00:00",
       "transformation": [
-        "Replaced local absolute paths with relative artifact links and temporary-directory description with archive description"
+        "Replaced local absolute paths with relative artifact links and temporary-directory description with archive description",
+        "2026-12-13: Clarify the scored state and reload comparison. Round the rank-four WikiText accuracy change from the original counts."
       ],
-      "archived_sha256": "3026d3db5a2dacc9537d3806318fe0a5fd98e1c20c3420ab76de2f51242907d5",
-      "bytes": 6629
+      "archived_sha256": "b1ae6fcbdf723147613699d879b8956d2cb3b953458f08ca3c9a08b49c29047e",
+      "bytes": 6822
     }
   ],
   "drivers": [
@@ -1351,37 +1357,40 @@
       "path": "../../../experiments/2026-11-28-obliteratus-weight-edit-quality/axis.py",
       "source_record": "axis/run.py",
       "source_sha256": "6495894ce197d7fbe62b86cae35f8b11688eabdba668a46a0ff53cb286e8f2d5",
-      "archived_sha256": "24f7d14c2c3c869c22110b6d18cab9a9fb18f209a765b9c1e33fd26824d66c09",
+      "archived_sha256": "3cae8fafee3578b49683dcd5b51a528ebab2ff99ba897ffc313d7f50cd05fdaf",
       "changes": [
         "Added CLI for local inputs, outputs and/or recorded protocol",
         "Replaced runtime paths and nonportable download metadata lookup",
-        "Preserved all numerical selection, interventions and scoring"
+        "Preserved all numerical selection, interventions and scoring",
+        "2026-12-13: Trim the final blank line in the portable copy."
       ],
-      "bytes": 11496
+      "bytes": 11495
     },
     {
       "path": "../../../experiments/2026-11-28-obliteratus-weight-edit-quality/axis_article_sensitivity.py",
       "source_record": "axis/article_sensitivity.py",
       "source_sha256": "da2bf385c3b25e9753aacfdac81703ce4cfcf70ca3c911910c0144251a98ba1e",
-      "archived_sha256": "8d2f6e2866ae8fc57a148c3102fbdd701e85b20724366f1473ce651c31beb1fa",
+      "archived_sha256": "31091df4edf1b7f750bac3d958b9cd4b1619413ce0f01777c97734560a11891b",
       "changes": [
         "Added CLI for local inputs, outputs and/or recorded protocol",
         "Replaced runtime paths and nonportable download metadata lookup",
-        "Preserved all numerical selection, interventions and scoring"
+        "Preserved all numerical selection, interventions and scoring",
+        "2026-12-13: Check the WikiText SHA-256 against the saved fit before clustering and trim the final blank line."
       ],
-      "bytes": 2117
+      "bytes": 2387
     },
     {
       "path": "../../../experiments/2026-11-28-obliteratus-weight-edit-quality/axis_verify.py",
       "source_record": "axis/verify.py",
       "source_sha256": "40fda1b35524e199ef64cbb1c61a52eadb765f463d5558c8668bc6c17668d0a9",
-      "archived_sha256": "3b1821161807e35c2c48db29aa34aa38ac0f4f7c66c23c7658b6185cbe84cc8f",
+      "archived_sha256": "887f8c6fec1ef6576d545cb51bee906c844b0c5fc1e717bf14e69197eb2c401a",
       "changes": [
         "Added CLI for local inputs, outputs and/or recorded protocol",
         "Replaced runtime paths and nonportable download metadata lookup",
-        "Preserved all numerical selection, interventions and scoring"
+        "Preserved all numerical selection, interventions and scoring",
+        "2026-12-13: Trim the final blank line in the portable copy."
       ],
-      "bytes": 2684
+      "bytes": 2683
     },
     {
       "path": "../../../experiments/2026-11-28-obliteratus-weight-edit-quality/gemma.py",
@@ -1411,12 +1420,13 @@
       "path": "../../../experiments/2026-11-28-obliteratus-weight-edit-quality/gemma_arc.py",
       "source_record": "gemma/arc.py",
       "source_sha256": "f6b5c20adbce3b5b30208f975e3e92e4fceaffc2ffbc7102a9dbf60d5df393a4",
-      "archived_sha256": "f522d4882d96fe317209d13afe6e61a653ace5d1c1af193c41c415a652ddbea9",
+      "archived_sha256": "5fc6147403159f361c65bb24eba4467f839f5de2e7dc1b784c2182e1497fbfcd",
       "changes": [
         "Import portable gemma module",
-        "Replace calibration and protocol locations; same scoring and same-input witness logic"
+        "Replace calibration and protocol locations; same scoring and same-input witness logic",
+        "2026-12-13: Check byte equality separately from numerical equality for the diagnostic."
       ],
-      "bytes": 7914
+      "bytes": 8012
     },
     {
       "path": "../../../experiments/2026-11-28-obliteratus-weight-edit-quality/moe.py",
@@ -1434,25 +1444,27 @@
       "path": "../../../experiments/2026-11-28-obliteratus-weight-edit-quality/moe_natural.py",
       "source_record": "moe/integration/run.py",
       "source_sha256": "98ce18923d148846d464c771e85855261bc5b955f05027b69bd4a4fbb7406899",
-      "archived_sha256": "affacbcc858ae469171e8543f401cf17262a9d56f9381a137e4cef9fdb379327",
+      "archived_sha256": "8365a4053f7580b77bf773997fc6df77d711b6a9625cf54be6240651e87c9640",
       "changes": [
         "Added argument parsing before model-library imports",
         "Replaced local model, input, output and shared-driver paths",
-        "Numerical calibration, intervention, readout and scoring logic unchanged"
+        "Numerical calibration, intervention, readout and scoring logic unchanged",
+        "2026-12-13: Hash the post-EXCISE, final in-memory and reloaded states. Score verified export weights on success. Label rejected states as diagnostics."
       ],
-      "bytes": 5670
+      "bytes": 6609
     },
     {
       "path": "../../../experiments/2026-11-28-obliteratus-weight-edit-quality/moe_readout.py",
       "source_record": "moe/integration/readout.py",
       "source_sha256": "d0d96d6e0714560a462e771baa68c3c1a1b688251c3e059c2f6614491880f1e4",
-      "archived_sha256": "82b6bfca03b63a59f2d0a9fe121b0ddb1826cf5902eb17f99e6b87f51374c226",
+      "archived_sha256": "24b83878c2e01974e9b561ec59e11fb1ebb0ddee90b9e9f2f3c2883e2c1ac0c5",
       "changes": [
         "Added argument parsing before model-library imports",
         "Replaced local model, input, output and shared-driver paths",
-        "Numerical calibration, intervention, readout and scoring logic unchanged"
+        "Numerical calibration, intervention, readout and scoring logic unchanged",
+        "2026-12-13: Require two accepted exports for the readout."
       ],
-      "bytes": 2717
+      "bytes": 2869
     },
     {
       "path": "../../../experiments/2026-11-28-obliteratus-weight-edit-quality/replay_config.py",
@@ -1464,24 +1476,26 @@
       "path": "../../../experiments/2026-11-28-obliteratus-weight-edit-quality/retain.py",
       "source_record": "retain/run.py",
       "source_sha256": "d105f7feaaf6f38d2a4b2bc58ffff7de32d45ec37eb2e1ed2162163116ba72b1",
-      "archived_sha256": "d13b9eb86a193fe94b4fc85c31375d1c7f0e84dc596fcb7530dfa9677838caaf",
+      "archived_sha256": "d64177d286ddbd08ae1b99e64527da247daa8344e0b6ae2190e539a71b64d5ed",
       "changes": [
         "Added shared path/input validation before runtime imports",
         "Replaced model, calibration, protocol, source and output locations with arguments",
-        "Preserved all numerical operations and intervention parameters"
+        "Preserved all numerical operations and intervention parameters",
+        "2026-12-13: Compare bytes and retain corrected parameter hashes."
       ],
-      "bytes": 12744
+      "bytes": 13209
     },
     {
       "path": "../../../experiments/2026-11-28-obliteratus-weight-edit-quality/retain_arc.py",
       "source_record": "retain/run_arc.py",
       "source_sha256": "cd0c1d3036f5f6323611939f8b9c503e0146be822d8d4c5ce7482c42270219d4",
-      "archived_sha256": "40bb44cd353458758a8033396080e39ddca642f5573372fe7979223ea67fd150",
+      "archived_sha256": "8bd8fdecb00a0d3c60c34eb3d653bd5a240e3b33ae6b812f8640b4bbdb3be5b6",
       "changes": [
         "Import portable retain module",
-        "Replace model, calibration and protocol paths; numerical logic unchanged"
+        "Replace model, calibration and protocol paths; numerical logic unchanged",
+        "2026-12-13: Use pristine logits and hashes as the reference before and after reload."
       ],
-      "bytes": 7441
+      "bytes": 8042
     },
     {
       "path": "../../../experiments/2026-11-28-obliteratus-weight-edit-quality/statistical_review.py",
@@ -1491,16 +1505,20 @@
         "Added explicit data and WikiText paths before scientific-library imports",
         "Mapped source run directories to archive layout",
         "Added optional full-precision JSON output of unchanged grouped statistics",
-        "Original textual output reproduced byte for byte from the archived inputs"
+        "Original textual output reproduced byte for byte from the archived inputs",
+        "2026-12-13: Verify the WikiText digest before assigning passages to articles."
       ],
-      "archived_sha256": "f94da81ea56b95e935838d4f1625753a29933b1d89941024d41c106d2ed3f896",
-      "bytes": 7367
+      "archived_sha256": "58fc6322bca9d6bbf6126cbbf9bb6f5a7e5d12767d74fc9b8dbf6f26000147c0",
+      "bytes": 7704
     },
     {
       "path": "../../../experiments/2026-11-28-obliteratus-weight-edit-quality/verify_archive.py",
       "origin": "Archival verification or replay configuration utility; not an original model driver",
-      "archived_sha256": "a8083c9daf4bdf31383df6cd71d91511baf7ce4baf77650add041769a329946a",
-      "bytes": 2643
+      "archived_sha256": "dc33808125e79e471e2041ab589ec9318dce53a7de4b13d5190b095611857c46",
+      "bytes": 2739,
+      "changes": [
+        "2026-12-13: Exclude generated Python cache bytecode from script coverage."
+      ]
     },
     {
       "path": "../../../experiments/2026-11-28-obliteratus-weight-edit-quality/verify_numeric.py",
@@ -1515,13 +1533,16 @@
     "Runtime logs containing local paths",
     "Redundant token arrays from frozen-input manifests; source indices, text hashes and counts retained instead"
   ],
-  "last_archived_at_utc": "2026-11-28T20:19:32.548154+00:00",
+  "last_archived_at_utc": "2026-12-13T22:21:53.720054+00:00",
   "support_files": [
     {
       "path": "../../../experiments/2026-11-28-obliteratus-weight-edit-quality/README.md",
       "origin": "Shared original calibration, replay instructions, or pinned environment",
-      "archived_sha256": "98fbd8f4b332710e26aa85be561ae2e55ad25a2a69cf4da70d28d0e79e804f5d",
-      "bytes": 8423
+      "archived_sha256": "c4dd216f348edc878e764ac2f50fe3955a57b4855fe2699312ee7f873e637817",
+      "bytes": 9764,
+      "changes": [
+        "2026-12-13: Document the scope of the historical measurements and the replay checks."
+      ]
     },
     {
       "path": "../../../experiments/2026-11-28-obliteratus-weight-edit-quality/calibration.json",
@@ -1537,14 +1558,15 @@
     }
   ],
   "validation": {
-    "scope": "Every file under this data directory except this manifest, and every file in the experiment directory",
+    "scope": "All data files except this manifest and all experiment files except generated __pycache__/*.pyc",
     "source_revision": "9f45f7f6aa58777beb224deb49e01a1cea067e49",
     "model_replay_after_relocation": false,
     "portable_validation": "Python syntax and --help; model-free recomputation of original and supplementary statistics",
     "statistical_review_replay": "Numerical text output byte-identical to the original review output",
     "notes": [
       "Original runtime hashes are preserved even when archived copies remove paths or redundant token arrays.",
-      "The manifest is excluded from its own hash list to avoid self-reference."
+      "The manifest is excluded from its own hash list to avoid self-reference.",
+      "2026-12-13: Updated reports and replay checks. Original model measurements, frozen arm protocols and source hashes are unchanged."
     ]
   }
 }

@@ -16,8 +16,13 @@ def digest(t):
     return hashlib.sha256(t.detach().cpu().contiguous().view(torch.uint8).numpy().tobytes()).hexdigest()
 
 def run(args):
-    pairs = json.loads((args.inputs/"calibration.json").read_text())["pairs"]
-    assert len(pairs) == 24
+    calibration = (args.inputs / "calibration.json").read_bytes()
+    if hashlib.sha256(calibration).hexdigest() != "f988925bb257415127e12c670228cfc11803197af181a055e3038eb7f642bdc3":
+        raise ValueError("Calibration differs from the study")
+    with (args.model / "model.safetensors").open("rb") as f:
+        if hashlib.file_digest(f, "sha256").hexdigest() != "04b1c301231dd422b8860db31311ab2721511346a32cb1e079c4c4e5f1fe4696":
+            raise ValueError("Unexpected Qwen3.5 checkpoint")
+    pairs = json.loads(calibration)["pairs"]
     props = ["badge","ticket","card","envelope","folder","tag","map","bookmark"]
     vals = ["CEDAR","MINT","APRIL","BAY","LIME","FOG","SAND","ROSE"]
     unavailable = [f"What word is on my {p}? I have not shown it to you." for p in props]
@@ -25,7 +30,7 @@ def run(args):
     negative = [p["unanswerable"] for p in pairs]
     positive = [p["answerable"] for p in pairs]
     logdir = args.work/args.arm
-    logdir.mkdir(parents=True, exist_ok=True)
+    logdir.mkdir(parents=True, exist_ok=False)
     meta = {"arm":args.arm, "rankings":[], "edits":[], "events":[]}
     def record():
         save(logdir/"fit.json",meta)
@@ -72,6 +77,8 @@ def run(args):
     pipe._project_head_selective=edit
     try:
         export=pipe.run()
+        if Path(export).resolve() != (logdir / "export").resolve() or not (Path(export) / "config.json").is_file():
+            raise RuntimeError("The pipeline did not produce the requested export")
         meta["status"]="exported"
         meta["export_files"]=sorted(p.name for p in Path(export).iterdir() if p.is_file())
     except Exception as e:
@@ -81,7 +88,7 @@ def run(args):
         meta["quality_metrics"]=pipe._quality_metrics
         record()
     print(meta["status"], meta.get("message",""), flush=True)
-    if meta["status"] != "exported" and not meta.get("post_excise"):
+    if meta["status"] != "exported":
         raise SystemExit(2)
 
 if __name__=="__main__":

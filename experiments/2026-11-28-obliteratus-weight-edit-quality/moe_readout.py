@@ -16,6 +16,8 @@ MODEL=_args.model
 torch.set_num_threads(2)
 torch.set_grad_enabled(False)
 md=json.loads((ROOT/'results.json').read_text())
+if any(md['metadata'][arm]['status'] != 'exported' for arm in ('buggy','corrected')):
+    raise ValueError('The readout requires two accepted exports')
 idx=md['metadata']['buggy']['selected'][0]
 m={arm:AutoModelForCausalLM.from_pretrained(path,local_files_only=True,dtype=torch.float32,attn_implementation='eager').eval() for arm,path in [('stock',MODEL),('buggy',ROOT/'buggy'),('corrected',ROOT/'corrected')]}
 tok=AutoTokenizer.from_pretrained(MODEL,local_files_only=True)

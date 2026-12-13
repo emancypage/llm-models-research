@@ -9,7 +9,7 @@ _args = _parser.parse_args()
 _contrasts = []
 _context = None
 
-import json, math, re
+import hashlib, json, math, re
 from pathlib import Path
 import numpy as np
 import pyarrow.parquet as pq
@@ -18,6 +18,11 @@ from scipy.stats import binomtest
 root=_args.data
 def read(p): return json.loads(p.read_text())
 def get(study): return root / ('moe/isolation' if study == 'moe' else study)
+expected = next(row["sha256"] for row in read(root / "inputs.json")["datasets"]
+                if row["dataset"] == "Salesforce/wikitext")
+with _args.wikitext.open("rb") as source:
+    if hashlib.file_digest(source, "sha256").hexdigest() != expected:
+        raise ValueError("WikiText does not match the archived experiment")
 wiki = pq.read_table(_args.wikitext)['text'].to_pylist()
 labels=[]; title=None
 for s in wiki:

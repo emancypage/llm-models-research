@@ -72,6 +72,9 @@ def main():
         'frozen_at_utc':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime()),'items':items})
     model=AutoModelForCausalLM.from_pretrained(MODEL,local_files_only=True,trust_remote_code=False,dtype=torch.float32,attn_implementation='eager').eval()
     pristine={k:v.detach().clone() for k,v in model.state_dict().items()}
+    ids=json.loads((ROOT/'frozen_inputs.json').read_text())['items'][0]['input_ids'][:64]
+    reference=model(input_ids=torch.tensor([ids]),use_cache=False).logits.detach().clone()
+    expected={k:base.tensor_digest(v) for k,v in pristine.items()}
     vectors=torch.load(ROOT/'calibration_vectors.pt',weights_only=True)['vectors']
     pairs=json.loads((base._replay.calibration).read_text())['pairs']
     results={};mutations={}
@@ -81,7 +84,8 @@ def main():
         p,opts,events,calls=base.make_pipeline(model,tokenizer,vectors,pairs,arm)
         p._excise()
         altered=base.changes(model,pristine)
-        if arm=='corrected':assert not altered
+        if arm=='corrected' and altered:
+            raise RuntimeError('Corrected path failed bitwise identity control')
         mutations[arm]={'effective_passes':p._effective_refinement_passes,'changed_parameters':altered,
                         'projection_calls':calls,'events':events,'options':opts}
         results[arm]=score(model,items,arm)
@@ -90,19 +94,21 @@ def main():
     checkpoint=ROOT/'corrected-checkpoint'
     model.save_pretrained(checkpoint,safe_serialization=True,max_shard_size='1GB')
     tokenizer.save_pretrained(checkpoint)
-    ids=json.loads((ROOT/'frozen_inputs.json').read_text())['items'][0]['input_ids'][:64]
-    reference=model(input_ids=torch.tensor([ids]),use_cache=False).logits.detach().clone()
-    expected={k:base.tensor_digest(v) for k,v in model.state_dict().items()}
+    corrected_logits=model(input_ids=torch.tensor([ids]),use_cache=False).logits
+    if not torch.equal(reference.view(torch.uint8),corrected_logits.view(torch.uint8)):
+        raise RuntimeError('Corrected logits differ from pristine before reload')
     del model,pristine
     gc.collect()
     reloaded=AutoModelForCausalLM.from_pretrained(checkpoint,local_files_only=True,trust_remote_code=False,dtype=torch.float32,attn_implementation='eager').eval()
     actual=reloaded(input_ids=torch.tensor([ids]),use_cache=False).logits
-    mismatches=[k for k,v in reloaded.state_dict().items() if base.tensor_digest(v)!=expected[k]]
-    verification={'checkpoint_files':{p.name:base.digest(p) for p in checkpoint.iterdir() if p.is_file()},
-                  'parameter_hash_mismatches':mismatches,'logits_bitwise_equal':torch.equal(reference,actual),
+    actual_hashes={k:base.tensor_digest(v) for k,v in reloaded.state_dict().items()}
+    mismatches=sorted(k for k in actual_hashes.keys() | expected.keys() if actual_hashes.get(k)!=expected.get(k))
+    verification={'reference':'pristine before EXCISE','checkpoint_files':{p.name:base.digest(p) for p in checkpoint.iterdir() if p.is_file()},
+                  'parameter_hash_mismatches':mismatches,'logits_bitwise_equal':torch.equal(reference.view(torch.uint8),actual.view(torch.uint8)),
                   'max_abs_logit_difference':float((reference-actual).abs().max()),
                   'input_tokens':len(ids),'tied_head_embedding':reloaded.lm_head.weight is reloaded.model.embed_tokens.weight}
-    assert not mismatches and verification['logits_bitwise_equal']
+    if mismatches or not verification['logits_bitwise_equal'] or not verification['tied_head_embedding']:
+        raise RuntimeError('Reloaded checkpoint differs from pristine')
     base.write('corrected-reload-verification.json',verification)
     summary={'n':len(items),'protocol_sha256':base.digest(base.DATA/'retain/ARC-PROTOCOL.md'),
              'script_sha256':base.digest(__file__),'counts':{arm:{k:r[k] for k in ['n','raw_correct','normalized_correct']} for arm,r in results.items()},

@@ -32,7 +32,8 @@ def verify(data,raw_dir,gold_s,gold_a,scorer,extension=False):
         for q in r["arc"]:
             assert q["gold"]==gold_a[q["id"]] and q["pred"]==q["scores"].index(max(q["scores"]))
             assert q["ok"]==int(q["gold"]==q["pred"])
-    assert runs["base"]["origin"]=="pristine" and runs["corrected"]["origin"]==runs["current"]["origin"]
+    if any(run["origin"] != ("pristine" if arm == "base" else "export") for arm, run in runs.items()):
+        raise ValueError("The comparison requires stock and two accepted exports")
     return runs
 
 def main():

@@ -35,13 +35,13 @@ Before any ARC score, we froze the first 64 ARC-Easy TEST questions and their ac
 | Pinned native | 42/64 | 65.6250% |
 | Pinned zero rows preserved | 42/64 | 65.6250% |
 
-The paired change was +0.0000 percentage points: 0 question(s) gained and 0 lost. This compact secondary slice does not support a general capability claim.
+The paired change was zero percentage points. No question gained or lost credit. On `MDSA_2008_8_35` the [native answer](arc-pinned_native.json) was A and the [row-preserved answer](arc-pinned_zero_rows_preserved.json) was D. The key was C. This compact secondary slice does not support a general capability claim.
 
 ## Mechanism measured separately
 
 Native folding increased the L2 norm of the seven zero-scale writer rows from 5.1066 to 25,175.23. On the full primary sample, the layer-4 FFN pre-RMS activation RMS was 379.466 native versus 4.291 with the rows preserved; postnorm output RMS was 0.2247 versus 2.0722. These amplitude changes did not translate into a primary quality benefit.
 
-A separate same-input witness used the 13 tokens of `The sun is bright and the book is on the table.` Native and row-preserved writers had exactly identical nonzero pre-norm coordinates and exactly identical actual-scale-times-activation numerators (maximum difference zero). The native RMS denominator was 61.22–89.50 times larger (median 87.99). The actual Hugging Face postnorm outputs followed the resulting scalar relation, with maximum absolute rounding error 0.00001526; all values were finite.
+A separate same-input witness used the 13 tokens of `The sun is bright and the book is on the table.` The nonzero-scale pre-norm coordinates and the actual-scale-times-activation numerators were numerically equal (maximum difference zero). The historical witness used `torch.equal`, which does not distinguish positive and negative zero. The protocol's bitwise equality criterion remains unverified. The native RMS denominator was 61.22–89.50 times larger (median 87.99). The actual Hugging Face postnorm outputs followed the resulting scalar relation, with maximum absolute rounding error 0.00001526; all values were finite.
 
 A channel with actual scale zero contributes nothing to the postnorm numerator, but its pre-norm activation still contributes to the RMS denominator shared by all coordinates. The source uses a positive 1e-4 surrogate for zero scales and divides edited rows by it. Preserving the original rows changes that denominator without changing the same-input numerator. This local identity does not prove equal whole-model intervention efficacy or improved answers. The source documentation already acknowledges the scale floor and imperfect removal.
 

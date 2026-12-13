@@ -17,6 +17,10 @@ NLL uses natural logarithms. Lower NLL or perplexity is better. Top-1 values and
 
 Frozen-input manifests retain row identity, content hashes and counts. Redundant token arrays are omitted, with their compact-JSON SHA-256 and element count stored under `omitted_<field>_sha256` and `omitted_<field>_count`. The source record SHA-256 is retained separately. Numeric outcome values are not altered by this transformation.
 
+## Interpreting the original checks
+
+On 13 December 2026 we audited the original comparisons and [updated the replay checks](../../../experiments/2026-11-28-obliteratus-weight-edit-quality/README.md#checks-added-on-13-december-2026). The November measurements remain unchanged. TinyMoE scores used the in-memory post-EXCISE states. The retention reload test used the corrected model as its reference. In the TinyMoE equality flags, retention checks and Gemma witness, the original `torch.equal` calls compared values and could miss differences in the sign of zero. Only hashes computed over tensor bytes establish byte-level agreement here.
+
 The original runtime files remain local. Large tensors, checkpoints, source passage text and console logs are not copied here. Paths in metadata and protocols are replaced with role-based references where necessary. Historical hashes still refer to the original bytes, not the relocated copies.
 
 Validate retained JSON and file hashes with:

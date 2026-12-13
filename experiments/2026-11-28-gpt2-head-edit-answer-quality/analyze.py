@@ -29,7 +29,7 @@ def read(folder):
                     assert q["article"] == base["article"] and 0 <= q["f1"] <= 1 and q["em"] in (0,1)
     return runs
 
-def paired_ci(values, groups):
+def paired_ci(values, groups, draws=10000):
     sums = Counter()
     for v, g in zip(values, groups):
         sums[g] += float(v)
@@ -37,10 +37,11 @@ def paired_ci(values, groups):
     sums_array = np.array(list(sums.values()))
     count_array = np.array([counts[g] for g in sums])
     rng = np.random.default_rng(20261128)
-    estimates = []
-    for _ in range(100):
-        ix = rng.integers(0, len(sums), (100, len(sums)))
-        estimates.extend(sums_array[ix].sum(1) / count_array[ix].sum(1))
+    estimates = np.empty(draws)
+    for start in range(0, draws, 100):
+        batch = estimates[start:start+100]
+        ix = rng.integers(0, len(sums), (len(batch), len(sums)))
+        batch[:] = sums_array[ix].sum(1) / count_array[ix].sum(1)
     return (100*np.quantile(estimates, [.025, .975])).tolist()
 
 def summarize(runs):
@@ -69,7 +70,9 @@ def summarize(runs):
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("data", type=Path)
-    data = p.parse_args().data
+    p.add_argument("--output", type=Path)
+    args = p.parse_args()
+    data = args.data
     primary, extension = (read(data/d) for d in ("primary","extension"))
     assert json.loads((data/"primary/metadata.json").read_text()) == json.loads((data/"extension/metadata.json").read_text())
     for task,n in (("squad",240),("arc",512)):
@@ -79,7 +82,22 @@ def main():
     assert len(extension["base"]["arc"]) == 1864
     pooled = {a: {t: primary[a][t]+extension[a][t] for t in ("squad","arc")} for a in ARMS}
     result = {name: summarize(r) for name, r in (("primary",primary),("extension",extension),("pooled",pooled))}
-    (data/"summary.json").write_text(json.dumps(result, indent=2, allow_nan=False)+"\n")
+    corrected = pooled["corrected"]["squad"]
+    current = pooled["current"]["squad"]
+    delta = [a["f1"] - b["f1"] for a, b in zip(corrected, current, strict=True)]
+    groups = [q["article"] for q in corrected]
+    original = result["pooled"]["contrasts"]["corrected-current"]["squad_f1"]
+    sensitivity = {
+        "analysis": "Post hoc, 2026-12-13",
+        "metric": "Pooled SQuAD F1, corrected minus current, points",
+        "questions": len(delta), "articles": len(set(groups)), "seed": 20261128,
+        "delta": original["delta_pp"], "ci95_10000": original["ci95"],
+        "ci95_1000000": paired_ci(delta, groups, draws=1_000_000),
+    }
+    output = args.output or data
+    output.mkdir(parents=True, exist_ok=True)
+    for name, record in (("summary", result), ("f1-sensitivity", sensitivity)):
+        (output / f"{name}.json").write_text(json.dumps(record, indent=2, allow_nan=False)+"\n")
 
 if __name__ == "__main__":
     main()

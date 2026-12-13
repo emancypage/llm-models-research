@@ -10,6 +10,7 @@ import pyarrow.parquet as pq
 import torch
 from transformers import AutoTokenizer
 from obliteratus.models.loader import load_model
+from checkpoints import fitted_checkpoint
 
 def digest(x):
     return sha256(x).hexdigest()
@@ -56,6 +57,12 @@ def input_hash(q):
 
 @torch.inference_mode()
 def run(args):
+    if args.diagnostic and (args.arm == "base" or args.remaining):
+        raise ValueError("Diagnostics apply only to a failed edited arm on the primary sample")
+    path, origin = args.stock, "pristine"
+    if args.arm != "base":
+        path, _ = fitted_checkpoint(args.work, args.arm, diagnostic=args.diagnostic)
+        origin = path.name
     for f, h in {"arc-easy-test.parquet":"4160597d618ae851c7eb04e281574f3f654776216ac6b6641588d64527b47177",
                  "squad-dev-v1.1.json":"95aa6a52d5d6a735563366753ca50492a658031da74f301ac5238b03966972c9",
                  "evaluate-v1.1.py":"f5a673dbbd173e29e9ea38f1b2091d883583b77b3a4c17144b223fb0f2f9bd09"}.items():
@@ -73,14 +80,6 @@ def run(args):
         letter_ids+=ids
     squad, arc=prepare(tokenizer,args.inputs,args.remaining)
     scorer=runpy.run_path(str(args.inputs/"evaluate-v1.1.py"))
-    path=args.stock
-    origin="pristine"
-    if args.arm!="base":
-        state=json.loads((args.work/args.arm/"fit.json").read_text())
-        origin="export" if state["status"]=="exported" else "post-excise"
-        path=args.work/args.arm/origin
-        if origin=="post-excise":
-            assert state.get("post_excise")
     # Both the stock and exported checkpoints use the same upstream hybrid loader.
     handle=load_model(str(path),device="cuda",dtype="bfloat16",task="causal_lm")
     model=handle.model.eval()
@@ -122,4 +121,5 @@ if __name__=="__main__":
         p.add_argument("--"+n,type=Path,required=True)
     p.add_argument("--arm",required=True,choices=("base","current","corrected"))
     p.add_argument("--remaining",action="store_true")
+    p.add_argument("--diagnostic", action="store_true", help="Score a rejected fit's post-EXCISE snapshot separately")
     run(p.parse_args())

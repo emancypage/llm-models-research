@@ -45,4 +45,3 @@ for comparison, values in report["comparisons"].items():
         "descriptive_two_sided_exact_mcnemar": min(1., 2*sum(math.comb(n,j) for j in range(min(gains,losses)+1))/2**n)}
 (folder/"validation.json").write_text(json.dumps({"arms_validated":list(arms),"comparisons":output},indent=2)+"\n")
 print("Validated", len(arms), "arms and", len(output), "paired contrasts.")
-

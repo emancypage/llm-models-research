@@ -22,7 +22,8 @@ def main():
     required_paths = {path.resolve() for path in data.rglob("*") if path.is_file()
                       and path.name != "archive-manifest.json"}
     experiment = Path(__file__).resolve().parent
-    required_paths.update(path.resolve() for path in experiment.rglob("*") if path.is_file())
+    required_paths.update(path.resolve() for path in experiment.rglob("*")
+                          if path.is_file() and not (path.parent.name == "__pycache__" and path.suffix == ".pyc"))
     if archived_paths != required_paths:
         raise ValueError(f"Manifest coverage mismatch: {required_paths ^ archived_paths}")
     for record in entries:

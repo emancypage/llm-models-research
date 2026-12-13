@@ -29,7 +29,13 @@ sp=spm.SentencePieceProcessor(model_file=str(MODEL/'tokenizer.model'))
 base=model()
 def freeze(m):
     return {k:v.detach().cpu().clone() for k,v in m.state_dict().items()}
+
+def state_hashes(state):
+    return {k:hashlib.sha256(v.detach().cpu().contiguous().numpy().tobytes()).hexdigest()
+            for k,v in state.items()}
+
 states={'stock':freeze(base)}
+hashes={'stock':state_hashes(states['stock'])}
 subjects=['the boy','the girl','my friend','the dog','the cat','the child','the bird','the rabbit']
 ops=[('walked','walks'),('played','plays'),('jumped','jumps'),('looked','looks'),('turned','turns'),('smiled','smiles'),('talked','talks'),('rested','rests')]
 positive=[f'{s.capitalize()} {v[0]} at home.' for s,v in zip(subjects,ops)]
@@ -54,20 +60,35 @@ def arm(condition):
     try:
         with route:
             exported=pipeline.run()
-        status='exported'
-        if not all(torch.equal(a,b) for a,b in zip(states[condition].values(),pipeline.handle.model.state_dict().values())):
-            raise AssertionError('model weights changed after the EXCISE callback')
     except Exception as error:
         status=f'{type(error).__name__}: {error}'
         logger(status)
         if condition not in states: raise
-    runlog.close()
+        hashes[condition]={'post_excise':state_hashes(states[condition])}
+        source='post-excise diagnostic'
+    else:
+        reloaded=AutoModelForCausalLM.from_pretrained(
+            exported,local_files_only=True,dtype=torch.float32,attn_implementation='eager').eval()
+        observed={
+            'post_excise':state_hashes(states[condition]),
+            'after_pipeline':state_hashes(pipeline.handle.model.state_dict()),
+            'reloaded':state_hashes(reloaded.state_dict()),
+        }
+        if not observed['post_excise']==observed['after_pipeline']==observed['reloaded']:
+            raise RuntimeError(f'{condition} changed between EXCISE, export and reload')
+        hashes[condition]=observed
+        states[condition]=freeze(reloaded)
+        status='exported'
+        source='reloaded export'
+    finally:
+        runlog.close()
     selection=pipeline._layer_selection_diagnostics
-    metadata[condition]={'status':status,'events':events,'selected':pipeline._strong_layers,'layer_selection':selection,
+    metadata[condition]={'status':status,'scored_state':source,'events':events,'selected':pipeline._strong_layers,'layer_selection':selection,
                           'subspaces':{str(i):hashlib.sha256(v.float().detach().cpu().numpy().tobytes()).hexdigest() for i,v in pipeline.concept_subspaces.items()},
                           'safeguards':pipeline.small_model_safeguards,'n_directions':pipeline.n_directions,
                           'concept_id':pipeline.concept.id,'head_policy':'default, no skip, preserve or restore override'}
 for condition in ('buggy','corrected'):arm(condition)
+(ROOT/'parameter-hashes.json').write_text(json.dumps(hashes,indent=2)+'\n')
 assert metadata['buggy']['subspaces']==metadata['corrected']['subspaces'] and metadata['buggy']['selected']==metadata['corrected']['selected']
 storypath=_replay.inputs/'TinyStoriesV2-GPT4-valid.txt'
 wikipath=_replay.inputs/'wikitext-2-raw-v1-test.parquet'
@@ -83,7 +104,7 @@ fields={}
 for name,v in states['stock'].items():
     b=states['buggy'][name];f=states['corrected'][name]
     if not torch.equal(v,b) or not torch.equal(v,f):
-        fields[name]={'buggy_rel':float((b-v).norm()/v.norm()),'corrected_rel':float((f-v).norm()/v.norm()),'arms_bitwise_equal':torch.equal(b,f)}
+        fields[name]={'buggy_rel':float((b-v).norm()/v.norm()),'corrected_rel':float((f-v).norm()/v.norm()),'arms_bitwise_equal':torch.equal(b.view(torch.uint8),f.view(torch.uint8))}
 delta={}
 for k in docs:
     a,b=scores['buggy'][k],scores['corrected'][k]

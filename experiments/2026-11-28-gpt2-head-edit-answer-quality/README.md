@@ -17,6 +17,14 @@ python run.py --model "$model_dir" --inputs "$input_dir" --out "$output_dir/exte
 python analyze.py "$output_dir"
 ```
 
+To recompute the [original summary](../../reports/2026-11-28-gpt2-head-edit-answer-quality/data/summary.json) and the [post hoc bootstrap check](../../reports/2026-11-28-gpt2-head-edit-answer-quality/data/f1-sensitivity.json) from saved scores with NumPy and Python 3.10 or later, run the following from this directory. Choose a fresh output directory outside the checkout.
+
+```bash
+python analyze.py ../../reports/2026-11-28-gpt2-head-edit-answer-quality/data --output /path/to/analysis
+```
+
+Since 13 December 2026 the replay records the loaded pipeline source hash in both probes and the local JSON and text file hashes for the answer run. The original measurements predate these checks. Use normal Python execution so all validation assertions run. The projections themselves now run independently of assertion settings.
+
 To audit the scores, download the [SQuAD v1.1 reference scorer](https://github.com/allenai/bi-att-flow/blob/master/squad/evaluate-v1.1.py). The verification script checks its digest, looks up the original references, extracts the first line of each raw generation, and compares per-item scores. It also checks every ARC answer index against the source file and the saved choice scores.
 
 ```bash

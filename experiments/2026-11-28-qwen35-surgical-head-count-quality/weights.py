@@ -7,6 +7,7 @@ from pathlib import Path
 
 import torch
 from safetensors import safe_open
+from checkpoints import fitted_checkpoint
 
 class Checkpoint:
     def __init__(self,root,stack):
@@ -30,10 +31,9 @@ def main():
     pathways={}
     states={}
     for arm in ("current","corrected"):
-        s=json.loads((a.work/arm/"fit.json").read_text())
+        pathways[arm], s = fitted_checkpoint(a.work, arm)
         assert s["edits"] and s["rankings"]
         states[arm]=s
-        pathways[arm]=a.work/arm/("export" if s["status"]=="exported" else "post-excise")
     first=[s["rankings"][0] for s in states.values()]
     assert set(first[0])==set(first[1])
     for key,v in first[0].items():

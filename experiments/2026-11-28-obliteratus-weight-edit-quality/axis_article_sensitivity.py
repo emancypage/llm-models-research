@@ -8,6 +8,7 @@ _parser.add_argument("--output", type=Path)
 _args = _parser.parse_args()
 
 from collections import Counter
+import hashlib
 import json
 import re
 from pathlib import Path
@@ -16,6 +17,10 @@ import numpy as np
 import pyarrow.parquet as pq
 
 folder = _args.results
+expected = json.loads((folder / "fit.json").read_text())["wikitext_sha256"]
+with _args.wikitext.open("rb") as source:
+    if hashlib.file_digest(source, "sha256").hexdigest() != expected:
+        raise ValueError("WikiText does not match the scored rows")
 rows = pq.read_table(_args.wikitext).to_pylist()
 titles = []
 article = None
@@ -42,4 +47,3 @@ for ref, comp in [("stock", "isolated_native"), ("stock", "isolated_output_axis"
         "mean_nll_difference": float(diff.mean()), "article_cluster_bootstrap_95": np.quantile(replicates,[.025,.975]).tolist(),
         "per_article_mean_nll": dict(zip(ordered,(sum_by_article / n_by_article).tolist())), "article_passages": dict(Counter(labels))}
 (_args.output or folder/"article-sensitivity.json").write_text(json.dumps(report,indent=2)+"\n")
-

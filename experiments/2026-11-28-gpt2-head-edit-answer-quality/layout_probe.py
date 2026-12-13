@@ -2,6 +2,7 @@
 import argparse
 from copy import copy
 from hashlib import sha256
+import inspect
 import json
 from pathlib import Path
 from types import SimpleNamespace
@@ -100,7 +101,9 @@ def analyze_layer(pipe, layer, attn, writer, cfg, is_linear, heads, rank_heads):
             checks = []
             for preserve in (False, True):
                 writer.weight.copy_(pristine)
-                assert pipe._project_head_selective(attn,d[:,None],reranked,heads,.25,preserve,0.) == len(target)
+                count = pipe._project_head_selective(attn,d[:,None],reranked,heads,.25,preserve,0.)
+                if count != len(target):
+                    raise RuntimeError(f"Expected {len(target)} heads in block {layer}, got {count}")
                 f1 = effective_map(writer,basis)
                 expected = projected_response(f0,d.double(),target,heads,preserve)
                 magnitude = (f1-f0).reshape(heads,-1).square().sum(dim=1)
@@ -151,7 +154,8 @@ def model_run(path):
         tests = analyze_layer(pipe, idx, attn, writer, tc, is_linear, physical, rank_heads)
         layers.append(dict(block=idx,mixer=type(attn).__name__,writer=type(writer).__name__,name=module_name,
                            shape=list(writer.weight.shape),config_heads=rank_heads,physical_heads=physical,tests=tests))
-    return dict(inputs=m, architecture=cfg.model_type, topology=topology,layers=layers)
+    return dict(inputs=m, architecture=cfg.model_type, topology=topology,layers=layers,
+                pipeline_sha256=sha256(Path(inspect.getfile(Pipeline)).read_bytes()).hexdigest())
 
 @torch.inference_mode()
 def main():

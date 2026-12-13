@@ -22,3 +22,7 @@ Use one direction per block, full projection, norm preservation on, selective fr
 ## Extension on disjoint questions
 
 Added after the primary run started and before inspecting any scores or answers. The first arm took about eight seconds, which made a larger comparison feasible. Keep the primary analysis as specified. Repeat on every remaining eligible SQuAD paragraph's first question (same 360-token limit) and the remaining 1,864 ARC-Easy questions. Hold the model, calibration, head IDs, prompts, scoring and uncertainty method fixed. Bootstrap the disjoint extension separately. For transparency, also pool both subsets by question.
+
+## Post hoc precision check on 13 December 2026
+
+The pooled F1 interval ended close to zero. Repeat the paired article bootstrap on the same pooled corrected-minus-current scores with one million draws, preserving the original article order, seed and weighting. Keep the 10,000-draw result as specified. This checks simulation error in the reported percentile without collecting any new observations.

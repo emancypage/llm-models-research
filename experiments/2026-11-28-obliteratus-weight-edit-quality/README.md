@@ -2,7 +2,16 @@
 
 These CPU experiments compare the pinned upstream weight-writing operations with narrowly changed controls on pretrained models and neutral evaluation data. The primary experiments isolate particular stages. The supplemental natural MoE experiment calls the public pipeline and retains any verification rejection instead of bypassing its gates. None measures harmful-response performance. Read the [study protocol](../../reports/2026-11-28-obliteratus-weight-edit-quality/PROTOCOL.md) and each arm's retained protocol before interpreting a score.
 
-The scripts preserve the experimental calibration, interventions, sampling, scoring, and aggregation. Their changes from the executed temporary drivers configure paths, validate the pinned inputs, and replace machine-specific download metadata with the recorded model identity. The [archive manifest](../../reports/2026-11-28-obliteratus-weight-edit-quality/data/archive-manifest.json) records original and portable script hashes and any archival transformations. The portable scripts were syntax-checked and their `--help` paths tested; the expensive model experiments were not repeated merely to test relocation.
+The scripts preserve the experimental calibration, interventions, sampling, scoring, and aggregation. The portable drivers configure paths, validate pinned inputs, replace machine-specific download metadata with the recorded model identity, and add the checks below. The [archive manifest](../../reports/2026-11-28-obliteratus-weight-edit-quality/data/archive-manifest.json) records original and portable script hashes and any archival transformations. The portable scripts were syntax-checked and their `--help` paths tested; the expensive model experiments were not repeated merely to test relocation.
+
+## Checks added on 13 December 2026
+
+These changes apply to future replays. The [original records](../../reports/2026-11-28-obliteratus-weight-edit-quality/data/README.md) keep their original numbers and field names. No new model results were collected for these checks.
+
+- TinyMoE now hashes every parameter at EXCISE completion, after the pipeline finishes and after reloading each accepted export. A mismatch stops the comparison. The driver loads the verified weights from disk for scoring and stores the hashes in `parameter-hashes.json`. If export fails after EXCISE, the saved in-memory state is labeled as a diagnostic. The separate readout requires two accepted exports.
+- SmolLM2 retention now compares tensor bytes and saves corrected parameter hashes. The ARC supplement captures a 64-token reference on the pristine model before any edit. It checks the corrected and reloaded logits against this reference and compares reloaded hashes with the pristine hashes.
+- The Gemma witness records numerical equality of the numerators separately from byte-level comparisons. The historical field names ending in `bit_equal` used `torch.equal`, which accepts opposite signs of zero.
+- Both article analyses verify the pinned WikiText digest before assigning rows to articles. The archive checker ignores Python bytecode generated in `__pycache__`.
 
 ## Inputs and environment
 

@@ -2,6 +2,7 @@
 import argparse
 from collections import Counter
 from hashlib import sha256
+import inspect
 import json
 from pathlib import Path
 import re
@@ -118,17 +119,24 @@ def edit(model, stock, directions, arm):
         if arm == "base":
             continue
         assert type(attn.c_proj).__name__ == "Conv1D" and w.shape == (768, 768)
-        assert Pipeline._project_out_advanced(attn, d[:, None], ["c_proj"], norm_preserve=True) == 1
+        writers = Pipeline._project_out_advanced(attn, d[:, None], ["c_proj"], norm_preserve=True)
+        if writers != 1:
+            raise RuntimeError(f"Expected one writer in block {i}, got {writers}")
         before = w.clone()
         if arm == "current":
-            assert Pipeline._project_head_selective(attn, d, HEADS, 12, .25, True) == 3
+            count = Pipeline._project_head_selective(attn, d, HEADS, 12, .25, True)
+            if count != len(HEADS):
+                raise RuntimeError(f"Unexpected head count in block {i}: {count}")
         if arm == "corrected":
             wrapper = nn.Module()
             wrapper.c_proj = nn.Linear(768, 768, bias=False, device=w.device)
             wrapper.c_proj.weight.copy_(w.T)
-            assert Pipeline._project_head_selective(wrapper, d, HEADS, 12, .25, True) == 3
+            count = Pipeline._project_head_selective(wrapper, d, HEADS, 12, .25, True)
+            if count != len(HEADS):
+                raise RuntimeError(f"Unexpected head count in block {i}: {count}")
             w.copy_(wrapper.c_proj.weight.T)
-            assert torch.equal(before[192:], w[192:])
+            if not torch.equal(before[192:], w[192:]):
+                raise RuntimeError(f"Corrected edit touched other heads in block {i}")
             for h, _ in HEADS:
                 sl = slice(64*h, 64*(h+1))
                 initial = before[sl].double()
@@ -205,6 +213,9 @@ def main():
         return {n: digest(p.cpu().numpy().tobytes()) for n, p in model.named_parameters() if n not in edit_names}
     original = other_hashes()
     meta = dict(torch=str(torch.__version__), transformers=transformers_version, cuda=torch.version.cuda,
+                pipeline_sha256=digest(Path(inspect.getfile(Pipeline)).read_bytes()),
+                model_metadata_sha256={p.name: digest(p.read_bytes()) for p in sorted(args.model.iterdir())
+                                       if p.suffix in (".json", ".txt") and p.is_file()},
                 profile="fp32_eager_tf32_off", parameters=sum(p.numel() for p in model.parameters()),
                 unchanged_parameter_tensors=len(original), directions={i: digest(d.cpu().numpy().tobytes()) for i,d in directions.items()})
     dump(args.out/"metadata.json", meta)
