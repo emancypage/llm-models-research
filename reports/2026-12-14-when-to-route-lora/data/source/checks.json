@@ -1,0 +1,194 @@
+{
+  "source_study": "2026-12-09-small-specialists-vs-one-large-model",
+  "source_sha256": {
+    "items-core.jsonl": "26a5fb38a17c9ecafd4c9d30864fba0f34593f0f22b9e4737b310db518dbc1fd",
+    "items-think.jsonl": "ae376402424cd9975645f0d1e7be2a344471ffa126fab710c2aa9b9f7616a703",
+    "results-core.json": "bde7cdb5d9c2d7fb0319d08e24af0c47d0510981bc37c56aa9a0d2a841c95504",
+    "math-v2/items.jsonl": "5ed2b12ba0e288c7797a4d7841266a4db0ff786a352885b48aa200204d0aa2fc",
+    "math-v2/results.json": "1d5bc51abf6b2998a32f1f7d33ccd2a3270cf54c2f97e38d46b6a2941278ab1e",
+    "manifest.json": "aae1031057e6a08f68f50eef41fd8a3e6d4bdf597107d4bd44c34ee883f339d1"
+  },
+  "base_tensor_bytes": 8044936192,
+  "adapter_dtype": "torch.float32",
+  "training": {
+    "math": {
+      "examples": 7000,
+      "dropped_too_long": 0,
+      "steps": 875,
+      "train_seconds": 2017.7,
+      "tokens": 2589838,
+      "tokens_per_second": 1283.6,
+      "dev_loss_per_epoch": [
+        0.4452241145027112,
+        0.45384948790451435
+      ],
+      "trainable_parameters": 33030144,
+      "peak_gpu_memory_gib": 23.3,
+      "example_tokens": {
+        "median": 174,
+        "p95": 292,
+        "max": 477
+      }
+    },
+    "med": {
+      "examples": 6991,
+      "dropped_too_long": 9,
+      "steps": 874,
+      "train_seconds": 2595.8,
+      "tokens": 3233604,
+      "tokens_per_second": 1245.7,
+      "dev_loss_per_epoch": [
+        0.45226391142277705,
+        0.6013298923942615
+      ],
+      "trainable_parameters": 33030144,
+      "peak_gpu_memory_gib": 28.13,
+      "example_tokens": {
+        "median": 219,
+        "p95": 377,
+        "max": 628
+      }
+    },
+    "law": {
+      "examples": 6928,
+      "dropped_too_long": 72,
+      "steps": 866,
+      "train_seconds": 5386.7,
+      "tokens": 6172106,
+      "tokens_per_second": 1145.8,
+      "dev_loss_per_epoch": [
+        0.2112637256008894,
+        0.21959026286698083
+      ],
+      "trainable_parameters": 33030144,
+      "peak_gpu_memory_gib": 28.52,
+      "example_tokens": {
+        "median": 441,
+        "p95": 550,
+        "max": 640
+      }
+    },
+    "multi": {
+      "examples": 20919,
+      "dropped_too_long": 81,
+      "steps": 2615,
+      "train_seconds": 9822.3,
+      "tokens": 11995548,
+      "tokens_per_second": 1221.3,
+      "dev_loss_per_epoch": [],
+      "trainable_parameters": 33030144,
+      "peak_gpu_memory_gib": 28.52,
+      "example_tokens": {
+        "median": 246,
+        "p95": 506,
+        "max": 640
+      }
+    }
+  },
+  "versions": {
+    "torch": "2.13.0a0+9186a08b2c.nv26.07",
+    "transformers": "5.17.0",
+    "peft": "0.22.0"
+  },
+  "off_correct": {
+    "B4": {
+      "math": 1209,
+      "med": 726,
+      "law": 781,
+      "medcalc": 263,
+      "compound": 275
+    },
+    "M4": {
+      "math": 1057,
+      "med": 792,
+      "law": 1130,
+      "medcalc": 137,
+      "compound": 0
+    },
+    "L8": {
+      "math": 1228,
+      "med": 789,
+      "law": 706,
+      "medcalc": 425,
+      "compound": 453
+    },
+    "L14": {
+      "math": 1240,
+      "med": 892,
+      "law": 848,
+      "medcalc": 444,
+      "compound": 478
+    },
+    "SW": {
+      "math": 1067,
+      "med": 808,
+      "law": 1111,
+      "medcalc": 241,
+      "compound": 63
+    }
+  },
+  "matched_final_correct": {
+    "B4": {
+      "math": 274,
+      "med": 208,
+      "law": 177,
+      "medcalc": 69,
+      "compound": 96
+    },
+    "L8": {
+      "math": 276,
+      "med": 218,
+      "law": 185,
+      "medcalc": 102,
+      "compound": 174
+    },
+    "L14": {
+      "math": 289,
+      "med": 252,
+      "law": 214,
+      "medcalc": 134,
+      "compound": 181
+    }
+  },
+  "math_v2_training": {
+    "train_sha256": "028fc8c542071c17ad3c440aceb00642c28f74d9aa42a81d01267dae20251899",
+    "examples": 7000,
+    "dropped_too_long": 0,
+    "steps": 876,
+    "example_tokens": {
+      "median": 174,
+      "p95": 292,
+      "max": 477
+    },
+    "train_seconds": 2046.8,
+    "tokens": 2589838,
+    "tokens_per_second": 1265.3,
+    "dev_loss_per_epoch": [
+      0.4314274053240931,
+      0.4277238389654341
+    ],
+    "selected_epoch": 2,
+    "dev_examples": 473,
+    "trainable_parameters": 33030144,
+    "adapter_dtype": "torch.float32",
+    "target_modules": 252,
+    "target_module_kinds": [
+      "down_proj",
+      "gate_proj",
+      "k_proj",
+      "o_proj",
+      "q_proj",
+      "up_proj",
+      "v_proj"
+    ],
+    "peak_gpu_memory_gib": 23.3,
+    "longest_batch_peak_gpu_memory_gib": 22.9,
+    "gpu_limit_gib": 60.0,
+    "versions": {
+      "torch": "2.13.0a0+9186a08b2c.nv26.07",
+      "transformers": "5.17.0",
+      "peft": "0.22.0"
+    }
+  },
+  "matched_ids_sha256": "7e7cce4b94b7ef1a258306e42119e3e90da40685e49e4fa73c81a2522a27fb6e"
+}

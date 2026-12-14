@@ -1,0 +1,93 @@
+{
+  "seed": 20261209,
+  "sources": {
+    "math": {
+      "repo": "openai/gsm8k",
+      "revision": "740312add88f781978c0658806c59bc2815b9866"
+    },
+    "med": {
+      "repo": "GBaker/MedQA-USMLE-4-options",
+      "revision": "0fb93dd23a7339b6dcd27e241cb9b5eca62d4d18"
+    },
+    "law": {
+      "repo": "coastalcph/lex_glue",
+      "revision": "c23fdff1a6bf74e0e1a71cb86f1e781d37da888c"
+    },
+    "medcalc": {
+      "repo": "ncbi/MedCalc-Bench-v1.2",
+      "revision": "915b1aad1fd2aa67790f369658cc365dfd440e90"
+    }
+  },
+  "medcalc_rows_total": 1100,
+  "medcalc_rows_numeric": 1040,
+  "files": {
+    "train-math.jsonl": {
+      "rows": 7000,
+      "sha256": "94088f79a4292f1dcb3662822d164237f0e01e5d86492e95fe09a85181788ec0"
+    },
+    "dev-math.jsonl": {
+      "rows": 473,
+      "sha256": "ac6a0b1204a51c52dd2bac61e229859a314d4b68940b64abc4930e7f86b06785"
+    },
+    "test-math.jsonl": {
+      "rows": 1319,
+      "sha256": "f650976dbdd416adb9a03e6d7432cae1991f16e22c88ed9610082698a0600106"
+    },
+    "train-med.jsonl": {
+      "rows": 7000,
+      "sha256": "1e483bfbcc88e0272fc3abce69de2adc1f310dbda668c50de4d639851d5ba3d9"
+    },
+    "dev-med.jsonl": {
+      "rows": 473,
+      "sha256": "ad7dac21b4b5dbf1e93e3f085e84fb09196b0de3c2b93a54f890c267e4ca9dfa"
+    },
+    "test-med.jsonl": {
+      "rows": 1273,
+      "sha256": "def631a890e097cc25e0b7bfca69859175cc83984ea38a42499d05a914b0eb6f"
+    },
+    "train-law.jsonl": {
+      "rows": 7000,
+      "sha256": "b200b10c01731bb1c02335c133b2a9cf5f8f67ec9e091eaaf23aa3d0e0c7cd0b"
+    },
+    "dev-law.jsonl": {
+      "rows": 473,
+      "sha256": "14be097072ccc3d28115f86fd2737cefaec56e10fce60463426682ededbefa0f"
+    },
+    "test-law.jsonl": {
+      "rows": 1300,
+      "sha256": "8ad3cd62db75c4d2461a9f93ea8acfbd901b488b70470200b6d0a2c13206c707"
+    },
+    "train-multi.jsonl": {
+      "rows": 21000,
+      "sha256": "29ff44e98be77ae27705bca544081836cec0a98729bc100e8d8e2f47dc2eee38"
+    },
+    "test-medcalc.jsonl": {
+      "rows": 1040,
+      "sha256": "0b5d4143e111e5b29a3fe0225debbb0cafbb8336aeaf45831a47c9c076fc93f4"
+    },
+    "test-compound.jsonl": {
+      "rows": 900,
+      "sha256": "32453fe55ef24677c0e73472ab22903610d1d2824ab62080d93494cb02fdc380"
+    },
+    "think-math.jsonl": {
+      "rows": 300,
+      "sha256": "387527f5a01b4c1d6d25e5bbd6286e23c55b2ccfb413ada4e819fc4244df6428"
+    },
+    "think-med.jsonl": {
+      "rows": 300,
+      "sha256": "d59f347f369ba45b611794be30231637d043c2aacf8f6d427aed7b8ae4883b47"
+    },
+    "think-law.jsonl": {
+      "rows": 300,
+      "sha256": "fc5b6c7ebc5a0fadf5f318c663eb2b1d489d7f071c3a86cbcde10a17b82b1724"
+    },
+    "think-medcalc.jsonl": {
+      "rows": 300,
+      "sha256": "db0b983207d021241c6f516f80ca4cb4962be5345733d980d02ddbf6535baf68"
+    },
+    "think-compound.jsonl": {
+      "rows": 300,
+      "sha256": "8c4ef234de289d9a2f2070ef64d6945efacaaa7de23139fc0eb7efa31ff400cc"
+    }
+  }
+}

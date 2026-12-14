@@ -1,0 +1,1476 @@
+{
+  "metadata": {
+    "python": "3.12.7",
+    "numpy": "1.26.4",
+    "seed": 0,
+    "draws": 10000,
+    "input_sha256": "e8e8f7e62a296d92ed671aaa7b4d4d717cb53b8daf10c9753cc0b24b7117a08f"
+  },
+  "core": {
+    "policies": {
+      "B4": {
+        "math": {
+          "correct": 1209,
+          "n": 1319,
+          "pct": 91.66
+        },
+        "med": {
+          "correct": 726,
+          "n": 1273,
+          "pct": 57.03
+        },
+        "law": {
+          "correct": 781,
+          "n": 1300,
+          "pct": 60.08
+        },
+        "medcalc": {
+          "correct": 263,
+          "n": 1040,
+          "pct": 25.29
+        },
+        "compound": {
+          "correct": 275,
+          "n": 900,
+          "pct": 30.56
+        },
+        "macro_pct": 69.59
+      },
+      "M4": {
+        "math": {
+          "correct": 1057,
+          "n": 1319,
+          "pct": 80.14
+        },
+        "med": {
+          "correct": 792,
+          "n": 1273,
+          "pct": 62.22
+        },
+        "law": {
+          "correct": 1130,
+          "n": 1300,
+          "pct": 86.92
+        },
+        "medcalc": {
+          "correct": 137,
+          "n": 1040,
+          "pct": 13.17
+        },
+        "compound": {
+          "correct": 0,
+          "n": 900,
+          "pct": 0.0
+        },
+        "macro_pct": 76.42
+      },
+      "L8": {
+        "math": {
+          "correct": 1228,
+          "n": 1319,
+          "pct": 93.1
+        },
+        "med": {
+          "correct": 789,
+          "n": 1273,
+          "pct": 61.98
+        },
+        "law": {
+          "correct": 706,
+          "n": 1300,
+          "pct": 54.31
+        },
+        "medcalc": {
+          "correct": 425,
+          "n": 1040,
+          "pct": 40.87
+        },
+        "compound": {
+          "correct": 453,
+          "n": 900,
+          "pct": 50.33
+        },
+        "macro_pct": 69.8
+      },
+      "L14": {
+        "math": {
+          "correct": 1240,
+          "n": 1319,
+          "pct": 94.01
+        },
+        "med": {
+          "correct": 892,
+          "n": 1273,
+          "pct": 70.07
+        },
+        "law": {
+          "correct": 848,
+          "n": 1300,
+          "pct": 65.23
+        },
+        "medcalc": {
+          "correct": 444,
+          "n": 1040,
+          "pct": 42.69
+        },
+        "compound": {
+          "correct": 478,
+          "n": 900,
+          "pct": 53.11
+        },
+        "macro_pct": 76.44
+      },
+      "all": {
+        "math": {
+          "correct": 1067,
+          "n": 1319,
+          "pct": 80.89
+        },
+        "med": {
+          "correct": 808,
+          "n": 1273,
+          "pct": 63.47
+        },
+        "law": {
+          "correct": 1111,
+          "n": 1300,
+          "pct": 85.46
+        },
+        "medcalc": {
+          "correct": 241,
+          "n": 1040,
+          "pct": 23.17
+        },
+        "compound": {
+          "correct": 63,
+          "n": 900,
+          "pct": 7.0
+        },
+        "macro_pct": 76.61
+      },
+      "bypass_math": {
+        "math": {
+          "correct": 1209,
+          "n": 1319,
+          "pct": 91.66
+        },
+        "med": {
+          "correct": 808,
+          "n": 1273,
+          "pct": 63.47
+        },
+        "law": {
+          "correct": 1111,
+          "n": 1300,
+          "pct": 85.46
+        },
+        "medcalc": {
+          "correct": 240,
+          "n": 1040,
+          "pct": 23.08
+        },
+        "compound": {
+          "correct": 70,
+          "n": 900,
+          "pct": 7.78
+        },
+        "macro_pct": 80.2
+      },
+      "law_only": {
+        "math": {
+          "correct": 1209,
+          "n": 1319,
+          "pct": 91.66
+        },
+        "med": {
+          "correct": 726,
+          "n": 1273,
+          "pct": 57.03
+        },
+        "law": {
+          "correct": 1111,
+          "n": 1300,
+          "pct": 85.46
+        },
+        "medcalc": {
+          "correct": 263,
+          "n": 1040,
+          "pct": 25.29
+        },
+        "compound": {
+          "correct": 160,
+          "n": 900,
+          "pct": 17.78
+        },
+        "macro_pct": 78.05
+      }
+    },
+    "comparisons": {
+      "bypass_math - all": {
+        "difference_pp": 3.59,
+        "ci95": [
+          2.86,
+          4.32
+        ],
+        "verdict": "higher",
+        "wins": 189,
+        "losses": 47
+      },
+      "bypass_math - B4": {
+        "difference_pp": 10.61,
+        "ci95": [
+          9.33,
+          11.89
+        ],
+        "verdict": "higher",
+        "wins": 566,
+        "losses": 154
+      },
+      "bypass_math - M4": {
+        "difference_pp": 3.77,
+        "ci95": [
+          2.61,
+          4.97
+        ],
+        "verdict": "higher",
+        "wins": 361,
+        "losses": 212
+      },
+      "bypass_math - L14": {
+        "difference_pp": 3.76,
+        "ci95": [
+          2.4,
+          5.11
+        ],
+        "verdict": "higher",
+        "wins": 467,
+        "losses": 319
+      },
+      "law_only - B4": {
+        "difference_pp": 8.46,
+        "ci95": [
+          7.54,
+          9.41
+        ],
+        "verdict": "higher",
+        "wins": 374,
+        "losses": 44
+      },
+      "law_only - L14": {
+        "difference_pp": 1.61,
+        "ci95": [
+          0.29,
+          2.96
+        ],
+        "verdict": "higher",
+        "wins": 426,
+        "losses": 360
+      }
+    }
+  },
+  "matched": {
+    "off": {
+      "policies": {
+        "B4": {
+          "math": {
+            "correct": 275,
+            "n": 300,
+            "pct": 91.67
+          },
+          "med": {
+            "correct": 171,
+            "n": 300,
+            "pct": 57.0
+          },
+          "law": {
+            "correct": 191,
+            "n": 300,
+            "pct": 63.67
+          },
+          "medcalc": {
+            "correct": 80,
+            "n": 300,
+            "pct": 26.67
+          },
+          "compound": {
+            "correct": 91,
+            "n": 300,
+            "pct": 30.33
+          },
+          "macro_pct": 70.78
+        },
+        "M4": {
+          "math": {
+            "correct": 239,
+            "n": 300,
+            "pct": 79.67
+          },
+          "med": {
+            "correct": 188,
+            "n": 300,
+            "pct": 62.67
+          },
+          "law": {
+            "correct": 266,
+            "n": 300,
+            "pct": 88.67
+          },
+          "medcalc": {
+            "correct": 42,
+            "n": 300,
+            "pct": 14.0
+          },
+          "compound": {
+            "correct": 0,
+            "n": 300,
+            "pct": 0.0
+          },
+          "macro_pct": 77.0
+        },
+        "L8": {
+          "math": {
+            "correct": 278,
+            "n": 300,
+            "pct": 92.67
+          },
+          "med": {
+            "correct": 192,
+            "n": 300,
+            "pct": 64.0
+          },
+          "law": {
+            "correct": 167,
+            "n": 300,
+            "pct": 55.67
+          },
+          "medcalc": {
+            "correct": 131,
+            "n": 300,
+            "pct": 43.67
+          },
+          "compound": {
+            "correct": 151,
+            "n": 300,
+            "pct": 50.33
+          },
+          "macro_pct": 70.78
+        },
+        "L14": {
+          "math": {
+            "correct": 285,
+            "n": 300,
+            "pct": 95.0
+          },
+          "med": {
+            "correct": 203,
+            "n": 300,
+            "pct": 67.67
+          },
+          "law": {
+            "correct": 205,
+            "n": 300,
+            "pct": 68.33
+          },
+          "medcalc": {
+            "correct": 130,
+            "n": 300,
+            "pct": 43.33
+          },
+          "compound": {
+            "correct": 160,
+            "n": 300,
+            "pct": 53.33
+          },
+          "macro_pct": 77.0
+        },
+        "all": {
+          "math": {
+            "correct": 246,
+            "n": 300,
+            "pct": 82.0
+          },
+          "med": {
+            "correct": 187,
+            "n": 300,
+            "pct": 62.33
+          },
+          "law": {
+            "correct": 261,
+            "n": 300,
+            "pct": 87.0
+          },
+          "medcalc": {
+            "correct": 68,
+            "n": 300,
+            "pct": 22.67
+          },
+          "compound": {
+            "correct": 27,
+            "n": 300,
+            "pct": 9.0
+          },
+          "macro_pct": 77.11
+        },
+        "bypass_math": {
+          "math": {
+            "correct": 275,
+            "n": 300,
+            "pct": 91.67
+          },
+          "med": {
+            "correct": 187,
+            "n": 300,
+            "pct": 62.33
+          },
+          "law": {
+            "correct": 261,
+            "n": 300,
+            "pct": 87.0
+          },
+          "medcalc": {
+            "correct": 68,
+            "n": 300,
+            "pct": 22.67
+          },
+          "compound": {
+            "correct": 29,
+            "n": 300,
+            "pct": 9.67
+          },
+          "macro_pct": 80.33
+        },
+        "law_only": {
+          "math": {
+            "correct": 275,
+            "n": 300,
+            "pct": 91.67
+          },
+          "med": {
+            "correct": 171,
+            "n": 300,
+            "pct": 57.0
+          },
+          "law": {
+            "correct": 261,
+            "n": 300,
+            "pct": 87.0
+          },
+          "medcalc": {
+            "correct": 80,
+            "n": 300,
+            "pct": 26.67
+          },
+          "compound": {
+            "correct": 58,
+            "n": 300,
+            "pct": 19.33
+          },
+          "macro_pct": 78.56
+        }
+      },
+      "comparisons": {
+        "bypass_math - all": {
+          "difference_pp": 3.22,
+          "ci95": [
+            1.78,
+            4.67
+          ],
+          "verdict": "higher",
+          "wins": 39,
+          "losses": 10
+        },
+        "bypass_math - B4": {
+          "difference_pp": 9.56,
+          "ci95": [
+            6.89,
+            12.22
+          ],
+          "verdict": "higher",
+          "wins": 127,
+          "losses": 41
+        },
+        "bypass_math - M4": {
+          "difference_pp": 3.33,
+          "ci95": [
+            0.89,
+            5.78
+          ],
+          "verdict": "higher",
+          "wins": 81,
+          "losses": 51
+        },
+        "bypass_math - L14": {
+          "difference_pp": 3.33,
+          "ci95": [
+            0.44,
+            6.11
+          ],
+          "verdict": "higher",
+          "wins": 106,
+          "losses": 76
+        },
+        "law_only - B4": {
+          "difference_pp": 7.78,
+          "ci95": [
+            5.89,
+            9.67
+          ],
+          "verdict": "higher",
+          "wins": 79,
+          "losses": 9
+        },
+        "law_only - L14": {
+          "difference_pp": 1.56,
+          "ci95": [
+            -1.11,
+            4.33
+          ],
+          "verdict": "not distinguished",
+          "wins": 92,
+          "losses": 78
+        }
+      }
+    },
+    "final": {
+      "policies": {
+        "B4": {
+          "math": {
+            "correct": 274,
+            "n": 300,
+            "pct": 91.33
+          },
+          "med": {
+            "correct": 208,
+            "n": 300,
+            "pct": 69.33
+          },
+          "law": {
+            "correct": 177,
+            "n": 300,
+            "pct": 59.0
+          },
+          "medcalc": {
+            "correct": 69,
+            "n": 300,
+            "pct": 23.0
+          },
+          "compound": {
+            "correct": 96,
+            "n": 300,
+            "pct": 32.0
+          },
+          "macro_pct": 73.22
+        },
+        "M4": {
+          "math": {
+            "correct": 10,
+            "n": 300,
+            "pct": 3.33
+          },
+          "med": {
+            "correct": 105,
+            "n": 300,
+            "pct": 35.0
+          },
+          "law": {
+            "correct": 61,
+            "n": 300,
+            "pct": 20.33
+          },
+          "medcalc": {
+            "correct": 11,
+            "n": 300,
+            "pct": 3.67
+          },
+          "compound": {
+            "correct": 6,
+            "n": 300,
+            "pct": 2.0
+          },
+          "macro_pct": 19.56
+        },
+        "L8": {
+          "math": {
+            "correct": 276,
+            "n": 300,
+            "pct": 92.0
+          },
+          "med": {
+            "correct": 218,
+            "n": 300,
+            "pct": 72.67
+          },
+          "law": {
+            "correct": 185,
+            "n": 300,
+            "pct": 61.67
+          },
+          "medcalc": {
+            "correct": 102,
+            "n": 300,
+            "pct": 34.0
+          },
+          "compound": {
+            "correct": 174,
+            "n": 300,
+            "pct": 58.0
+          },
+          "macro_pct": 75.44
+        },
+        "L14": {
+          "math": {
+            "correct": 289,
+            "n": 300,
+            "pct": 96.33
+          },
+          "med": {
+            "correct": 252,
+            "n": 300,
+            "pct": 84.0
+          },
+          "law": {
+            "correct": 214,
+            "n": 300,
+            "pct": 71.33
+          },
+          "medcalc": {
+            "correct": 134,
+            "n": 300,
+            "pct": 44.67
+          },
+          "compound": {
+            "correct": 181,
+            "n": 300,
+            "pct": 60.33
+          },
+          "macro_pct": 83.89
+        },
+        "all": {
+          "math": {
+            "correct": 35,
+            "n": 300,
+            "pct": 11.67
+          },
+          "med": {
+            "correct": 206,
+            "n": 300,
+            "pct": 68.67
+          },
+          "law": {
+            "correct": 254,
+            "n": 300,
+            "pct": 84.67
+          },
+          "medcalc": {
+            "correct": 72,
+            "n": 300,
+            "pct": 24.0
+          },
+          "compound": {
+            "correct": 118,
+            "n": 300,
+            "pct": 39.33
+          },
+          "macro_pct": 55.0
+        },
+        "bypass_math": {
+          "math": {
+            "correct": 274,
+            "n": 300,
+            "pct": 91.33
+          },
+          "med": {
+            "correct": 206,
+            "n": 300,
+            "pct": 68.67
+          },
+          "law": {
+            "correct": 254,
+            "n": 300,
+            "pct": 84.67
+          },
+          "medcalc": {
+            "correct": 72,
+            "n": 300,
+            "pct": 24.0
+          },
+          "compound": {
+            "correct": 117,
+            "n": 300,
+            "pct": 39.0
+          },
+          "macro_pct": 81.56
+        },
+        "law_only": {
+          "math": {
+            "correct": 274,
+            "n": 300,
+            "pct": 91.33
+          },
+          "med": {
+            "correct": 208,
+            "n": 300,
+            "pct": 69.33
+          },
+          "law": {
+            "correct": 254,
+            "n": 300,
+            "pct": 84.67
+          },
+          "medcalc": {
+            "correct": 69,
+            "n": 300,
+            "pct": 23.0
+          },
+          "compound": {
+            "correct": 112,
+            "n": 300,
+            "pct": 37.33
+          },
+          "macro_pct": 81.78
+        }
+      },
+      "comparisons": {
+        "bypass_math - all": {
+          "difference_pp": 26.56,
+          "ci95": [
+            25.0,
+            28.11
+          ],
+          "verdict": "higher",
+          "wins": 240,
+          "losses": 1
+        },
+        "bypass_math - B4": {
+          "difference_pp": 8.33,
+          "ci95": [
+            5.67,
+            10.89
+          ],
+          "verdict": "higher",
+          "wins": 120,
+          "losses": 45
+        },
+        "bypass_math - M4": {
+          "difference_pp": 62.0,
+          "ci95": [
+            59.0,
+            65.0
+          ],
+          "verdict": "higher",
+          "wins": 572,
+          "losses": 14
+        },
+        "bypass_math - L14": {
+          "difference_pp": -2.33,
+          "ci95": [
+            -5.0,
+            0.33
+          ],
+          "verdict": "not distinguished",
+          "wins": 70,
+          "losses": 91
+        },
+        "law_only - B4": {
+          "difference_pp": 8.56,
+          "ci95": [
+            6.67,
+            10.44
+          ],
+          "verdict": "higher",
+          "wins": 87,
+          "losses": 10
+        },
+        "law_only - L14": {
+          "difference_pp": -2.11,
+          "ci95": [
+            -4.56,
+            0.33
+          ],
+          "verdict": "not distinguished",
+          "wins": 63,
+          "losses": 82
+        }
+      }
+    },
+    "original": {
+      "policies": {
+        "B4": {
+          "math": {
+            "correct": 276,
+            "n": 300,
+            "pct": 92.0
+          },
+          "med": {
+            "correct": 210,
+            "n": 300,
+            "pct": 70.0
+          },
+          "law": {
+            "correct": 182,
+            "n": 300,
+            "pct": 60.67
+          },
+          "medcalc": {
+            "correct": 75,
+            "n": 300,
+            "pct": 25.0
+          },
+          "compound": {
+            "correct": 96,
+            "n": 300,
+            "pct": 32.0
+          },
+          "macro_pct": 74.22
+        },
+        "M4": {
+          "math": {
+            "correct": 196,
+            "n": 300,
+            "pct": 65.33
+          },
+          "med": {
+            "correct": 112,
+            "n": 300,
+            "pct": 37.33
+          },
+          "law": {
+            "correct": 75,
+            "n": 300,
+            "pct": 25.0
+          },
+          "medcalc": {
+            "correct": 54,
+            "n": 300,
+            "pct": 18.0
+          },
+          "compound": {
+            "correct": 9,
+            "n": 300,
+            "pct": 3.0
+          },
+          "macro_pct": 42.56
+        },
+        "L8": {
+          "math": {
+            "correct": 277,
+            "n": 300,
+            "pct": 92.33
+          },
+          "med": {
+            "correct": 223,
+            "n": 300,
+            "pct": 74.33
+          },
+          "law": {
+            "correct": 193,
+            "n": 300,
+            "pct": 64.33
+          },
+          "medcalc": {
+            "correct": 118,
+            "n": 300,
+            "pct": 39.33
+          },
+          "compound": {
+            "correct": 174,
+            "n": 300,
+            "pct": 58.0
+          },
+          "macro_pct": 77.0
+        },
+        "L14": {
+          "math": {
+            "correct": 291,
+            "n": 300,
+            "pct": 97.0
+          },
+          "med": {
+            "correct": 253,
+            "n": 300,
+            "pct": 84.33
+          },
+          "law": {
+            "correct": 215,
+            "n": 300,
+            "pct": 71.67
+          },
+          "medcalc": {
+            "correct": 139,
+            "n": 300,
+            "pct": 46.33
+          },
+          "compound": {
+            "correct": 181,
+            "n": 300,
+            "pct": 60.33
+          },
+          "macro_pct": 84.33
+        },
+        "all": {
+          "math": {
+            "correct": 217,
+            "n": 300,
+            "pct": 72.33
+          },
+          "med": {
+            "correct": 208,
+            "n": 300,
+            "pct": 69.33
+          },
+          "law": {
+            "correct": 254,
+            "n": 300,
+            "pct": 84.67
+          },
+          "medcalc": {
+            "correct": 78,
+            "n": 300,
+            "pct": 26.0
+          },
+          "compound": {
+            "correct": 118,
+            "n": 300,
+            "pct": 39.33
+          },
+          "macro_pct": 75.44
+        },
+        "bypass_math": {
+          "math": {
+            "correct": 276,
+            "n": 300,
+            "pct": 92.0
+          },
+          "med": {
+            "correct": 208,
+            "n": 300,
+            "pct": 69.33
+          },
+          "law": {
+            "correct": 254,
+            "n": 300,
+            "pct": 84.67
+          },
+          "medcalc": {
+            "correct": 78,
+            "n": 300,
+            "pct": 26.0
+          },
+          "compound": {
+            "correct": 117,
+            "n": 300,
+            "pct": 39.0
+          },
+          "macro_pct": 82.0
+        },
+        "law_only": {
+          "math": {
+            "correct": 276,
+            "n": 300,
+            "pct": 92.0
+          },
+          "med": {
+            "correct": 210,
+            "n": 300,
+            "pct": 70.0
+          },
+          "law": {
+            "correct": 254,
+            "n": 300,
+            "pct": 84.67
+          },
+          "medcalc": {
+            "correct": 75,
+            "n": 300,
+            "pct": 25.0
+          },
+          "compound": {
+            "correct": 112,
+            "n": 300,
+            "pct": 37.33
+          },
+          "macro_pct": 82.22
+        }
+      },
+      "comparisons": {
+        "bypass_math - all": {
+          "difference_pp": 6.56,
+          "ci95": [
+            4.78,
+            8.33
+          ],
+          "verdict": "higher",
+          "wins": 68,
+          "losses": 9
+        },
+        "bypass_math - B4": {
+          "difference_pp": 7.78,
+          "ci95": [
+            5.22,
+            10.44
+          ],
+          "verdict": "higher",
+          "wins": 115,
+          "losses": 45
+        },
+        "bypass_math - M4": {
+          "difference_pp": 39.44,
+          "ci95": [
+            36.0,
+            42.78
+          ],
+          "verdict": "higher",
+          "wins": 375,
+          "losses": 20
+        },
+        "bypass_math - L14": {
+          "difference_pp": -2.33,
+          "ci95": [
+            -5.0,
+            0.33
+          ],
+          "verdict": "not distinguished",
+          "wins": 71,
+          "losses": 92
+        },
+        "law_only - B4": {
+          "difference_pp": 8.0,
+          "ci95": [
+            6.11,
+            9.78
+          ],
+          "verdict": "higher",
+          "wins": 82,
+          "losses": 10
+        },
+        "law_only - L14": {
+          "difference_pp": -2.11,
+          "ci95": [
+            -4.56,
+            0.33
+          ],
+          "verdict": "not distinguished",
+          "wins": 63,
+          "losses": 82
+        }
+      }
+    }
+  },
+  "paired": {
+    "unique_components": 1602,
+    "clusters": 702,
+    "max_cluster": 5,
+    "policies": {
+      "whole_B4": {
+        "correct": 275,
+        "n": 900,
+        "pct": 30.56,
+        "output_tokens": 237347,
+        "mean_output_tokens": 263.72,
+        "by_pair": {
+          "math-med": {
+            "correct": 146,
+            "n": 300,
+            "pct": 48.67
+          },
+          "math-law": {
+            "correct": 36,
+            "n": 300,
+            "pct": 12.0
+          },
+          "med-law": {
+            "correct": 93,
+            "n": 300,
+            "pct": 31.0
+          }
+        }
+      },
+      "split_B4": {
+        "correct": 420,
+        "n": 900,
+        "pct": 46.67,
+        "output_tokens": 171239,
+        "mean_output_tokens": 190.27,
+        "by_pair": {
+          "math-med": {
+            "correct": 152,
+            "n": 300,
+            "pct": 50.67
+          },
+          "math-law": {
+            "correct": 171,
+            "n": 300,
+            "pct": 57.0
+          },
+          "med-law": {
+            "correct": 97,
+            "n": 300,
+            "pct": 32.33
+          }
+        }
+      },
+      "whole_M4": {
+        "correct": 0,
+        "n": 900,
+        "pct": 0.0,
+        "output_tokens": 2767,
+        "mean_output_tokens": 3.07,
+        "by_pair": {
+          "math-med": {
+            "correct": 0,
+            "n": 300,
+            "pct": 0.0
+          },
+          "math-law": {
+            "correct": 0,
+            "n": 300,
+            "pct": 0.0
+          },
+          "med-law": {
+            "correct": 0,
+            "n": 300,
+            "pct": 0.0
+          }
+        }
+      },
+      "split_M4": {
+        "correct": 529,
+        "n": 900,
+        "pct": 58.78,
+        "output_tokens": 56346,
+        "mean_output_tokens": 62.61,
+        "by_pair": {
+          "math-med": {
+            "correct": 149,
+            "n": 300,
+            "pct": 49.67
+          },
+          "math-law": {
+            "correct": 214,
+            "n": 300,
+            "pct": 71.33
+          },
+          "med-law": {
+            "correct": 166,
+            "n": 300,
+            "pct": 55.33
+          }
+        }
+      },
+      "whole_L8": {
+        "correct": 453,
+        "n": 900,
+        "pct": 50.33,
+        "output_tokens": 193303,
+        "mean_output_tokens": 214.78,
+        "by_pair": {
+          "math-med": {
+            "correct": 181,
+            "n": 300,
+            "pct": 60.33
+          },
+          "math-law": {
+            "correct": 146,
+            "n": 300,
+            "pct": 48.67
+          },
+          "med-law": {
+            "correct": 126,
+            "n": 300,
+            "pct": 42.0
+          }
+        }
+      },
+      "split_L8": {
+        "correct": 392,
+        "n": 900,
+        "pct": 43.56,
+        "output_tokens": 166891,
+        "mean_output_tokens": 185.43,
+        "by_pair": {
+          "math-med": {
+            "correct": 169,
+            "n": 300,
+            "pct": 56.33
+          },
+          "math-law": {
+            "correct": 134,
+            "n": 300,
+            "pct": 44.67
+          },
+          "med-law": {
+            "correct": 89,
+            "n": 300,
+            "pct": 29.67
+          }
+        }
+      },
+      "whole_L14": {
+        "correct": 478,
+        "n": 900,
+        "pct": 53.11,
+        "output_tokens": 156559,
+        "mean_output_tokens": 173.95,
+        "by_pair": {
+          "math-med": {
+            "correct": 182,
+            "n": 300,
+            "pct": 60.67
+          },
+          "math-law": {
+            "correct": 165,
+            "n": 300,
+            "pct": 55.0
+          },
+          "med-law": {
+            "correct": 131,
+            "n": 300,
+            "pct": 43.67
+          }
+        }
+      },
+      "split_L14": {
+        "correct": 532,
+        "n": 900,
+        "pct": 59.11,
+        "output_tokens": 149444,
+        "mean_output_tokens": 166.05,
+        "by_pair": {
+          "math-med": {
+            "correct": 195,
+            "n": 300,
+            "pct": 65.0
+          },
+          "math-law": {
+            "correct": 193,
+            "n": 300,
+            "pct": 64.33
+          },
+          "med-law": {
+            "correct": 144,
+            "n": 300,
+            "pct": 48.0
+          }
+        }
+      },
+      "whole_all": {
+        "correct": 63,
+        "n": 900,
+        "pct": 7.0,
+        "output_tokens": 25314,
+        "mean_output_tokens": 28.13,
+        "by_pair": {
+          "math-med": {
+            "correct": 60,
+            "n": 300,
+            "pct": 20.0
+          },
+          "math-law": {
+            "correct": 2,
+            "n": 300,
+            "pct": 0.67
+          },
+          "med-law": {
+            "correct": 1,
+            "n": 300,
+            "pct": 0.33
+          }
+        }
+      },
+      "split_all": {
+        "correct": 544,
+        "n": 900,
+        "pct": 60.44,
+        "output_tokens": 56249,
+        "mean_output_tokens": 62.5,
+        "by_pair": {
+          "math-med": {
+            "correct": 167,
+            "n": 300,
+            "pct": 55.67
+          },
+          "math-law": {
+            "correct": 212,
+            "n": 300,
+            "pct": 70.67
+          },
+          "med-law": {
+            "correct": 165,
+            "n": 300,
+            "pct": 55.0
+          }
+        }
+      },
+      "whole_bypass_math": {
+        "correct": 70,
+        "n": 900,
+        "pct": 7.78,
+        "output_tokens": 26842,
+        "mean_output_tokens": 29.82,
+        "by_pair": {
+          "math-med": {
+            "correct": 67,
+            "n": 300,
+            "pct": 22.33
+          },
+          "math-law": {
+            "correct": 2,
+            "n": 300,
+            "pct": 0.67
+          },
+          "med-law": {
+            "correct": 1,
+            "n": 300,
+            "pct": 0.33
+          }
+        }
+      },
+      "split_bypass_math": {
+        "correct": 579,
+        "n": 900,
+        "pct": 64.33,
+        "output_tokens": 156524,
+        "mean_output_tokens": 173.92,
+        "by_pair": {
+          "math-med": {
+            "correct": 176,
+            "n": 300,
+            "pct": 58.67
+          },
+          "math-law": {
+            "correct": 238,
+            "n": 300,
+            "pct": 79.33
+          },
+          "med-law": {
+            "correct": 165,
+            "n": 300,
+            "pct": 55.0
+          }
+        }
+      },
+      "whole_law_only": {
+        "correct": 160,
+        "n": 900,
+        "pct": 17.78,
+        "output_tokens": 101822,
+        "mean_output_tokens": 113.14,
+        "by_pair": {
+          "math-med": {
+            "correct": 146,
+            "n": 300,
+            "pct": 48.67
+          },
+          "math-law": {
+            "correct": 2,
+            "n": 300,
+            "pct": 0.67
+          },
+          "med-law": {
+            "correct": 12,
+            "n": 300,
+            "pct": 4.0
+          }
+        }
+      },
+      "split_law_only": {
+        "correct": 535,
+        "n": 900,
+        "pct": 59.44,
+        "output_tokens": 161532,
+        "mean_output_tokens": 179.48,
+        "by_pair": {
+          "math-med": {
+            "correct": 152,
+            "n": 300,
+            "pct": 50.67
+          },
+          "math-law": {
+            "correct": 238,
+            "n": 300,
+            "pct": 79.33
+          },
+          "med-law": {
+            "correct": 145,
+            "n": 300,
+            "pct": 48.33
+          }
+        }
+      }
+    },
+    "comparisons": {
+      "split_bypass_math - split_B4": {
+        "difference_pp": 17.67,
+        "ci95": [
+          14.15,
+          21.11
+        ],
+        "wins": 205,
+        "losses": 46
+      },
+      "split_bypass_math - split_L14": {
+        "difference_pp": 5.22,
+        "ci95": [
+          1.46,
+          8.89
+        ],
+        "wins": 162,
+        "losses": 115
+      },
+      "split_bypass_math - whole_bypass_math": {
+        "difference_pp": 56.56,
+        "ci95": [
+          52.93,
+          60.02
+        ],
+        "wins": 522,
+        "losses": 13
+      },
+      "split_bypass_math - split_all": {
+        "difference_pp": 3.89,
+        "ci95": [
+          2.08,
+          5.73
+        ],
+        "wins": 53,
+        "losses": 18
+      },
+      "split_B4 - whole_B4": {
+        "difference_pp": 16.11,
+        "ci95": [
+          12.3,
+          19.91
+        ],
+        "wins": 224,
+        "losses": 79
+      },
+      "split_L14 - whole_L14": {
+        "difference_pp": 6.0,
+        "ci95": [
+          2.86,
+          9.15
+        ],
+        "wins": 119,
+        "losses": 65
+      },
+      "split_all - whole_all": {
+        "difference_pp": 53.44,
+        "ci95": [
+          49.83,
+          57.0
+        ],
+        "wins": 493,
+        "losses": 12
+      }
+    }
+  },
+  "tensor_payload_bytes": {
+    "0": 8044936192,
+    "1": 8177056768,
+    "3": 8441297920,
+    "10": 9366141952,
+    "50": 14650964992,
+    "100": 21256993792,
+    "500": 74105224192
+  }
+}
