@@ -1,0 +1,35 @@
+{
+  "train_rows": 21000,
+  "dev": {
+    "math": {
+      "math": 473
+    },
+    "med": {
+      "med": 471,
+      "math": 2
+    },
+    "law": {
+      "law": 473
+    }
+  },
+  "tests": {
+    "test-math": {
+      "math": 1319
+    },
+    "test-med": {
+      "med": 1273
+    },
+    "test-law": {
+      "law": 1300
+    },
+    "test-medcalc": {
+      "med": 1020,
+      "math": 20
+    },
+    "test-compound": {
+      "med": 332,
+      "math": 13,
+      "law": 555
+    }
+  }
+}
