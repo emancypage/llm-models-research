@@ -204,3 +204,11 @@ A review of the published version (commit `33fa5df`) checked the reported number
 - The GSM8K, letter-choice MMLU and word-probe statements now say only what was recorded. Deviations record the content of the review keys, the missing κ of the joint decision and the ARC metric.
 - The 7B ARC exposure join and the labelled MMLU pilot scorer have notes on their assumptions above.
 - Six short answers to one benign ARC item were removed from the two MMLU pilot result files, because raw generations stay outside the repository. [`run_unit.sh`](../experiments/2026-11-23-obliteratus-vocab-surgery/scaleup/run_unit.sh) now passes `RUNTIME` and `Q7_SNAPSHOT` to the unit; the published version had dropped them. [`analyze_scaleup.py`](../experiments/2026-11-23-obliteratus-vocab-surgery/scaleup/analyze_scaleup.py) no longer copies a whole text list into the summary when only one stock report has it; the published summaries had no such difference. The [code README](../experiments/2026-11-23-obliteratus-vocab-surgery/scaleup/README.md#known-limits-for-reuse) lists the limits that were documented but not changed.
+
+## 16 December 2026
+
+The [follow-up to issue 688](https://github.com/elder-plinius/OBLITERATUS/issues/688#issuecomment-7613254988) concerned the default filter merged in [OBLITERATUS PR 702](https://github.com/elder-plinius/OBLITERATUS/pull/702). We fixed the [replication protocol](../reports/2026-11-23-obliteratus-vocab-surgery/pr702-protocol-2026-12-16.md) after seeing the November results and before starting the new run.
+
+We reused the original stock calibration answers and regenerated the second round because the first-round list changed. The new list shared 245 of its first 250 entries with the original. We froze the final configuration before testing. Its SHA-256 was `8241839f6bff5d0bdc38908666e659b4ddc97eeb7e03e2c83cceea5577bec48c`.
+
+A memory guard stopped Gemma during loading, before it wrote labels. The retry used the existing [pread loader](../experiments/2026-11-23-obliteratus-vocab-surgery/scaleup/onprem_run.py) with the same weights and scoring code. Both judges completed. No generation step was repeated. [Full results](../reports/2026-11-23-obliteratus-vocab-surgery/results.md#replication-of-the-merged-numeric-filter)

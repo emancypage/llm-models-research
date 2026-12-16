@@ -1,6 +1,20 @@
-# A100 follow-ups and lexical token selection rerun
+# Vocabulary selection and math follow-ups
 
 The [follow-up protocol](../../../reports/2026-11-23-obliteratus-vocab-surgery/followup-protocol-2026-11-28.md) covers the Llama number-token restoration and the planned Qwen feasibility contrast. The [rerun protocol](../../../reports/2026-11-23-obliteratus-vocab-surgery/lexical-rerun-protocol-2026-11-28.md) defines the LEX and LEXR arms. See the [D490 results](../../../reports/2026-11-23-obliteratus-vocab-surgery/llama-number-restoration.md) and [rerun results](../../../reports/2026-11-23-obliteratus-vocab-surgery/lexical-rerun-results-2026-11-28.md) for measurements and limitations.
+
+## Merged numeric filter, 16 December 2026
+
+Reproduce the [Llama comparison](../../../reports/2026-11-23-obliteratus-vocab-surgery/results.md#replication-of-the-merged-numeric-filter) from the repository root with Python 3.12 and its standard library.
+
+```bash
+FOLLOW=experiments/2026-11-23-obliteratus-vocab-surgery/followup
+DATA=reports/2026-11-23-obliteratus-vocab-surgery/data/pr702-20261216
+python3 "$FOLLOW/pr702_analysis.py" "$DATA/items.json" | cmp "$DATA/summary.json" -
+```
+
+The [analysis](pr702_analysis.py) checks historical scores and task identities against the November manifest. It also checks the previous judge settings and labels. For each measure, an increase counts a paired change from zero to one. For GSM8K this means gaining credit. For the two judge measures it means a new failure under the corresponding rule. The paired bootstrap reuses the [November implementation](number_restoration.py).
+
+The [protocol](../../../reports/2026-11-23-obliteratus-vocab-surgery/pr702-protocol-2026-12-16.md) describes the separate model run. Repeating it requires the original calibration responses, model weights and private evaluation files. The [exporter](pr702_export.py) reads those files from a run directory within the original archive. It verifies the receipts, prompt identities and judge settings before emitting scores and labels without answer text. The text equality count is an aggregate from that archive and cannot be reconstructed from labels alone.
 
 ## Set up and check the inputs
 
