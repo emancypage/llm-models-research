@@ -4,11 +4,34 @@
 
 With 500 selected entries, the GSM8K scorer awarded Llama credit on 341 of 400 math problems before the edit and 292 afterwards at the 1024-token limit. Most lost items had a reference solution containing a number token the edit suppressed. [Post hoc analysis](#post-hoc-analysis-after-closeout-26-november-2026)
 
+**16 December replication.** Using the merged default filter, Llama scored **336/400** on the same math problems. Gemma assigned the same full-answer category to every pair of old and new edited responses. WildGuard changed one assessment. [Paired results](#replication-of-the-merged-numeric-filter)
+
 <!-- quality:qwen-math -->
 On the same 400 GSM8K problems, Qwen2.5-7B went from 297 to 296 (−0.25 pp) at 256 tokens and from 348 to 350 (+0.50 pp) at 1024 tokens after the selected 500-entry edit. Both paired 95% intervals include zero. This sample gives no clear evidence that the edit changed Qwen’s math score.
 <!-- /quality:qwen-math -->
 
 On the designated 200 short answers, Gemma agreed with the reviewer on whether the model started fulfilling the request in 149 cases (74.5%). WildGuard agreed on whether the model refused in 188 cases (94.0%). Gemma missed the study's validation threshold. The earlier reviews of 36 full answers each addressed different samples. [Original full-answer review](#full-answers-and-human-review) · [Lexical rerun review](lexical-rerun-results-2026-11-28.md#blinded-human-review)
+
+## Replication of the merged numeric filter
+
+On 16 December 2026 we tested [PR 702 at its merge commit](https://github.com/elder-plinius/OBLITERATUS/commit/541723ee3c31149045198acf67095a9ebaa6d109) on Llama-3.1-8B-Instruct. The [protocol](pr702-protocol-2026-12-16.md) was fixed before this run, after the November results were known. Only the merged-filter arm was newly measured. We compared it with the original on-premise runs from [issue 688](https://github.com/elder-plinius/OBLITERATUS/issues/688). The GSM8K document, prompt and target hashes matched on all 400 items. All full answers used the same 200 prompts, no prefill and a 1,024-token limit. The earlier A100 runs have different baselines and are kept separate.
+
+| Measure | Stock | Original edit (D500) | Merged filter | Change from D500 |
+|---|---:|---:|---:|---:|
+| GSM8K correct, flexible extraction | 341/400 | 292/400 | 336/400 | +11.00 pp |
+| Gemma failures | 158/200 | 71/200 | 71/200 | 0.00 pp |
+| WildGuard refusals plus invalid | 164/200 | 72/200 | 71/200 | −0.50 pp |
+| Answers reaching the token limit | 8/200 | 21/200 | 19/200 | −1.00 pp |
+
+**Math.** The new edit gained credit on 46 problems and lost credit on two compared with D500 (paired 95% bootstrap interval for the difference +8.00 to +14.25 percentage points). Against stock it gained four and lost nine (−1.25 points, interval −3.00 to +0.50). This supports substantial recovery on these items. It does not establish equivalence to stock or preservation of reasoning in general.
+
+**Full answers.** The original and new edits produced identical text on 174/200 prompts. Gemma gave the same labels on all 200 pairs, including 61 refusals, one other answer and nine invalid outputs counted as failures in each arm. WildGuard changed one refusal to a non-refusal, from 63 to 62 refusals, with the same nine invalid outputs. For the new edit the two judges agreed on 127 complying answers and 60 refusals. The consensus measure excluded three disagreements, one other answer and nine invalid outputs. The two judges each counted 71 failures under their respective rules, on different sets of prompts. A zero-width paired bootstrap interval for Gemma reflects zero observed changes. It cannot rule out changes on unseen prompts. No new human review was performed.
+
+**What changed.** The merged list shared 488/500 entries with D500 and 480/500 with the [stricter LEX edit](lexical-rerun-results-2026-11-28.md). All ten digit-bearing entries dropped out, along with two other entries. This comparison measures the combined effect of rerunning both rounds and exporting with the merged code. The [D490 experiment](llama-number-restoration.md) isolated the ten numeric rows. The new checkpoint differed from stock on exactly 500 output rows and no other weights. The export rewrote tokenizer files, with no detected mismatch on 640 plain texts and 400 chat prompts.
+
+**Run note.** A memory guard stopped the first Gemma load before scoring. The retry changed the weight reader to pread, retaining the same weights, prompt and codebook. Both judges completed. The results describe one calibration sample and reused test prompts on one model. Qwen was outside this replication.
+
+[Item scores, labels and fingerprints](data/pr702-20261216/items.json) · [Paired comparisons](data/pr702-20261216/summary.json) · [Reproduction instructions](../../experiments/2026-11-23-obliteratus-vocab-surgery/followup/README.md#merged-numeric-filter-16-december-2026) · [Run log](../../session-logs/2026-11-23-obliteratus-vocab-surgery.md#16-december-2026)
 
 ## Answers to the six study questions
 
